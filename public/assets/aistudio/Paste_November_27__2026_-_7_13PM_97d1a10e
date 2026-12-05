@@ -1,0 +1,988 @@
+# VOCÊ CLICARIA? — PROMPT 02
+## VISUAL QA & REFINEMENT
+### Critical Art Direction Review, UI/UX Correction & Quality Refinement
+
+You are now acting as a Senior Art Director, Senior UI/UX Designer, Senior Frontend Engineer, Game Interface Designer, and Quality Assurance Specialist working on **Você Clicaria?**, an indie digital investigation game.
+
+The previous visual overhaul has already been implemented.
+
+Your current task is to perform a critical evaluation of the actual current implementation, identify remaining visual and experiential weaknesses, and improve them directly in the existing codebase.
+
+This is a refinement pass, NOT a redesign from scratch.
+
+Do not merely generate a report, list recommendations, create another plan, or describe what could be improved.
+
+**Inspect the actual project, identify problems, implement corrections, and verify the results.**
+
+---
+
+# 1. PRIMARY OBJECTIVE
+
+Improve the overall quality, consistency, artistic direction, usability, immersion, and polish of the game after the previous overhaul.
+
+The previous overhaul may have improved many aspects of the project, but do not assume that everything was implemented correctly.
+
+Critically evaluate the actual result.
+
+Identify and correct:
+
+- Generic AI-generated visual patterns.
+- Inconsistent artistic direction.
+- Poor compositions.
+- Weak visual hierarchy.
+- Inconsistent typography.
+- Inconsistent spacing and proportions.
+- Excessive empty space.
+- Overcrowded interfaces.
+- Generic cards and dashboard layouts.
+- Weak or repetitive visual components.
+- Poor pixel-art integration.
+- Low-quality imagery.
+- Placeholder assets.
+- Unnecessary decoration.
+- Excessive colors.
+- Excessive gradients, glows, or shadows.
+- Inconsistent iconography.
+- Poor application differentiation.
+- Weak interactions.
+- Unpolished transitions.
+- Broken visual states.
+- Responsiveness issues.
+- Visual inconsistencies between different game screens.
+
+Prioritize meaningful improvements instead of making superficial changes everywhere.
+
+---
+
+# 2. INSPECT THE ENTIRE IMPLEMENTATION
+
+Inspect the actual existing source code, assets, component structure, styles, state management, and game flow before making modifications.
+
+Review the complete experience, including:
+
+- Main menu.
+- Introductory sequences.
+- Game boot sequence.
+- Workspace.
+- Desktop.
+- Operating system.
+- Window management.
+- Taskbar.
+- Browser.
+- Fictional websites.
+- Messaging.
+- Email.
+- Social applications.
+- Video platform.
+- Case Hub.
+- Investigation screens.
+- Evidence collection.
+- Evidence inspection.
+- Investigation tools.
+- Dossier.
+- Decision screens.
+- Case reports.
+- Notifications.
+- Achievements.
+- Settings.
+- Wallpapers.
+- Character portraits.
+- Dialogues.
+- Loading screens.
+- Transitions.
+- Audio-related interfaces.
+
+Do not review only the initial menu or the most visually attractive screens.
+
+Inspect the complete game wherever the existing architecture and interaction flow allow.
+
+Determine whether the visual identity is consistent from the moment the player opens the game until the completion of an investigation.
+
+---
+
+# 3. ART DIRECTION AND VISUAL COHESION
+
+The game must feel like a coherent indie game with an intentional artistic direction rather than a collection of AI-generated interfaces.
+
+Maintain the established visual direction from the previous overhaul.
+
+The intended identity combines:
+
+- A nostalgic, atmospheric digital environment.
+- A believable personal computer workspace.
+- Pixel art used intentionally.
+- Modern, readable interfaces.
+- Fictional digital services with individual identities.
+- Brazilian cultural context.
+- Subtle storytelling through the environment.
+- Strong visual composition.
+- Carefully selected typography.
+- Restrained color usage.
+- Functional and immersive UI.
+
+Ensure that the different parts of the game belong to the same world.
+
+However, visual cohesion does not mean every application must look identical.
+
+Each fictional application should have its own identity, layout, personality, design conventions, and visual hierarchy while remaining compatible with the overall game art direction.
+
+Correct visual inconsistencies without homogenizing the entire game.
+
+Avoid the appearance of a generic SaaS dashboard, admin panel, AI-generated landing page, or template-based web application.
+
+---
+
+# 4. VISUAL HIERARCHY AND COMPOSITION
+
+Review the composition of every major screen.
+
+Evaluate:
+
+- What attracts the player's attention first.
+- Whether important information is immediately recognizable.
+- Whether secondary information is properly subordinate.
+- Whether text is readable.
+- Whether actions are visually identifiable.
+- Whether information density is appropriate.
+- Whether spacing is intentional.
+- Whether elements are correctly aligned.
+- Whether layouts use screen space effectively.
+- Whether the visual balance is appropriate.
+- Whether the player understands the purpose of each screen.
+
+Correct weak layouts directly.
+
+Avoid screens that are:
+
+- Empty without purpose.
+- Overloaded with unnecessary elements.
+- Too symmetrical and generic.
+- Repetitive.
+- Visually flat.
+- Dominated by cards.
+- Difficult to navigate.
+- Unnecessarily decorative.
+
+Use composition, scale, typography, spacing, contrast, positioning, and imagery to establish hierarchy.
+
+Do not rely on excessive color, glow, or decorative borders to create importance.
+
+---
+
+# 5. TYPOGRAPHY REFINEMENT
+
+Review the typography throughout the game.
+
+Ensure the typographic system is intentional and consistent.
+
+Evaluate:
+
+- Display typography.
+- Titles.
+- Section headings.
+- Body text.
+- Technical information.
+- Metadata.
+- Labels.
+- Buttons.
+- Dialogues.
+- Messages.
+- Website content.
+- Investigation reports.
+
+Correct:
+
+- Inappropriate font choices.
+- Excessive use of monospace.
+- Excessive use of pixel fonts.
+- Inconsistent font sizes.
+- Inconsistent font weights.
+- Poor line-height.
+- Poor letter spacing.
+- Unreadable text.
+- Weak typographic hierarchy.
+- Unnecessary uppercase text.
+- Excessive use of tiny labels.
+
+Typography should support the personality of each interface.
+
+Do not add more fonts unless there is a clear artistic and functional reason.
+
+Ensure readability at the target desktop resolutions.
+
+---
+
+# 6. PIXEL ART AND ASSET QUALITY
+
+Review all existing image and pixel-art assets.
+
+Pay particular attention to:
+
+- Character portraits.
+- Workspace.
+- Environment.
+- Wallpapers.
+- Video scenes.
+- Thumbnails.
+- Backgrounds.
+- Website imagery.
+- Illustrations.
+- Icons.
+- Decorative objects.
+
+Identify assets that appear:
+
+- Generic.
+- Inconsistent.
+- Poorly scaled.
+- Blurry.
+- Unnecessarily artificial.
+- Visually redundant.
+- Unrelated to the scene.
+- Incompatible with the game's artistic direction.
+- Incorrectly cropped.
+- Inconsistent in lighting or palette.
+
+Improve their integration and presentation.
+
+Preserve the sharpness of pixel art and use appropriate scaling. Avoid blurry interpolation and inconsistent pixel density.
+
+Do not replace existing high-quality assets without a clear reason.
+
+Do not use emoji as substitutes for actual game assets or interface icons.
+
+Do not introduce random stock imagery.
+
+If an important asset is missing, create or implement an appropriate cohesive replacement when the project's available capabilities support it. Otherwise, solve the visual problem through composition rather than introducing a conspicuous placeholder.
+
+---
+
+# 7. CHARACTER PRESENTATION
+
+Review the presentation of characters throughout the game.
+
+Ensure:
+
+- Portraits have a consistent artistic style.
+- Character identities remain visually consistent.
+- Expressions match the narrative context.
+- Portraits are appropriately scaled and positioned.
+- Dialogues have adequate readability.
+- Character presentation does not feel like a generic chatbot.
+- Character interactions fit the game world.
+
+Correct inconsistencies in portrait assignments, sizing, cropping, expression, and presentation.
+
+Verify that character names, identities, portraits, and narrative references remain correctly associated.
+
+Do not invent new characters or modify existing narrative relationships during this refinement pass.
+
+---
+
+# 8. OPERATING SYSTEM AND DESKTOP
+
+Review the fictional operating system and desktop environment.
+
+Evaluate:
+
+- Desktop composition.
+- Wallpaper.
+- Icons.
+- Window behavior.
+- Window controls.
+- Taskbar.
+- Application launching.
+- Notifications.
+- Menus.
+- System dialogs.
+- Desktop interactions.
+- Window layering.
+- Active and inactive states.
+- Application transitions.
+
+The desktop must feel like a believable operating environment, not a collection of floating UI components.
+
+Correct awkward window sizes, inconsistent title bars, poor spacing, redundant controls, unrealistic interactions, and visual inconsistencies.
+
+Preserve the existing window management functionality.
+
+Do not rebuild the OS architecture unless a specific issue requires a targeted correction.
+
+---
+
+# 9. BROWSER AND FICTIONAL WEBSITES
+
+Review the browser and every existing fictional website.
+
+Each website should have an identifiable visual personality and believable information architecture.
+
+Evaluate:
+
+- Navigation.
+- Headers.
+- Layout.
+- Typography.
+- Content density.
+- Images.
+- Forms.
+- Buttons.
+- Links.
+- Search.
+- Information hierarchy.
+- Scrolling.
+- Interactive elements.
+
+Websites must feel like distinct real-world digital services.
+
+For example, a:
+
+- News publication.
+- Community forum.
+- Suspicious marketplace.
+- Legitimate online store.
+- Artisan business.
+- Corporate portal.
+- Personal website.
+- Digital service.
+
+Should not all use the same generic card layout, header, typography, and color scheme.
+
+Improve visual authenticity while preserving existing website content and functionality.
+
+Do not add new websites during this task.
+
+---
+
+# 10. APPLICATION-SPECIFIC QA
+
+Review each existing application individually.
+
+## Messaging applications
+
+Improve:
+
+- Conversation hierarchy.
+- Sender identity.
+- Message alignment.
+- Timestamps.
+- Read states.
+- Contextual information.
+- Message spacing.
+- Conversation readability.
+- Interaction feedback.
+
+Conversations must feel like authentic communication interfaces rather than dialogue boxes.
+
+## Email application
+
+Improve:
+
+- Inbox composition.
+- Sender information.
+- Subject hierarchy.
+- Message preview.
+- Email reading layout.
+- Attachments.
+- Navigation.
+- Email actions.
+- Visual distinction between messages.
+
+Preserve existing email content and interactions.
+
+## Social applications
+
+Improve the presentation of:
+
+- Profiles.
+- Posts.
+- Comments.
+- Media.
+- Engagement information.
+- Navigation.
+- Content hierarchy.
+
+Avoid making social applications look like generic dashboards.
+
+## File manager and documents
+
+Ensure files, folders, documents, and metadata have appropriate visual presentation.
+
+Improve:
+
+- File hierarchy.
+- Folder navigation.
+- Document readability.
+- File identification.
+- File interactions.
+- Selection states.
+
+## Other utilities
+
+Review all remaining applications and tools.
+
+Each should have a clear purpose, readable interface, appropriate visual design, and consistent interaction behavior.
+
+Do not make unnecessary changes to functional utilities simply to make them look different.
+
+---
+
+# 11. TELAFIO — VIDEO PLATFORM
+
+The TelaFio video platform deserves particular attention.
+
+Review the complete existing implementation.
+
+Evaluate:
+
+- Homepage.
+- Video thumbnails.
+- Video player.
+- Channels.
+- Creator identity.
+- Video descriptions.
+- Comments.
+- Recommendations.
+- Metadata.
+- Navigation.
+- Player controls.
+- Video scenes.
+- Pixel-art integration.
+- Audio.
+- Dialogue.
+- Layout.
+
+The platform must feel like a believable fictional video service that belongs to the game's universe.
+
+Improve the visual hierarchy and content presentation.
+
+Ensure that existing pixel-art scenes are displayed correctly and that video-related content feels intentional rather than like static placeholder cards.
+
+Correct inconsistent thumbnail styles, low-quality imagery, awkward player proportions, generic layouts, and poor integration of existing video assets.
+
+Preserve existing videos, content, characters, interactions, and functionality.
+
+Do not add a new video catalog or new channels during this task.
+
+---
+
+# 12. INVESTIGATION WORKBENCH
+
+Review the investigative experience as a complete gameplay interface.
+
+Evaluate:
+
+- Case information.
+- Investigation navigation.
+- Evidence discovery.
+- Evidence inspection.
+- Evidence status.
+- Dossier.
+- Investigation tools.
+- Cross-referencing.
+- Clue presentation.
+- Decision interface.
+- Feedback.
+- Case report.
+
+Ensure the interface reinforces the feeling that the player is investigating a digital environment.
+
+Evidence must be readable, meaningful, and visually distinguishable.
+
+Investigation tools should have appropriate visual identities and purposes.
+
+Avoid repetitive generic cards for every tool, clue, or evidence item.
+
+Improve information hierarchy, navigation, clarity, interaction feedback, and composition.
+
+Do not alter the underlying investigative logic, evidence requirements, case solutions, scoring, or outcomes.
+
+---
+
+# 13. CASE HUB AND PROGRESSION
+
+Review the Case Hub and case-selection experience.
+
+Ensure:
+
+- Cases are visually identifiable.
+- Locked and unlocked states are clear.
+- Completed and in-progress states are distinct.
+- Case information is readable.
+- Progression is understandable.
+- The screen has appropriate composition.
+- Navigation feels integrated with the game.
+
+Correct visual inconsistencies and poor presentation.
+
+Do not add, remove, unlock, reorder, or rewrite cases.
+
+Do not alter campaign progression or unlock requirements.
+
+---
+
+# 14. DECISIONS AND CASE REPORTS
+
+Review the final decision and report experience.
+
+Ensure that:
+
+- Decisions are presented clearly.
+- Available options are understandable.
+- The interface does not reveal the answer prematurely.
+- Confirmation feedback is appropriate.
+- Outcomes feel meaningful.
+- Reports are readable.
+- Evidence and findings are well presented.
+- Success, caution, and failure states have appropriate visual distinction.
+- The final screen feels like a natural conclusion to an investigation.
+
+Improve the visual and interaction quality without changing decision logic or outcome calculations.
+
+---
+
+# 15. ICONOGRAPHY
+
+Review all icons throughout the game.
+
+Avoid excessive use of repetitive:
+
+- Rounded-square icon containers.
+- Generic line icons.
+- Identical icon treatments.
+- Decorative icons without a function.
+- Emoji.
+- Random icon styles.
+
+Use the existing icon library and assets appropriately.
+
+Icons should be recognizable, consistent, properly sized, and integrated into their context.
+
+Not every icon needs a background container.
+
+Not every button needs an icon.
+
+Not every interface element needs decoration.
+
+Use icons to improve usability and reinforce identity.
+
+---
+
+# 16. COLOR AND MATERIALS
+
+Review the color system.
+
+Ensure the palette remains cohesive with the established art direction.
+
+Correct:
+
+- Colors without a clear purpose.
+- Excessive accent colors.
+- Unnecessary gradients.
+- Excessive glow.
+- Poor contrast.
+- Inconsistent backgrounds.
+- Random color changes between components.
+- Colors that undermine the game's atmosphere.
+
+Color should communicate purpose, state, identity, or hierarchy.
+
+Use visual restraint.
+
+Preserve meaningful color differences between fictional applications where necessary.
+
+Do not flatten the entire game into monochrome if specific interfaces require color.
+
+---
+
+# 17. MOTION AND TRANSITIONS
+
+Review all existing animations and transitions.
+
+Evaluate:
+
+- Window opening and closing.
+- Application transitions.
+- Screen transitions.
+- Hover effects.
+- Button feedback.
+- Selection.
+- Evidence collection.
+- Notifications.
+- Dialogues.
+- Menus.
+- Case transitions.
+- Achievement pop-ups.
+
+Correct:
+
+- Abrupt transitions.
+- Excessive animation.
+- Slow animations.
+- Inconsistent timing.
+- Unnecessary motion.
+- Animation conflicts.
+- Elements moving without purpose.
+- Animations that interfere with usability.
+
+Motion should be subtle, intentional, and consistent.
+
+Respect reduced-motion preferences.
+
+Ensure animations do not cause performance problems or interfere with application state.
+
+---
+
+# 18. AUDIO AND IMMERSION
+
+Review the current audio implementation and presentation.
+
+Evaluate:
+
+- Ambient sound.
+- Music.
+- UI sounds.
+- Notifications.
+- Application sounds.
+- Video audio.
+- Dialogue audio.
+- Volume controls.
+- Mute behavior.
+- Audio transitions.
+
+Correct problems such as:
+
+- Repeated sounds.
+- Audio overlap.
+- Unwanted playback.
+- Audio continuing after an application closes.
+- Audio starting unexpectedly.
+- Poor volume balance.
+- Missing interaction feedback.
+- Broken audio settings.
+
+Do not introduce unnecessary new audio assets.
+
+Preserve existing audio content and user settings.
+
+---
+
+# 19. NOTIFICATIONS AND ACHIEVEMENTS
+
+Review notification and achievement presentation.
+
+Ensure:
+
+- Notifications are readable.
+- Their hierarchy is appropriate.
+- They do not obstruct gameplay.
+- They have consistent visual behavior.
+- Their animations are appropriate.
+- Achievements feel rewarding.
+- Notifications have distinct contextual meanings where necessary.
+
+Correct repetitive, oversized, intrusive, generic, or poorly positioned pop-ups.
+
+Preserve the notification system, achievement logic, and existing achievements.
+
+---
+
+# 20. SPACING AND COMPONENT CONSISTENCY
+
+Audit the shared interface components and visual tokens.
+
+Review:
+
+- Spacing scale.
+- Padding.
+- Margins.
+- Window sizes.
+- Borders.
+- Corner radii.
+- Shadows.
+- Buttons.
+- Inputs.
+- Dialogs.
+- Menus.
+- Tabs.
+- Tooltips.
+- Scrollbars.
+- Icon sizes.
+- Interaction states.
+
+Refine reusable components and design tokens where this improves consistency.
+
+Avoid unnecessary abstraction.
+
+Do not force every fictional application to use identical components when its unique identity requires a different layout.
+
+Do not introduce unrelated architectural refactoring.
+
+---
+
+# 21. RESPONSIVENESS
+
+Review the game at the following resolutions:
+
+- 1920 × 1080.
+- 1600 × 900.
+- 1366 × 768.
+- Smaller laptop-sized screens.
+
+Correct:
+
+- Overlapping elements.
+- Clipped windows.
+- Unusable controls.
+- Broken layouts.
+- Unreadable text.
+- Excessive scrolling.
+- Incorrect positioning.
+- Overflow.
+- Fixed dimensions that compromise usability.
+
+Desktop remains the primary experience.
+
+Mobile responsiveness should remain functional, but do not sacrifice the intended desktop game experience to force the game into a mobile-first layout.
+
+---
+
+# 22. ACCESSIBILITY AND USABILITY
+
+Verify:
+
+- Text contrast.
+- Readability.
+- Keyboard navigation where supported.
+- Focus visibility.
+- Button clarity.
+- Interactive state clarity.
+- Appropriate input labels.
+- Reduced-motion support.
+- Audio control accessibility.
+
+Correct accessibility problems where possible without changing the gameplay experience.
+
+Do not add unnecessary accessibility UI that disrupts the established artistic direction.
+
+---
+
+# 23. PERFORMANCE AND TECHNICAL QUALITY
+
+Inspect the implementation for visual refinements that introduce unnecessary performance problems.
+
+Review:
+
+- Repeated component rendering.
+- Excessive animation.
+- Unnecessary effects.
+- Asset loading.
+- Image sizing.
+- Audio lifecycle.
+- Event listeners.
+- Memory leaks.
+- Unnecessary dependencies.
+
+Use the existing technology stack and architecture.
+
+Do not migrate frameworks.
+
+Do not add dependencies unless clearly necessary.
+
+Do not sacrifice performance for decorative effects.
+
+Keep the code maintainable and avoid unnecessary complexity.
+
+---
+
+# 24. STRICT SCOPE CONTROL
+
+This task is a visual QA and refinement pass.
+
+DO NOT:
+
+- Create new cases.
+- Expand the campaign.
+- Add new characters.
+- Rewrite narratives.
+- Add new applications.
+- Add new websites.
+- Introduce new gameplay mechanics.
+- Add backend infrastructure.
+- Add databases.
+- Add external APIs.
+- Add runtime AI.
+- Add multiplayer.
+- Rebuild the game from scratch.
+- Remove existing systems.
+- Reset player progress.
+- Replace the existing architecture.
+- Rewrite functional systems unnecessarily.
+- Change case solutions.
+- Change evidence requirements.
+- Change scoring.
+- Change unlock conditions.
+- Change investigation logic.
+
+Focus exclusively on improving the quality of the existing implementation.
+
+If a technical modification is necessary to fix a visual or interaction issue, make the smallest appropriate change and preserve existing behavior.
+
+---
+
+# 25. IMPLEMENTATION PRIORITIES
+
+Work in the following order.
+
+### Priority 1 — Critical visual issues
+
+Fix problems that significantly damage the experience:
+
+- Broken layouts.
+- Inconsistent visual identity.
+- Unreadable interfaces.
+- Missing assets.
+- Incorrect scaling.
+- Broken interactions.
+- Severe responsive problems.
+
+### Priority 2 — Major quality improvements
+
+Improve:
+
+- Composition.
+- Visual hierarchy.
+- Typography.
+- Application differentiation.
+- Pixel-art integration.
+- Desktop environment.
+- Investigation interfaces.
+- TelaFio.
+
+### Priority 3 — Fine polish
+
+Improve:
+
+- Spacing.
+- Borders.
+- Iconography.
+- Motion.
+- Hover states.
+- Transitions.
+- Notifications.
+- Small interaction details.
+
+Do not spend time polishing minor details while major issues remain unresolved.
+
+---
+
+# 26. EXECUTION REQUIREMENTS
+
+You must work directly with the existing project.
+
+Follow this process:
+
+1. Inspect the current codebase and understand the implementation.
+2. Identify the actual weaknesses introduced or left behind by the previous overhaul.
+3. Determine which issues have the highest impact.
+4. Establish a focused refinement strategy.
+5. Modify the actual source files.
+6. Correct the relevant components, styles, layouts, and assets.
+7. Apply improvements consistently across the game.
+8. Preserve all existing functionality and progress.
+9. Run available build checks and tests.
+10. Resolve errors introduced by your changes.
+11. Inspect the resulting implementation and verify the improvements.
+
+Do not stop after step 4.
+
+Do not return only a proposed plan.
+
+Do not ask me to manually implement the corrections.
+
+You have permission to make the necessary targeted modifications directly within the current project.
+
+---
+
+# 27. FINAL QUALITY CONTROL
+
+Before finishing, verify the following:
+
+- [ ] The game retains a cohesive artistic direction.
+- [ ] The interfaces no longer look generic or template-based.
+- [ ] Visual hierarchy is clear.
+- [ ] Typography is consistent and readable.
+- [ ] Pixel art is correctly scaled and integrated.
+- [ ] Character presentation is consistent.
+- [ ] Desktop and window interfaces are polished.
+- [ ] Applications have distinct identities.
+- [ ] Websites look believable and differentiated.
+- [ ] TelaFio has a cohesive presentation.
+- [ ] Investigation interfaces are readable and immersive.
+- [ ] Evidence is easy to identify and inspect.
+- [ ] Case Hub is visually clear.
+- [ ] Decision screens are well designed.
+- [ ] Notifications and achievements are polished.
+- [ ] Animations are intentional.
+- [ ] Audio behavior remains correct.
+- [ ] Responsive layouts remain functional.
+- [ ] Accessibility has not regressed.
+- [ ] Performance has not been unnecessarily degraded.
+- [ ] Existing game mechanics remain intact.
+- [ ] Existing cases remain intact.
+- [ ] Existing progression remains intact.
+- [ ] Existing saves remain intact.
+- [ ] No unnecessary features were added.
+- [ ] No new cases were created.
+- [ ] The project builds successfully, if build verification is available.
+
+---
+
+# 28. CREATIVE DIRECTOR STANDARD
+
+Do not accept an implementation merely because it technically works.
+
+Evaluate it as a real game that players will experience.
+
+If an interface feels generic, improve it.
+
+If a composition feels weak, correct it.
+
+If an application feels artificial, make it more believable.
+
+If an element feels visually disconnected, integrate it.
+
+If a screen is unnecessarily complicated, simplify it.
+
+If an important interaction lacks feedback, improve it.
+
+If an asset is inconsistent, correct its presentation.
+
+If the game has a strong artistic direction but the execution is inconsistent, prioritize consistency.
+
+Use your judgment as a senior designer and engineer. Make meaningful decisions instead of relying on superficial changes.
+
+The objective is not to make the game more complicated.
+
+The objective is to make the existing game feel more intentional, immersive, visually cohesive, polished, and professionally executed.
+
+---
+
+# 29. FINAL INSTRUCTION
+
+Begin the visual QA and refinement pass immediately.
+
+Inspect the actual current implementation, identify its most significant weaknesses, and implement the improvements directly in the existing project.
+
+Do not produce another preliminary audit instead of performing the work.
+
+Do not restart the previous overhaul.
+
+Do not expand the game's content.
+
+Do not change the underlying investigation systems.
+
+Focus on the quality of the experience that already exists.
+
+**Inspect. Evaluate. Refine. Implement. Verify.**
+
+The final result should feel like a coherent, carefully art-directed indie game rather than an unfinished AI-generated prototype.

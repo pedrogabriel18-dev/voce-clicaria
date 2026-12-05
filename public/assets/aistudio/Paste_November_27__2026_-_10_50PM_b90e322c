@@ -1,0 +1,1415 @@
+# VOCÊ CLICARIA? — FINAL CREATIVE IDENTITY & CINEMATIC STUDIO INTRODUCTION
+
+## BLACK WATCH INTERACTIVE — GAME IDENTITY INTEGRATION, ART DIRECTION REFINEMENT, NARRATIVE CONSISTENCY AND OPENING CINEMATIC
+
+You are working directly inside the existing **Você Clicaria?** game project.
+
+This is an established project with an existing implementation, gameplay systems, cases, characters, desktop environment, applications, phone interfaces, investigation mechanics, progression, visual assets, sound systems, user profile customization, persistence, and navigation.
+
+Your task is to implement a substantial, carefully controlled creative and technical refinement of the existing game.
+
+This is NOT a new game project.
+
+This is NOT a framework migration.
+
+This is NOT a generic UI redesign.
+
+This is NOT an opportunity to replace the existing game with a new dashboard, a collection of generic cards, a template-based application interface, or another AI-generated game aesthetic.
+
+The purpose of this phase is to give the game a stronger, recognizable, professionally directed identity, establish the fictional developer studio responsible for its creation, implement a memorable studio introduction, improve the relationship between the game's narrative and the player's customizable identity, and eliminate visual, typographic, narrative, and interaction inconsistencies that undermine the experience.
+
+The result must feel like a deliberately designed independent video game with a recognizable identity, not a collection of interfaces assembled by an AI coding tool.
+
+---
+
+# 1. PROJECT CONTEXT AND CREATIVE OBJECTIVE
+
+The existing game, Você Clicaria?, is an interactive digital investigation experience.
+
+The player explores a fictional digital ecosystem, uses a computer, interacts with websites and applications, receives messages, investigates situations, examines evidence, connects information, and makes decisions.
+
+The game's existing creative direction includes:
+
+- A fictional computer and operating system.
+- A desktop environment.
+- A fictional browser.
+- Websites and digital services.
+- Messaging interfaces.
+- Social media experiences.
+- The TelaFio video platform.
+- Digital investigation cases.
+- Fictional characters and contacts.
+- A customizable player profile.
+- An avatar or profile image.
+- A player-defined display name.
+- A player-defined username or identifier.
+- A physical environment that may use pixel-art elements.
+- Modern digital interfaces.
+- Investigation reports.
+- Progression and achievement systems.
+- Existing audio, animations, navigation, and saved state.
+
+The core investigation philosophy is:
+
+**Observe → Investigate → Verify → Connect → Decide**
+
+The game must reward contextual understanding, meaningful investigation, evidence verification, reasoning, and the ability to recognize uncertainty.
+
+The player should not be treated as someone simply clicking through a sequence of obvious answers.
+
+The game's visual identity and interfaces must support this concept while remaining immersive and readable.
+
+---
+
+# 2. INTRODUCE THE FICTIONAL GAME DEVELOPMENT STUDIO
+
+The fictional developer studio responsible for the game is:
+
+## BLACK WATCH INTERACTIVE
+
+This name is now the selected studio identity for the game.
+
+Do not substitute another company name.
+
+Do not generate alternative company names.
+
+Do not rename the studio.
+
+Do not use LED Signal Studios.
+
+Do not create additional fictional production companies.
+
+The studio should feel like a legitimate independent game development company with a carefully developed brand identity.
+
+The identity should be designed and implemented specifically for this game project.
+
+The studio is not an in-game hacking organization.
+
+The studio is not a fictional cybersecurity service.
+
+The studio is not a surveillance agency.
+
+It is the fictional game developer responsible for Você Clicaria?.
+
+Its logo and introduction are presented to the player before the game begins.
+
+---
+
+# 3. BLACK WATCH INTERACTIVE — BRAND IDENTITY
+
+## 3.1 Brand personality
+
+The Black Watch Interactive identity must communicate the following qualities:
+
+- Observational.
+- Intelligent.
+- Precise.
+- Restrained.
+- Contemporary.
+- Technological.
+- Confident.
+- Sophisticated.
+- Quietly mysterious.
+- Independent.
+- Professional.
+- Cinematic.
+
+The identity should never feel excessively aggressive, excessively futuristic, childish, corporate, or visually noisy.
+
+The studio should appear confident enough to use very few visual elements.
+
+Do not fill the screen with decorative graphics simply because the company is associated with technology.
+
+The logo should be recognizable through its shape, composition, and typography rather than through a large number of visual effects.
+
+## 3.2 Logo symbol
+
+Create an original, minimal geometric eye symbol.
+
+The eye must be constructed from a carefully designed combination of thin geometric lines and subtle circuit-inspired elements.
+
+The symbol concept:
+
+- A geometric eye outline.
+- Clean, deliberate line construction.
+- Circuit-inspired extensions where appropriate.
+- A central point representing focus, observation, or a detected signal.
+- Balanced proportions.
+- Strong silhouette.
+- Excellent readability at different sizes.
+- A design that can be reproduced as a vector.
+- A design that works on black, white, and grayscale backgrounds.
+
+The logo must be visually coherent and must not resemble an automatically generated cybersecurity logo.
+
+### Avoid these interpretations
+
+Do NOT create:
+
+- A realistic human eye.
+- An eyeball illustration.
+- A detailed iris.
+- A literal camera icon.
+- A CCTV camera.
+- A shield with an eye.
+- A lock with an eye.
+- A skull.
+- A hacker mask.
+- A hooded figure.
+- An overly complicated circuit-board illustration.
+- An icon made of random circuit branches.
+- A generic AI neural network symbol.
+- An infinity symbol.
+- A generic technology hexagon.
+- A random combination of disconnected shapes.
+
+The logo should be geometric, clean, simple, and intentional.
+
+Prefer creating the logo using SVG, vector shapes, CSS, or another lightweight implementation that preserves crisp edges and allows animation.
+
+Do not use an emoji as the logo.
+
+Do not use an external stock logo.
+
+Do not use an image generated elsewhere that cannot be adapted to the existing application.
+
+The logo must be part of the actual application implementation.
+
+## 3.3 Logo construction and animation readiness
+
+Design the logo so its components can be animated independently.
+
+Possible components:
+
+- Central point.
+- Upper contour.
+- Lower contour.
+- Circuit-inspired segments.
+- Final enclosing eye shape.
+- Wordmark.
+
+The logo should remain recognizable when:
+
+- Only the central point is visible.
+- Only some geometric lines have been drawn.
+- The complete symbol is visible without the wordmark.
+- The wordmark appears independently.
+- The logo is used in a small loading or application context.
+
+Keep the construction simple enough to animate reliably without excessive SVG complexity.
+
+## 3.4 Typography
+
+The Black Watch Interactive wordmark must use a carefully selected typographic treatment.
+
+Typography should feel:
+
+- Contemporary.
+- Precise.
+- Elegant.
+- Technological without being stereotypically futuristic.
+- Professional.
+- Discreet.
+- Distinctive.
+
+Use restrained letter spacing.
+
+The wordmark should not look like a random uppercase heading.
+
+Do not use exaggerated sci-fi fonts.
+
+Do not use fonts associated with generic AI dashboards.
+
+Do not use excessively wide, extremely thin, or unreadable letterforms.
+
+The studio name must be readable and should not be visually subordinate to decorative effects.
+
+Use a font that is already available in the project when appropriate. If a new font is necessary, choose a practical, compatible font with an appropriate licensing profile and avoid relying on external runtime requests.
+
+## 3.5 Studio color palette
+
+Use the following studio palette as the identity foundation:
+
+- Deep black: primary background.
+- Neutral white: primary text and logo.
+- Cold gray: secondary visual elements.
+- Muted cold blue: small accents and selected highlights.
+
+The blue must be restrained.
+
+Do not use bright cyan neon.
+
+Do not use saturated blue gradients.
+
+Do not turn the logo into a glowing hologram.
+
+Do not use a large blue light beam.
+
+Do not use excessive bloom.
+
+Do not use animated particles.
+
+Do not use multiple competing accent colors.
+
+The studio logo should remain effective in a purely monochrome version.
+
+The cold blue should be an optional subtle accent, not a mandatory fill for every logo component.
+
+---
+
+# 4. CREATE A CINEMATIC STUDIO INTRODUCTION
+
+Implement an actual opening sequence before the main game menu.
+
+The sequence must feel like the opening of a real independent video game.
+
+It must not resemble:
+
+- A website splash screen.
+- A SaaS onboarding screen.
+- A loading dashboard.
+- A template animation.
+- A promotional landing page.
+- A generic AI-generated logo reveal.
+- A long presentation.
+
+The intro should be short, carefully timed, cinematic, and memorable.
+
+Its purpose is to establish the game's identity before the player enters the world.
+
+## 4.1 Opening sequence structure
+
+Implement the following sequence:
+
+### Phase 1 — Black screen
+
+Begin with a completely black screen.
+
+No UI.
+
+No visible buttons.
+
+No gameplay HUD.
+
+No menu.
+
+No unnecessary text.
+
+Allow a short moment of silence or subtle atmospheric audio.
+
+The black screen should feel intentional, not like a broken loading screen.
+
+### Phase 2 — Central point
+
+A small, precise point appears near the center of the screen.
+
+The point should be white or subtly cold blue.
+
+Avoid large glowing effects.
+
+The point may fade in, increase slightly in intensity, or perform a restrained pulse.
+
+The motion should be deliberate and controlled.
+
+### Phase 3 — Geometric construction
+
+Thin lines begin forming the geometric eye symbol.
+
+The construction must be smooth and carefully timed.
+
+Lines should appear as if the symbol is being drawn or assembled.
+
+The movement must have clear visual logic.
+
+Do not randomly animate individual circuit lines.
+
+Do not create excessive movement.
+
+Do not use a rapid glitch sequence.
+
+The eye should emerge from a clean geometric construction.
+
+### Phase 4 — Logo completion
+
+The complete eye symbol becomes visible.
+
+The central point remains subtly emphasized.
+
+The completed logo should briefly hold on screen.
+
+The player must have enough time to recognize it.
+
+### Phase 5 — Wordmark reveal
+
+Reveal:
+
+BLACK WATCH INTERACTIVE
+
+The wordmark should appear through a simple, restrained transition.
+
+Possible techniques include:
+
+- A controlled opacity fade.
+- A subtle mask reveal.
+- A small horizontal movement.
+- A carefully timed appearance.
+
+Avoid:
+
+- Text scrambling.
+- Random letters.
+- Fake code.
+- Excessive glitching.
+- Digital rain.
+- Particle explosions.
+- Aggressive zooming.
+- RGB distortion.
+- Flashing effects.
+
+The wordmark should feel designed, not animated for the sake of animation.
+
+### Phase 6 — Studio sound signature
+
+Create or integrate a short original sound signature synchronized with the logo completion.
+
+The sound should be minimal, distinctive, and memorable.
+
+It may use:
+
+- A subtle electronic tonal element.
+- A short low-frequency texture.
+- A clean signal-like sound.
+- A restrained mechanical or digital sound.
+- A carefully layered transition.
+
+The audio must not be loud, harsh, or excessively dramatic.
+
+Do not use copyrighted game studio audio.
+
+Do not imitate a specific existing studio sound signature.
+
+Do not use a generic notification sound as the studio signature.
+
+### Phase 7 — Transition
+
+After the logo has completed its presentation, transition smoothly into the next scene.
+
+The next scene should be the game's own introduction.
+
+Do not immediately display the main menu.
+
+The transition should feel intentional and cinematic.
+
+---
+
+# 5. THE MONITOR TURNING ON — TRANSITION INTO THE GAME WORLD
+
+After the Black Watch Interactive introduction, transition into a scene representing the player's computer environment.
+
+The monitor turning on should be a central visual element of the transition.
+
+The intended concept:
+
+The screen is initially dark.
+
+A subtle physical or electronic sound is heard.
+
+The monitor activates.
+
+The display gradually becomes visible.
+
+The desktop appears.
+
+The main game menu is revealed as part of the computer/game environment.
+
+The transition should communicate that the player is entering a digital world.
+
+## 5.1 Monitor activation
+
+Use the existing game environment if it already provides a suitable visual foundation.
+
+Do not create an entirely new environment without first evaluating the existing implementation.
+
+The monitor animation may include a restrained combination of:
+
+- Screen activation.
+- A brief brightness transition.
+- A subtle horizontal or vertical screen reveal.
+- A short display flicker, only if appropriate.
+- A transition from black to the desktop.
+- A realistic or stylized monitor activation sound.
+
+Do not exaggerate the CRT effect.
+
+Do not use extreme scanlines.
+
+Do not distort the screen heavily.
+
+Do not create a fake VHS effect.
+
+Do not turn the entire game into a retro CRT simulation.
+
+If the existing environment is pixel-art-based, preserve the original artistic direction and integrate the monitor activation into it.
+
+## 5.2 Menu reveal
+
+The main menu should appear after the monitor activation.
+
+The menu should retain the game's established visual identity.
+
+The opening sequence must lead naturally into the existing menu and must not create an entirely unrelated screen.
+
+Avoid a sudden transition into a generic centered card with a list of large rounded buttons.
+
+The menu should feel like part of the game.
+
+Maintain the existing navigation and functionality.
+
+---
+
+# 6. INTRODUCTION TIMING AND PLAYER CONTROL
+
+The studio introduction must be concise.
+
+Target duration: approximately 3–6 seconds.
+
+The complete transition from the studio logo to the game menu may be slightly longer if the monitor activation is included, but it must not become unnecessarily slow.
+
+Implement the following controls and behavior:
+
+- The introduction must be skippable.
+- A clear skip interaction should be available without dominating the screen.
+- The skip interaction must not be a large generic CTA.
+- Skip should work using the appropriate keyboard input and/or mouse interaction.
+- If the player skips, transition cleanly into the next scene.
+- Do not leave animation state partially completed.
+- Do not leave audio playing after the sequence is skipped.
+- Do not leave hidden overlays blocking the menu.
+- Do not allow the intro to trigger multiple times simultaneously.
+- Prevent animation and navigation race conditions.
+
+If the studio introduction is shown on every new launch, provide an option to skip it.
+
+Consider showing the studio logo only on the first launch of a saved game or session, while preserving the option to replay it in settings or an appropriate game information section.
+
+Use the existing persistence architecture.
+
+Do not create an unrelated persistence system for this feature.
+
+---
+
+# 7. REMOVE THE PREDEFINED PLAYER IDENTITY CONFLICT
+
+The existing game includes a player profile customization system.
+
+The player can customize information such as:
+
+- Display name.
+- Username or handle.
+- Profile picture.
+- Avatar.
+- Other existing profile settings.
+
+However, the game currently contains narrative elements that appear to define a protagonist with a predefined name, location, background, or identity.
+
+This creates an inconsistency.
+
+The player should be the protagonist.
+
+The game must not assume that the player's customized profile is unrelated to the narrative character.
+
+## 7.1 Audit all predefined protagonist references
+
+Inspect the entire existing project for hardcoded protagonist information.
+
+Identify:
+
+- Fixed protagonist names.
+- Fixed usernames.
+- Fixed profile images.
+- Fixed locations of origin.
+- Fixed personal histories.
+- Fixed occupations.
+- Fixed biographical information.
+- Dialogue that assumes a predefined identity.
+- Case descriptions that refer to an invented protagonist background.
+- Profile components that display conflicting identities.
+- NPC messages that reference inconsistent names.
+- Reports that use hardcoded player information.
+- Notifications that use hardcoded player information.
+
+Do not merely change one visible screen.
+
+Inspect the existing references throughout the project.
+
+## 7.2 Player identity must come from one authoritative source
+
+Use the existing player profile data structure as the authoritative identity source.
+
+The customized display name, username, and avatar should be retrieved from the same existing profile system throughout the game.
+
+Do not create duplicated profile state.
+
+Do not create independent identity values for the desktop, phone, browser, social media, reports, and messages.
+
+All relevant UI components should consume the existing profile information.
+
+If a player has not configured a name or avatar, use a neutral fallback that does not invent a biography.
+
+## 7.3 Remove unnecessary biographical assumptions
+
+The game must not assume that the player:
+
+- Is from a particular city.
+- Recently moved to a particular location.
+- Has a predetermined family.
+- Has a predetermined occupation.
+- Has a fixed personal history.
+- Has a fixed social identity.
+- Has a specific real-world background.
+
+Unless a detail has been explicitly established as a player-controlled option or is essential to the game's narrative, do not invent personal facts about the player.
+
+The game can still establish a role.
+
+For example, the player may be an individual who receives investigation requests, communicates with characters, explores digital information, and investigates cases.
+
+This role is sufficient.
+
+The game does not need to force a detailed biography to establish narrative context.
+
+## 7.4 Preserve narrative continuity
+
+Do not remove all story context.
+
+The goal is to make the narrative compatible with the player's identity.
+
+NPCs should be able to address the player naturally.
+
+Use the player's display name where appropriate.
+
+Use the username in interfaces where a username is expected.
+
+Use the profile picture wherever appropriate.
+
+If the player's name is unavailable, use natural dialogue that does not require a name.
+
+Avoid repetitive name insertion.
+
+Do not force the player's username into every sentence.
+
+The result must feel like natural conversations between characters.
+
+---
+
+# 8. ELIMINATE GENERIC AI-GENERATED WRITING
+
+Conduct a focused audit of visible game text.
+
+The game currently contains or may contain generic phrases that resemble AI-generated writing.
+
+Examples of undesirable writing patterns include:
+
+- "The truth is hidden in plain sight."
+- "Every click matters."
+- "Trust no one."
+- "The digital world is full of secrets."
+- "Nothing is what it seems."
+- "Uncover the truth."
+- "The truth awaits."
+- "Your journey begins."
+- "Investigate. Discover. Solve."
+- "The world is watching."
+- "Every decision has consequences."
+
+These phrases are examples of the style to avoid, not necessarily a list of exact strings to delete blindly.
+
+## 8.1 Writing style
+
+Game writing should feel human, contextual, and specific.
+
+Prefer:
+
+- Natural dialogue.
+- Short, contextually relevant instructions.
+- Realistic messages.
+- Character-specific vocabulary.
+- Specific descriptions.
+- Information that serves a purpose.
+- Occasional humor where appropriate.
+- Imperfect natural communication.
+- Different voices and rhythms.
+- Realistic internet language.
+- Situational tension instead of dramatic slogans.
+
+Avoid:
+
+- Repeated dramatic sentences.
+- Generic motivational language.
+- Artificially mysterious dialogue.
+- Every character sounding like a narrator.
+- Every case using the same dramatic tone.
+- Overexplaining obvious situations.
+- Repeating the game's philosophy to the player.
+- Constantly describing ordinary events as extraordinary.
+- Generic descriptions of "the digital world."
+- Fake urgency that has no narrative purpose.
+
+## 8.2 Character dialogue
+
+Review existing dialogue and improve the worst examples.
+
+Characters must have distinct communication styles.
+
+A character using a messaging app should not sound like a game tutorial unless they are intentionally delivering tutorial information.
+
+A shop owner should sound like a shop owner.
+
+A friend should sound like a friend.
+
+A person asking for help should sound natural.
+
+A suspicious person should not immediately sound suspicious through exaggerated writing.
+
+A legitimate situation should not be artificially dramatic.
+
+The player should infer meaning from context rather than being told everything through dramatic narration.
+
+Do not rewrite all narrative content unnecessarily.
+
+Preserve meaningful existing content, character details, case facts, and evidence.
+
+Perform targeted editorial improvements.
+
+---
+
+# 9. TYPOGRAPHY AND FONT SYSTEM — CONTEXTUAL, PROFESSIONAL AND READABLE
+
+The existing typography requires a comprehensive review.
+
+Some interfaces currently use fonts that do not fit their environment, including serif-like or stylized fonts where a modern computer interface would normally use a clean sans-serif font.
+
+Typography must be selected according to the context.
+
+Do not use the same font for every part of the game.
+
+Do not use a futuristic font simply because the game includes technology.
+
+Do not use a monospaced font for ordinary UI text.
+
+Do not use decorative typography in browser interfaces.
+
+Do not use a serif font in a modern operating-system UI unless a specific site intentionally uses one.
+
+## 9.1 Desktop and operating system
+
+Use a clean, familiar, highly readable sans-serif font.
+
+The desktop must resemble a contemporary computer environment.
+
+Suitable font directions include:
+
+- Segoe UI.
+- Inter.
+- Arial.
+- A comparable system sans-serif font.
+
+Use the existing font infrastructure whenever practical.
+
+The desktop must not look like a futuristic game HUD.
+
+## 9.2 Browser
+
+The browser should use conventional web UI typography.
+
+Use:
+
+- Clean sans-serif typography.
+- Readable body text.
+- Standard text sizes.
+- Appropriate weights.
+- Consistent line height.
+- Familiar hierarchy.
+
+The browser must feel like an actual browser that could exist on a computer.
+
+Avoid:
+
+- Decorative headings everywhere.
+- Serif fonts for browser navigation.
+- Futuristic fonts for normal webpage text.
+- Excessive letter spacing.
+- Unreadable tiny text.
+
+## 9.3 Phone
+
+The phone should use mobile-native typography conventions.
+
+Text must be readable at the simulated device size.
+
+Use appropriate:
+
+- Header hierarchy.
+- Message text sizes.
+- App labels.
+- Navigation labels.
+- Contact names.
+- Notification typography.
+
+The phone must not feel like a desktop dashboard squeezed into a small screen.
+
+## 9.4 Social applications
+
+Each social application may have a distinct typographic personality, but differences should be restrained.
+
+Typography must serve the application identity.
+
+Do not randomly change fonts between apps.
+
+## 9.5 E-commerce interfaces
+
+Use conventional commercial typography.
+
+Prioritize:
+
+- Price readability.
+- Product information.
+- Seller details.
+- Review content.
+- Buttons.
+- Navigation.
+- Product descriptions.
+
+Do not use decorative fonts for critical transactional information.
+
+## 9.6 Main menu and studio logo
+
+The studio logo and game title are the only areas where more distinctive display typography may be appropriate.
+
+The studio wordmark must be designed separately from the game title.
+
+The game title Você Clicaria? must preserve its own identity.
+
+Do not allow the Black Watch Interactive wordmark to replace or overpower the game title.
+
+## 9.7 Monospaced typography
+
+Reserve monospace fonts for elements such as:
+
+- Identifiers.
+- Timestamps.
+- IP-like technical details.
+- File metadata.
+- Technical logs.
+- Small data displays.
+- Code-like content where appropriate.
+
+Do not use monospace for:
+
+- All buttons.
+- All headings.
+- All paragraphs.
+- All conversation text.
+- All application navigation.
+
+## 9.8 Font architecture
+
+Review the existing font definitions.
+
+Establish a small, coherent font system with documented roles.
+
+Avoid loading multiple unnecessary font families.
+
+Avoid external font dependencies that could fail when the game is offline.
+
+Do not use remote font loading as a mandatory runtime dependency.
+
+Prefer fonts already installed, bundled, or available through the current project architecture.
+
+If adding a font asset, ensure its licensing is compatible with the project and its use is technically appropriate.
+
+---
+
+# 10. VISUAL ART DIRECTION — REMOVE THE GENERIC AI GAME LOOK
+
+This section is extremely important.
+
+The project must not visually resemble a generic game generated by Google AI Studio.
+
+Google AI Studio tends to produce repeated visual patterns across unrelated projects.
+
+Common patterns to actively avoid:
+
+- Excessive rounded cards.
+- Large card-based dashboards.
+- Generic application grids.
+- Gradient backgrounds.
+- Purple, cyan, or blue neon gradients.
+- Glowing outlines.
+- Glassmorphism used everywhere.
+- Excessive shadows.
+- Decorative circles.
+- Floating particles.
+- Generic futuristic icons.
+- Repeated centered headings.
+- Oversized subtitle text.
+- Every page having the same layout.
+- Every feature being placed inside a card.
+- Generic "hero section" layouts.
+- Repeated CTA buttons.
+- Fake technical statistics.
+- Generic AI-style onboarding screens.
+- Repeated dramatic microcopy.
+- Excessively symmetrical layouts.
+- Unnecessary empty space.
+- Excessively rounded controls.
+- Inconsistent spacing.
+- Repeated component templates for unrelated interfaces.
+
+The game should have its own visual language.
+
+## 10.1 Design with purpose
+
+Every UI element must have a reason to exist.
+
+Do not add decorative UI elements just to make a screen look more complex.
+
+Do not create artificial complexity to make the game look futuristic.
+
+Do not create a fake technical interface if the actual interaction does not use it.
+
+Do not place fake system logs, fake processing indicators, fake statistics, or fake data on screen merely for aesthetic purposes.
+
+The player must be able to understand what is real within the fictional system and what is decorative.
+
+## 10.2 Layout diversity
+
+Different environments should have different layout structures.
+
+The desktop, browser, phone, messaging applications, social networks, shopping sites, video platforms, and investigation tools must not all use the same layout template.
+
+Do not turn all applications into a collection of cards.
+
+Use layouts appropriate to the application.
+
+Examples:
+
+- Browser: tab strip, address bar, page content, navigation.
+- Messaging: conversation list, chat view, message bubbles, timestamps.
+- Social feed: posts, profile information, comments, media, reactions.
+- E-commerce: product listings, product detail pages, seller information, pricing.
+- Video platform: video player, channel information, comments, recommendations.
+- Investigation: evidence list, contextual detail, relationships, decisions.
+- Phone: device-level navigation and app structure.
+- Desktop: windows, taskbar, system-level interactions.
+
+The layouts must be visually and functionally distinct.
+
+---
+
+# 11. PIXEL ART AND MODERN DIGITAL INTERFACES — DEFINE A CONSISTENT RULE
+
+The game uses a combination of pixel-art physical environments and modern digital UI.
+
+This combination can work well, but only when it is intentional.
+
+Review the existing assets and determine where each visual style belongs.
+
+## 11.1 Physical environment
+
+Pixel art may be used for:
+
+- The protagonist.
+- Physical room elements.
+- Character portraits.
+- Environmental details.
+- Animations representing physical activity.
+- Atmospheric environmental scenes.
+- Selected narrative illustrations.
+
+Preserve the existing pixel-art identity where it is already effective.
+
+Do not replace pixel art with generic realistic stock illustrations.
+
+Do not introduce unrelated art styles.
+
+## 11.2 Digital environment
+
+Modern digital interfaces may use conventional UI design.
+
+Examples:
+
+- Desktop.
+- Browser.
+- Websites.
+- Phone applications.
+- Social networks.
+- Messaging.
+- E-commerce.
+- Video platforms.
+- System settings.
+- Notifications.
+
+These interfaces must look like plausible software.
+
+They should use appropriate typography, spacing, proportions, navigation, content structure, and controls.
+
+## 11.3 Intentional visual separation
+
+Pixel art and modern digital UI may coexist when they represent different layers of the experience.
+
+For example:
+
+- A pixel-art protagonist physically exists in the room.
+- The protagonist interacts with a modern digital computer.
+- The computer displays conventional software interfaces.
+- The phone uses modern mobile UI.
+- The environment provides atmospheric pixel-art context.
+
+This separation can become a defining visual characteristic of the game.
+
+Avoid random mixtures within the same interface.
+
+Do not use pixel-art elements inside a modern website unless the website itself has a deliberate reason to use that aesthetic.
+
+Do not apply pixel-art filters to all UI.
+
+Do not make the entire desktop pixelated merely because the environment uses pixel art.
+
+---
+
+# 12. MENU AND GAME TITLE — REFINEMENT WITHOUT A COMPLETE REPLACEMENT
+
+Review the existing main menu.
+
+The title Você Clicaria? must have a distinctive identity.
+
+The menu must feel like a real game menu rather than a website landing page.
+
+## 12.1 Title treatment
+
+The title must have:
+
+- Appropriate visual hierarchy.
+- A distinct typographic identity.
+- Controlled spacing.
+- A clear silhouette.
+- Good readability.
+- A restrained relationship with the Black Watch Interactive logo.
+
+Do not simply use a generic font with the title written in uppercase.
+
+Do not create an excessively futuristic title.
+
+Do not use text gradients.
+
+Do not use glowing neon letters.
+
+Do not create an unnecessary subtitle on every screen.
+
+Do not add generic slogans.
+
+## 12.2 Menu layout
+
+Preserve the existing menu functionality.
+
+Review the composition.
+
+The menu should feel like a game with atmosphere and personality.
+
+Avoid generic centered cards.
+
+Avoid excessive buttons.
+
+Avoid unnecessary menu descriptions.
+
+Avoid generic labels such as:
+
+"Start your journey."
+
+"Explore the truth."
+
+"Enter the digital world."
+
+Use concise, functional labels appropriate to the game.
+
+The player should immediately understand how to:
+
+- Start or continue.
+- Access cases.
+- View progress.
+- Customize their profile, if applicable.
+- Access settings.
+- View credits or game information.
+
+Do not break existing menu functionality.
+
+---
+
+# 13. AUDIO IDENTITY FOR THE STUDIO INTRO
+
+Create a unique audio signature for Black Watch Interactive.
+
+This must be separate from the game's normal interface sounds.
+
+The studio signature should be:
+
+- Short.
+- Recognizable.
+- Subtle.
+- Clean.
+- Controlled.
+- Non-intrusive.
+- Appropriate for the logo animation.
+
+It should not resemble a notification.
+
+It should not be excessively bass-heavy.
+
+It should not contain aggressive glitch effects.
+
+It should not use a generic sound effect that appears throughout the rest of the game.
+
+If audio is synthesized using the existing Web Audio infrastructure, ensure that:
+
+- It works within browser audio restrictions.
+- It does not play before the appropriate user interaction when prohibited.
+- It respects the game's audio settings.
+- It does not produce harsh frequencies.
+- It has a controlled volume envelope.
+- It does not create persistent audio nodes or memory leaks.
+- It stops correctly when the intro is skipped.
+- It does not overlap unintentionally with the menu soundtrack.
+
+If the game already has audio assets and infrastructure, reuse and extend them appropriately.
+
+Do not create a separate audio engine for this feature.
+
+---
+
+# 14. TECHNICAL IMPLEMENTATION REQUIREMENTS
+
+You are modifying the existing application.
+
+Before implementation:
+
+1. Inspect the repository structure.
+2. Identify the current main menu.
+3. Identify the existing game startup flow.
+4. Identify the existing desktop and physical environment.
+5. Identify the profile customization system.
+6. Identify the existing identity data structure.
+7. Identify how profile data is persisted.
+8. Identify the existing font definitions.
+9. Identify the existing animation infrastructure.
+10. Identify the existing audio infrastructure.
+11. Identify existing intro/loading components.
+12. Identify the existing navigation and state management.
+13. Identify the current save/progression system.
+14. Identify hardcoded protagonist identity references.
+15. Identify visual components that produce generic AI-generated patterns.
+
+Do not make assumptions about the architecture.
+
+Do not duplicate existing systems.
+
+Do not migrate frameworks.
+
+Do not rewrite the entire application.
+
+Implement the changes within the current architecture.
+
+## 14.1 Component architecture
+
+Use modular components when appropriate.
+
+Possible components include:
+
+- BlackWatchIntro.
+- BlackWatchLogo.
+- BlackWatchWordmark.
+- MonitorActivationSequence.
+- IntroSequenceController.
+
+These are conceptual component names.
+
+Use the existing project naming conventions and component organization.
+
+Do not create all of these components if the current architecture can accomplish the feature more cleanly.
+
+Avoid a monolithic component containing all animation, audio, navigation, state, and visual logic.
+
+## 14.2 Animation implementation
+
+Use the existing animation library and conventions.
+
+Animations should:
+
+- Have clear start and end states.
+- Avoid unnecessary rerenders.
+- Avoid overlapping sequences.
+- Support skip.
+- Support reduced motion.
+- Clean up on unmount.
+- Avoid broken states after navigation.
+- Be responsive.
+- Remain smooth on ordinary hardware.
+
+Use CSS, SVG animation, Motion, or the project's existing animation tools where appropriate.
+
+Do not introduce a new animation dependency.
+
+## 14.3 Persistence
+
+Use the existing persistence system.
+
+Do not create a new storage layer.
+
+If the game stores the intro completion state, make sure the behavior is consistent.
+
+Avoid resetting existing player progress.
+
+Do not reset case data.
+
+Do not reset achievements.
+
+Do not reset the player profile.
+
+Do not change the save format unnecessarily.
+
+If a save migration is genuinely required, implement it safely and compatibly.
+
+## 14.4 Offline reliability
+
+The game must remain functional without external network dependencies.
+
+The logo must be locally implemented.
+
+The intro must work offline.
+
+Fonts must not require a live remote request.
+
+Audio must not depend on an external service.
+
+Do not add API calls.
+
+Do not introduce a backend.
+
+Do not introduce runtime generative AI.
+
+---
+
+# 15. ACCESSIBILITY AND USER EXPERIENCE
+
+The introduction must be accessible.
+
+Implement or preserve:
+
+- Keyboard interaction.
+- Skip behavior.
+- Reduced-motion support.
+- Readable contrast.
+- Non-flashing transitions.
+- Sensible audio volume.
+- Proper focus behavior after the sequence.
+- No accidental interaction with hidden menu controls during the intro.
+
+The skip interaction should not require pixel-perfect timing.
+
+If the player skips the intro, the game must immediately transition to a stable, fully rendered menu state.
+
+The intro should not prevent the player from accessing the game.
+
+---
+
+# 16. PERFORMANCE AND QUALITY
+
+The introduction should be lightweight.
+
+Avoid:
+
+- Large video files.
+- Heavy animation frameworks.
+- Excessive SVG filters.
+- Large particle systems.
+- Repeated timers.
+- Unnecessary DOM elements.
+- Excessive reactivity.
+- Unnecessary image assets.
+- Remote resources.
+- Continuous animation after completion.
+
+The logo animation should be efficient.
+
+The game should remain responsive.
+
+---
+
+# 17. IMPLEMENTATION SCOPE
+
+This phase is specifically about:
+
+- Black Watch Interactive studio identity.
+- Logo design and implementation.
+- Cinematic studio introduction.
+- Monitor activation transition.
+- Intro skip and replay behavior.
+- Integration into the existing startup flow.
+- Player identity consistency.
+- Removing predefined protagonist assumptions.
+- Improving generic AI-style writing.
+- Typography consistency.
+- Contextual typography.
+- Visual art direction.
+- Reducing generic AI UI patterns.
+- Menu identity refinement.
+- Pixel-art and modern UI consistency.
+- Audio refinement for the intro.
+- Testing and quality assurance.
+
+Do NOT implement the following in this phase:
+
+- The entire phone system.
+- A new phone application ecosystem.
+- A new game economy.
+- A virtual currency system.
+- A cosmetics shop.
+- A new progression system.
+- New investigation cases.
+- A new backend.
+- Multiplayer.
+- External APIs.
+- Runtime AI features.
+- A complete game rewrite.
+- A framework migration.
+- A new save system.
+
+Those features belong to separate development phases.
+
+Do not let the scope expand.
+
+---
+
+# 18. VISUAL QUALITY CONTROL — CRITICAL
+
+Before finalizing, perform a visual audit of the implementation.
+
+Ask yourself:
+
+- Does the studio logo look original?
+- Does it look like a real independent game developer?
+- Does the eye symbol feel deliberate rather than generated?
+- Is the logo recognizable at small sizes?
+- Does the intro feel cinematic?
+- Is the animation too long?
+- Is the sound memorable without being intrusive?
+- Does the monitor transition feel natural?
+- Does the game menu still feel like the same game?
+- Is the title identity stronger?
+- Are the fonts appropriate for their environments?
+- Is the browser typography conventional and readable?
+- Is the phone typography appropriate?
+- Are there any unnecessary serif fonts?
+- Are there futuristic fonts being used without justification?
+- Are there generic slogans?
+- Are there repeated AI-style phrases?
+- Are there generic dashboard cards?
+- Are there excessive gradients?
+- Are there unnecessary glows?
+- Are there excessive rounded cards?
+- Are interfaces unnecessarily symmetrical?
+- Does pixel art coexist with modern interfaces consistently?
+- Are character identity references consistent with the player profile?
+- Did any existing gameplay functionality break?
+- Does the intro skip work?
+- Does the intro replay work?
+- Does the application work offline?
+- Does saved progress remain intact?
+
+If any answer indicates a problem, refine the implementation before finishing.
+
+---
+
+# 19. REQUIRED IMPLEMENTATION WORKFLOW
+
+Follow this sequence:
+
+### Step 1 — Inspect
+
+Inspect the existing codebase, architecture, visual systems, profile system, startup flow, fonts, animation, audio, persistence, and existing screens.
+
+### Step 2 — Identify
+
+Identify the most important inconsistencies and areas that require improvement.
+
+Do not assume every existing component needs replacement.
+
+### Step 3 — Establish the creative direction
+
+Implement the Black Watch Interactive identity according to the specifications above.
+
+### Step 4 — Design
+
+Develop the logo and intro sequence using the existing application architecture.
+
+### Step 5 — Integrate
+
+Integrate the sequence into the existing game startup flow.
+
+### Step 6 — Refine
+
+Improve typography, player identity consistency, menu composition, writing, visual consistency, and the pixel-art/modern-interface relationship.
+
+### Step 7 — Validate
+
+Test the introduction, skip, replay, persistence, navigation, audio, reduced motion, keyboard interaction, and existing gameplay.
+
+### Step 8 — Fix
+
+Resolve implementation errors, visual inconsistencies, broken functionality, and performance issues.
+
+### Step 9 — Finalize
+
+Finish the implementation.
+
+Do not stop after writing a plan.
+
+Do not merely provide a design proposal.
+
+Do not describe what you would implement without implementing it.
+
+Do not return a list of recommendations as a substitute for actual code changes.
+
+---
+
+# 20. FINAL EXPECTED RESULT
+
+The final result must make the player feel that Você Clicaria? was developed by a real fictional game studio with a deliberate identity.
+
+The experience should begin with a short, memorable Black Watch Interactive logo introduction.
+
+The player should then transition naturally into the game's computer environment.
+
+The game title and menu should feel distinctive.
+
+The player identity should be coherent across the game.
+
+The typography should fit each environment.
+
+The writing should sound natural.
+
+The UI should not resemble generic AI-generated dashboard layouts.
+
+Pixel art and modern interfaces should coexist through a clear artistic rule.
+
+The studio identity should be recognizable and reusable.
+
+The opening should be cinematic without being excessive.
+
+Most importantly:
+
+**Do not make the game look like a Google AI Studio project.**
+
+Make it look like a game designed by a creative team with a clear artistic vision, a coherent identity, and deliberate choices.
+
+Inspect, implement, integrate, test, refine, and finish the work directly inside the existing project.

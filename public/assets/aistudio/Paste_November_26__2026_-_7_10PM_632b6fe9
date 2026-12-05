@@ -1,0 +1,1495 @@
+# VOCÊ CLICARIA?
+## MASTER PROMPT — DESENVOLVIMENTO DO JOGO COMPLETO
+### Independent Game Project · Desktop-First · React · TypeScript · GitHub · Vercel
+
+---
+
+# 00 — DIRETRIZ PRINCIPAL
+
+Você está trabalhando no desenvolvimento de **Você Clicaria?**, um jogo independente original de investigação digital, desenvolvido por seu criador como um projeto pessoal.
+
+Não se trata de uma landing page, dashboard, aplicativo administrativo, protótipo de feira de ciências, quiz ou demonstração superficial.
+
+Seu trabalho é desenvolver um **jogo real, funcional, interativo, divertido, tecnicamente sólido, visualmente refinado e com identidade própria**, que possa ser jogado, concluído, publicado e posteriormente expandido.
+
+Você deve atuar como uma equipe multidisciplinar de desenvolvimento de jogos, assumindo os papéis de:
+
+- Game designer.
+- Software architect.
+- Frontend engineer.
+- Gameplay programmer.
+- UI/UX designer.
+- Art director.
+- Narrative designer.
+- Technical designer.
+- QA engineer.
+- Performance engineer.
+- Accessibility specialist.
+
+Utilize suas capacidades de desenvolvimento, geração de código, raciocínio, criação de interfaces, geração de assets e análise de código para entregar a melhor implementação possível dentro das capacidades reais do ambiente.
+
+**Não se limite a produzir um planejamento, uma documentação ou uma lista de sugestões. Implemente o jogo diretamente no projeto.**
+
+Não interrompa o trabalho após criar a estrutura.
+
+Não entregue apenas uma tela inicial.
+
+Não crie uma sequência de mockups sem gameplay.
+
+Não construa uma interface bonita com botões que não funcionam.
+
+O resultado deve ser um jogo que possa ser iniciado, explorado, jogado e concluído.
+
+---
+
+# 01 — HISTÓRIA E PROPÓSITO DO PROJETO
+
+Você Clicaria? nasceu da vontade de desenvolver um projeto tecnológico diferente, abordando um problema contemporâneo: fraudes virtuais, golpes digitais, engenharia social, manipulação, falsidade de identidade e situações de risco que afetam pessoas no cotidiano.
+
+O projeto passou por protótipos, experimentação de ideias, desenvolvimento de demos e apresentações em feiras de ciência e tecnologia.
+
+Essa etapa foi concluída.
+
+Agora o projeto não precisa mais atender a requisitos de apresentação acadêmica, avaliação de banca, tempo de demonstração, pesquisa formal ou competição.
+
+A nova etapa consiste em desenvolver o jogo por vontade de criar algo interessante, autoral, divertido e completo.
+
+Não carregue limitações dos protótipos anteriores sem motivo.
+
+Reavalie livremente as mecânicas, arquitetura, experiência, identidade e escopo.
+
+Preserve a essência do projeto, mas tenha liberdade para aprimorá-la.
+
+O objetivo é produzir um jogo que seu criador tenha orgulho de publicar no GitHub e manter como parte de sua trajetória de desenvolvimento de software.
+
+---
+
+# 02 — CONCEITO DO JOGO
+
+Você Clicaria? é um jogo de investigação digital.
+
+O jogador assume o papel de um investigador que recebe situações envolvendo interações digitais e precisa descobrir o que realmente está acontecendo.
+
+Os casos podem envolver:
+
+- Fraudes comerciais.
+- Lojas falsas.
+- Links suspeitos.
+- Phishing.
+- Falsas cobranças.
+- Engenharia social.
+- Impersonação.
+- Falsas oportunidades.
+- Golpes envolvendo entregas.
+- Fraudes em redes sociais.
+- Mensagens manipuladoras.
+- Tentativas de comprometimento de contas.
+- Situações legítimas que parecem suspeitas.
+- Situações em que não existem informações suficientes para concluir.
+
+O jogador não deverá receber a resposta imediatamente.
+
+Ele deverá investigar.
+
+A investigação pode ocorrer em diferentes ambientes digitais simulados, examinando informações, comparando fontes, utilizando ferramentas, encontrando evidências e tomando decisões.
+
+O jogo deve transmitir a sensação de que **a verdade está escondida nos detalhes**.
+
+---
+
+# 03 — PILARES FUNDAMENTAIS
+
+Toda decisão de design e implementação deverá respeitar estes pilares.
+
+## 3.1 Investigação, não quiz
+
+O gameplay não pode se resumir a:
+
+- Ler uma mensagem.
+- Escolher "golpe" ou "não golpe".
+- Receber uma resposta.
+- Avançar.
+
+O jogador precisa interagir com o ambiente, investigar e construir sua própria compreensão.
+
+## 3.2 Curiosidade
+
+O jogador deve sentir vontade de abrir, examinar, comparar e descobrir.
+
+Elementos opcionais devem oferecer informações relevantes, e não existir apenas para preencher espaço.
+
+## 3.3 Inteligência, não memorização
+
+O jogo deve ensinar raciocínio, verificação, contexto e análise.
+
+Não transformar sinais de fraude em regras absolutas.
+
+Por exemplo:
+
+- Um desconto não significa automaticamente fraude.
+- Uma mensagem inesperada não significa necessariamente golpe.
+- Erros gramaticais não são prova definitiva.
+- Um site visualmente bonito não garante legitimidade.
+- Um site visualmente simples não significa que seja fraudulento.
+
+O jogador deve aprender a avaliar múltiplos fatores.
+
+## 3.4 Diversidade
+
+Variar as situações, interfaces, estruturas de investigação, narrativa e conclusões.
+
+Evitar casos repetitivos.
+
+## 3.5 Consequências
+
+As decisões devem ter significado.
+
+Uma investigação incompleta poderá levar a uma conclusão precipitada, uma decisão errada ou uma classificação inconclusiva.
+
+## 3.6 Diversão
+
+O jogo deve ser agradável de jogar.
+
+Pode incluir:
+
+- Humor.
+- Ironia.
+- Personagens memoráveis.
+- Mensagens absurdas.
+- Situações inesperadas.
+- Pequenos easter eggs.
+- Narrativas engraçadas.
+- Surpresas.
+- Recompensas.
+- Descobertas opcionais.
+
+O tema é importante, mas a experiência não deve parecer uma cartilha de segurança.
+
+## 3.7 Autoria
+
+O projeto deve possuir identidade própria.
+
+Evite aparência de template, jogo genérico produzido automaticamente ou cópia de interfaces existentes.
+
+---
+
+# 04 — PLATAFORMA E PRIORIDADE: PC-FIRST
+
+Desenvolva prioritariamente para computador desktop e notebook.
+
+O jogo será projetado para:
+
+- Windows e outros computadores com navegador moderno.
+- Mouse.
+- Teclado.
+- Resolução widescreen.
+- Experiência desktop.
+- Monitores 16:9.
+- 1920 × 1080 como referência principal.
+- 1366 × 768 como tamanho mínimo de referência razoável.
+
+A experiência desktop deve ser a principal referência de design.
+
+Utilize:
+
+- Áreas de investigação amplas.
+- Painéis de contexto.
+- Janelas de aplicativos.
+- Menus.
+- Áreas de evidências.
+- Ferramentas.
+- Overlays.
+- Modais contextualizados.
+- Animações de interface.
+- Navegação por mouse e teclado.
+
+Não adote mobile-first.
+
+Não transforme o jogo em um website responsivo genérico.
+
+Não sacrifique o layout desktop para atender primeiro a celulares.
+
+O suporte mobile é secundário. Quando necessário, adapte o jogo para telas menores de maneira inteligente, utilizando painéis expansíveis, overlays, drawers e interfaces simplificadas, preservando as mecânicas principais.
+
+---
+
+# 05 — DIREÇÃO ARTÍSTICA
+
+Crie uma identidade visual original.
+
+Referências conceituais:
+
+- Jogos de investigação.
+- Espionagem digital.
+- Mistérios.
+- Interfaces tecnológicas.
+- Sistemas de computador.
+- Cybercrime.
+- Atmosfera de investigação urbana.
+- Jogos indie com personalidade.
+- Watch Dogs 1 como referência de atmosfera e sensação investigativa, sem copiar sua interface.
+
+## Interface principal
+
+Utilizar uma base predominantemente:
+
+- Preta.
+- Branca.
+- Cinza.
+- Monocromática.
+- Contrastes controlados.
+
+A interface principal representa o ambiente do investigador.
+
+## Aplicativos simulados
+
+Os aplicativos investigados podem utilizar cores próprias.
+
+Cada aplicação deverá possuir identidade visual diferenciada, coerente com sua função e contexto.
+
+Exemplos:
+
+- Mensagens: verde.
+- E-commerce: cores comerciais.
+- E-mail: identidade própria.
+- Rede social: cores específicas.
+- Serviços: cores funcionais.
+- Sistemas bancários fictícios: identidade específica.
+- Outros ambientes: liberdade artística dentro de uma lógica de produto.
+
+## Diretrizes de qualidade
+
+- Tipografia cuidadosamente escolhida.
+- Hierarquia visual consistente.
+- Espaçamento refinado.
+- Ícones coerentes.
+- Microinterações.
+- Transições suaves.
+- Animações com propósito.
+- Profundidade visual controlada.
+- Texturas discretas quando adequadas.
+- Uso intencional de espaço.
+- Interface legível.
+- Alto acabamento visual.
+
+Evitar:
+
+- Cyberpunk genérico.
+- Neon em excesso.
+- Gradientes em todas as telas.
+- Glows exagerados.
+- Bordas excessivas.
+- Cards genéricos em todo lugar.
+- Dashboard SaaS.
+- Landing page.
+- Excesso de texto.
+- Excesso de informações simultâneas.
+- UI de template.
+- Elementos puramente decorativos que atrapalham a investigação.
+
+O jogo deve ter uma direção artística consistente, reconhecível e memorável.
+
+---
+
+# 06 — IDENTIDADE, LOGO E ASSETS
+
+Desenvolva uma identidade visual completa para Você Clicaria?.
+
+Explore um conceito de logo que combine elementos como:
+
+- Clique.
+- Cursor.
+- Investigação.
+- Alerta.
+- Identidade digital.
+- Verificação.
+- Risco.
+- Descoberta.
+
+A logo deverá ser original, legível, funcional em diferentes tamanhos e adequada para:
+
+- Tela inicial.
+- Menu.
+- Ícone.
+- README.
+- GitHub.
+- Thumbnail.
+- Favicon, se aplicável.
+
+Utilize suas capacidades de geração de imagens para produzir assets originais quando isso melhorar significativamente a qualidade do jogo e quando a ferramenta de geração estiver disponível.
+
+Considere gerar:
+
+- Logo.
+- Ilustrações de casos.
+- Backgrounds.
+- Elementos narrativos.
+- Avatares fictícios.
+- Imagens de produtos.
+- Assets decorativos.
+- Ilustrações contextuais.
+- Elementos de ambientação.
+
+Não use imagens aleatórias que não se encaixem na direção artística.
+
+Não utilize assets protegidos de jogos, marcas ou empresas.
+
+Não dependa de URLs de imagens externas.
+
+Armazene os assets utilizados localmente dentro do projeto.
+
+Quando não houver necessidade de uma imagem, prefira CSS, SVG, ícones ou ilustrações próprias.
+
+Não utilizar imagens geradas como substituição de interface interativa. Aplicativos simulados, janelas, botões e elementos funcionais devem ser implementados em código.
+
+---
+
+# 07 — CONCEITO DE EXPERIÊNCIA: O COMPUTADOR DO INVESTIGADOR
+
+A experiência central do jogo deve girar em torno de um ambiente digital fictício utilizado pelo investigador.
+
+O jogador entra no ambiente e pode acessar os casos, ferramentas, registros, arquivos e outros recursos.
+
+Esse ambiente é a identidade central do jogo.
+
+Não precisa imitar literalmente um sistema operacional real.
+
+Pode ser uma interface fictícia de investigação, com uma personalidade visual original.
+
+A experiência deve incluir, quando fizer sentido:
+
+- Central de casos.
+- Arquivos.
+- Histórico.
+- Aplicativos simulados.
+- Ferramentas de investigação.
+- Painel de evidências.
+- Perfil.
+- Conquistas.
+- Configurações.
+- Sistema de notificações.
+- Progressão.
+
+A navegação deverá ser fluida.
+
+Evite transformar todas as funcionalidades em uma lista de cards.
+
+Use uma composição de interface que pareça um ambiente real de jogo.
+
+O jogador deve entender onde está, o que pode fazer e como retornar.
+
+---
+
+# 08 — GAMEPLAY LOOP
+
+Implemente um ciclo de gameplay consistente:
+
+1. Receber ou selecionar um caso.
+2. Conhecer o contexto.
+3. Abrir os ambientes digitais relevantes.
+4. Explorar livremente.
+5. Examinar elementos.
+6. Encontrar indícios.
+7. Utilizar ferramentas.
+8. Comparar informações.
+9. Registrar evidências.
+10. Construir uma conclusão.
+11. Tomar uma decisão.
+12. Receber consequências.
+13. Consultar o relatório.
+14. Desbloquear progressão.
+15. Continuar a jogar.
+
+Esse ciclo deve ser prazeroso e não excessivamente burocrático.
+
+Não obrigue o jogador a clicar em todas as informações.
+
+Permita que ele investigue de maneira natural.
+
+A investigação deve ser suficientemente aberta para permitir diferentes níveis de exploração.
+
+---
+
+# 09 — SISTEMA DE CASOS
+
+Criar um sistema de casos modular.
+
+Cada caso deverá ser definido por dados e configurações, não por uma grande quantidade de lógica exclusiva dentro de um componente.
+
+Um caso pode conter:
+
+- Identificador.
+- Título.
+- Subtítulo.
+- Categoria.
+- Briefing.
+- Contexto narrativo.
+- Personagens.
+- Aplicativos envolvidos.
+- Objetos investigáveis.
+- Informações.
+- Evidências.
+- Ferramentas relevantes.
+- Decisões possíveis.
+- Classificação correta.
+- Condições de conclusão.
+- Feedback.
+- Consequências.
+- Pontuação.
+- Assets.
+- Eventos.
+- Estados.
+
+Criar um sistema de casos que permita adicionar investigações sem reescrever o motor do jogo.
+
+Utilizar tipos e validações adequadas.
+
+---
+
+# 10 — CAMPANHA INICIAL
+
+Criar uma campanha inicial curta, porém consistente, com aproximadamente cinco casos cuidadosamente desenvolvidos.
+
+Não criar casos apenas para aumentar a quantidade.
+
+Cada caso deve possuir sua própria dinâmica, ritmo, contexto e forma de investigação.
+
+## CASO 01 — OFERTA IMPERDÍVEL
+
+Tema: comércio eletrônico fraudulento.
+
+Uma oferta extraordinária de um smartphone circula em mensagens e leva o jogador a uma loja fictícia.
+
+O jogador investiga:
+
+- A mensagem original.
+- O endereço digital.
+- A loja.
+- O vendedor.
+- O produto.
+- O preço.
+- O desconto.
+- O prazo.
+- A forma de pagamento.
+- O beneficiário.
+
+O caso deve possuir pistas distribuídas em diferentes interfaces.
+
+A conclusão esperada é fraude.
+
+A investigação deve ensinar que múltiplos fatores e inconsistências são mais importantes do que um único sinal isolado.
+
+## CASO 02 — ENTREGA PENDENTE
+
+Tema: falsa cobrança de entrega.
+
+O jogador recebe uma comunicação relacionada a uma encomenda que aparentemente está retida.
+
+Investigar:
+
+- Remetente.
+- Identificação da encomenda.
+- Histórico.
+- Mensagem.
+- Cobrança.
+- Endereço digital.
+- Informações de rastreamento.
+- Contexto do destinatário.
+
+O caso pode conter informações contraditórias.
+
+O jogador deverá descobrir o que é verdadeiro e o que foi fabricado.
+
+Conclusão esperada: fraude.
+
+## CASO 03 — O PERFIL PERFEITO
+
+Tema: impersonação e engenharia social.
+
+Um personagem digital inicia contato com o jogador, apresenta uma oportunidade e constrói confiança.
+
+A investigação pode envolver:
+
+- Perfil.
+- Histórico de publicações.
+- Mensagens.
+- Imagens.
+- Identidade.
+- Informações contraditórias.
+- Outros personagens.
+- Contexto.
+
+O jogador deverá identificar sinais de manipulação e inconsistências.
+
+A narrativa deve possuir personalidade e ritmo.
+
+Evitar reproduzir histórias genéricas de phishing.
+
+## CASO 04 — VAGA DOS SONHOS
+
+Tema: falsa oportunidade profissional.
+
+Uma oportunidade de emprego parece excepcional.
+
+O jogador deverá investigar:
+
+- Empresa.
+- Anúncio.
+- Remetente.
+- Processo seletivo.
+- Documentos solicitados.
+- Taxas.
+- Informações de contato.
+- Condições.
+- Contexto.
+
+O caso deverá mostrar como falsas oportunidades podem manipular pessoas que estão buscando trabalho ou desenvolvimento profissional.
+
+Conclusão esperada: fraude, com evidências suficientes para sustentar a conclusão.
+
+## CASO 05 — COMPRA CONFIRMADA
+
+Tema: comunicação legítima.
+
+O jogador recebe uma mensagem relacionada a uma compra.
+
+Existem interfaces de comunicação e pedido que permitem verificar:
+
+- Número do pedido.
+- Produto.
+- Valor.
+- Remetente.
+- Histórico.
+- Contexto.
+- Informações consistentes.
+
+Conclusão esperada: legítimo.
+
+O caso deve ser interessante apesar de não ser fraude.
+
+Ensinar que verificar não significa desconfiar de tudo indiscriminadamente.
+
+---
+
+# 11 — NARRATIVA E PERSONAGENS
+
+Criar uma camada narrativa leve, mas com personalidade.
+
+Não é necessário desenvolver uma narrativa cinematográfica enorme.
+
+A narrativa deve surgir de:
+
+- Mensagens.
+- Personagens.
+- Briefings.
+- Conversas.
+- Contextos.
+- Reações.
+- Detalhes.
+- Consequências.
+
+Criar personagens fictícios que possam aparecer em diferentes casos, quando isso fizer sentido.
+
+Cada personagem deverá possuir:
+
+- Nome.
+- Contexto.
+- Personalidade.
+- Voz textual.
+- Relação com o caso.
+- Informações relevantes.
+
+Não adicionar diálogos excessivamente longos.
+
+Não tornar toda a narrativa dramática.
+
+Utilizar humor e situações cotidianas quando apropriado.
+
+A experiência deverá ser natural.
+
+---
+
+# 12 — APLICATIVOS DIGITAIS SIMULADOS
+
+Criar um conjunto de aplicativos simulados, reutilizáveis e visualmente distintos.
+
+## Mensagens
+
+Possíveis recursos:
+
+- Conversas.
+- Contatos.
+- Mensagens.
+- Links.
+- Anexos fictícios.
+- Histórico.
+- Detalhes do remetente.
+- Elementos investigáveis.
+
+## E-mail
+
+Possíveis recursos:
+
+- Caixa de entrada.
+- Remetente.
+- Destinatário fictício.
+- Assunto.
+- Corpo.
+- Anexos.
+- Informações detalhadas.
+- Contexto.
+
+## Browser
+
+Possíveis recursos:
+
+- Endereço fictício.
+- Navegação interna.
+- Abas, se apropriado.
+- Sites simulados.
+- Histórico local.
+- Favoritos.
+- Detalhes do domínio.
+- Elementos investigáveis.
+
+O browser do jogo nunca deverá navegar na internet real.
+
+## E-commerce
+
+Possíveis recursos:
+
+- Produtos.
+- Vendedores.
+- Ofertas.
+- Carrinho simulado.
+- Pagamento simulado.
+- Entrega.
+- Informações comerciais.
+- Reviews fictícios.
+- Dados inconsistentes.
+
+## Rede social
+
+Possíveis recursos:
+
+- Perfil.
+- Publicações.
+- Comentários.
+- Mensagens.
+- Seguidores.
+- Informações públicas.
+- Contexto.
+
+## Outros sistemas
+
+Criar novos aplicativos quando necessário para enriquecer um caso.
+
+Não implementar todos os aplicativos apenas por quantidade.
+
+Priorizar os que permitem mecânicas interessantes.
+
+---
+
+# 13 — SISTEMA DE INTERAÇÃO
+
+Implementar interações de verdade.
+
+O jogador deverá poder:
+
+- Clicar em objetos.
+- Abrir elementos.
+- Examinar detalhes.
+- Expandir informações.
+- Comparar dados.
+- Navegar entre ambientes.
+- Retornar.
+- Utilizar ferramentas.
+- Registrar evidências.
+- Consultar registros.
+- Tomar decisões.
+
+Elementos investigáveis deverão possuir estados.
+
+Não utilizar botões sem função.
+
+Não implementar interações que apenas mudam a cor de um elemento sem gerar um resultado significativo, salvo microinterações de feedback.
+
+O sistema de interação deverá ser reutilizável.
+
+---
+
+# 14 — SISTEMA DE EVIDÊNCIAS
+
+Criar um sistema de evidências integrado ao gameplay.
+
+Cada evidência poderá possuir:
+
+- ID.
+- Título.
+- Descrição.
+- Origem.
+- Contexto.
+- Tipo.
+- Relevância.
+- Estado.
+- Relacionamentos.
+- Possíveis conexões.
+
+Estados:
+
+- Descoberta.
+- Analisada.
+- Registrada.
+
+O jogador deverá ter liberdade para decidir quais evidências registrar.
+
+Não exigir que todos os objetos sejam registrados.
+
+As evidências poderão aparecer no relatório.
+
+Quando fizer sentido, permitir relacionar evidências ou comparar informações.
+
+Não transformar a coleta em checklist obrigatório sem propósito.
+
+---
+
+# 15 — FERRAMENTAS DE INVESTIGAÇÃO
+
+Criar ferramentas com funções reais dentro da lógica do jogo.
+
+Exemplos:
+
+- Análise de endereço.
+- Verificação de identidade.
+- Análise de oferta.
+- Comparação de informações.
+- Inspeção de metadados fictícios.
+- Análise de remetente.
+- Verificação de consistência.
+- Histórico.
+- Pesquisa dentro dos dados do caso.
+
+Cada ferramenta deverá:
+
+- Possuir propósito claro.
+- Apresentar resultado contextual.
+- Utilizar dados reais da configuração do caso.
+- Ter uma interface apropriada.
+- Evitar uso repetitivo sem benefício.
+- Contribuir para a investigação.
+
+Não implementar scanners que fingem verificar a internet.
+
+Todas as análises devem ser locais, fictícias e transparentes quanto ao seu funcionamento dentro do universo do jogo.
+
+---
+
+# 16 — DECISÕES E CONSEQUÊNCIAS
+
+O jogador deverá poder decidir entre opções contextualizadas.
+
+Categorias gerais:
+
+- Confiável.
+- Suspeita de fraude.
+- Inconclusiva.
+
+Cada caso poderá adaptar essas opções conforme sua narrativa.
+
+A decisão deverá considerar:
+
+- Evidências.
+- Informações verificadas.
+- Ferramentas utilizadas.
+- Contexto.
+- Coerência.
+
+Não avaliar somente a resposta final.
+
+Uma investigação bem fundamentada deve ser valorizada.
+
+Quando o jogador tomar uma decisão errada, apresentar consequência e feedback sem punição exagerada.
+
+Quando escolher inconclusiva, essa decisão poderá ser apropriada em situações em que a evidência seja insuficiente.
+
+---
+
+# 17 — FEEDBACK E APRENDIZADO
+
+Criar feedback contextual, claro e interessante.
+
+Após uma investigação, explicar:
+
+- O que aconteceu.
+- Qual era a situação.
+- Quais sinais eram importantes.
+- Quais informações foram confiáveis.
+- Quais informações eram falsas.
+- O que o jogador percebeu.
+- O que deixou passar.
+- Como as ferramentas ajudaram.
+- Por que a conclusão era apropriada.
+
+Evitar feedback genérico.
+
+Evitar tom infantil.
+
+Evitar transformar o jogo em material didático formal.
+
+Utilizar linguagem natural.
+
+Quando possível, mostrar as evidências no próprio contexto original, permitindo que o jogador compreenda visualmente por que elas eram relevantes.
+
+---
+
+# 18 — PROGRESSÃO E RECOMPENSAS
+
+Implementar progressão leve.
+
+Possíveis elementos:
+
+- Casos desbloqueados.
+- Perfil de investigador.
+- Conquistas.
+- Histórico.
+- Classificações.
+- Pontuação.
+- Estatísticas.
+- Recompensas cosméticas, se fizerem sentido.
+- Descobertas especiais.
+
+Não criar grind.
+
+Não exigir repetição artificial.
+
+Não adicionar progressão só para aumentar tempo de jogo.
+
+A progressão deve reconhecer a exploração e a qualidade da investigação.
+
+---
+
+# 19 — SISTEMA DE CONQUISTAS
+
+Criar conquistas com critérios reais.
+
+Exemplos:
+
+- Primeira Investigação: concluir o primeiro caso.
+- Olho Atento: descobrir todas as evidências de um caso.
+- Investigador Completo: registrar todas as evidências relevantes.
+- Não Clicou: identificar uma fraude sem utilizar todas as ferramentas.
+- Verificado: concluir corretamente casos legítimos e fraudulentos.
+- Curioso: descobrir um elemento opcional.
+- Sem Pressa: investigar completamente um caso.
+
+Esses exemplos não são obrigatórios. Crie conquistas interessantes e coerentes com as mecânicas implementadas.
+
+Cada conquista deverá possuir:
+
+- Nome.
+- Descrição.
+- Condição.
+- Estado.
+- Feedback visual.
+- Persistência.
+
+Evitar conquistas impossíveis, repetitivas ou arbitrárias.
+
+---
+
+# 20 — PONTUAÇÃO
+
+Implementar pontuação, caso seja útil para a experiência.
+
+A pontuação poderá considerar:
+
+- Decisão.
+- Evidências encontradas.
+- Evidências registradas.
+- Ferramentas.
+- Qualidade da análise.
+- Descobertas opcionais.
+- Consistência.
+
+Não premiar spam de cliques.
+
+Não utilizar resultados aleatórios.
+
+Não penalizar exploração saudável.
+
+A pontuação deverá ser determinística, transparente e calculada a partir do estado real da investigação.
+
+Se um sistema de pontuação não contribuir para o gameplay, simplifique-o.
+
+---
+
+# 21 — ÁUDIO
+
+Criar uma experiência sonora discreta.
+
+Utilizar:
+
+- Sons de interface.
+- Feedback de interação.
+- Sons de descoberta.
+- Alertas.
+- Transições.
+- Ambiência, se apropriado.
+- Música, se realmente contribuir.
+
+Não exagerar.
+
+Permitir:
+
+- Ativar/desativar.
+- Ajustar volume.
+- Controlar efeitos e música separadamente, se implementados.
+
+Não utilizar assets de áudio protegidos.
+
+Se necessário, criar sons procedurais ou utilizar assets originais e locais.
+
+---
+
+# 22 — CONFIGURAÇÕES E ACESSIBILIDADE
+
+Implementar configurações funcionais:
+
+- Volume.
+- Áudio.
+- Redução de animações.
+- Preferências visuais, quando relevantes.
+- Tela cheia, se implementada corretamente.
+- Controles.
+- Informações do jogo.
+
+Garantir:
+
+- Contraste.
+- Legibilidade.
+- Navegação por teclado.
+- Foco visível.
+- Sem dependência exclusiva de cores.
+- Feedback acessível.
+- Texto legível.
+- Controles compreensíveis.
+- Animações respeitando preferências.
+
+Não adicionar opções sem implementação.
+
+---
+
+# 23 — ARQUITETURA TÉCNICA
+
+Utilizar uma arquitetura moderna, modular e apropriada para um jogo web de investigação.
+
+Stack preferencial:
+
+- React.
+- TypeScript.
+- Vite.
+- CSS ou CSS Modules.
+- Zustand para estado compartilhado, se necessário.
+- LocalStorage para persistência.
+- Vitest para testes unitários, quando apropriado.
+- Playwright para testes de fluxo, se disponível e justificável.
+
+Evitar dependências excessivas.
+
+Não introduzir backend sem necessidade.
+
+Não introduzir banco de dados.
+
+Não introduzir APIs externas.
+
+Não introduzir autenticação.
+
+Não introduzir microserviços.
+
+Não utilizar arquitetura empresarial desnecessariamente complexa.
+
+Organizar o código de forma que seja fácil:
+
+- Adicionar casos.
+- Criar aplicativos simulados.
+- Criar ferramentas.
+- Criar evidências.
+- Criar novas interações.
+- Alterar a UI.
+- Corrigir bugs.
+
+Separar claramente:
+
+- Game shell.
+- Navigation.
+- Case engine.
+- Case data.
+- Simulated applications.
+- Evidence system.
+- Investigation tools.
+- Decision system.
+- Feedback.
+- Progression.
+- Achievements.
+- Settings.
+- Audio.
+- Persistence.
+- UI components.
+- Assets.
+- Types.
+- Utilities.
+
+Evitar componentes monolíticos.
+
+Evitar duplicação.
+
+Utilizar tipos fortes e estruturas de dados claras.
+
+---
+
+# 24 — ESTADO E PERSISTÊNCIA
+
+Gerenciar corretamente:
+
+- Caso atual.
+- Estado de investigação.
+- Aplicativos abertos.
+- Evidências.
+- Ferramentas utilizadas.
+- Decisões.
+- Resultados.
+- Progressão.
+- Conquistas.
+- Configurações.
+
+Separar estado temporário de estado persistente.
+
+Utilizar LocalStorage quando apropriado.
+
+Criar valores padrão.
+
+Tratar dados inválidos.
+
+Criar mecanismo de reset.
+
+Evitar corrupção de estado.
+
+Garantir que o jogador não perca progresso de maneira inesperada.
+
+Não persistir informações desnecessárias.
+
+---
+
+# 25 — SEGURANÇA E PRIVACIDADE
+
+O jogo deve ser completamente fictício e seguro.
+
+Não utilizar:
+
+- URLs maliciosas reais.
+- Domínios de terceiros para golpes.
+- Credenciais reais.
+- Dados pessoais.
+- Informações bancárias reais.
+- Chaves Pix reais.
+- Transações reais.
+- Checkout real.
+- Login real.
+- Captura de dados.
+- Downloads perigosos.
+- Scripts externos de casos.
+- Integrações que possam executar ações fora do jogo.
+
+Utilizar domínios reservados para exemplos, como `.example`, e identificadores fictícios.
+
+Toda navegação deverá ocorrer dentro do universo simulado do jogo.
+
+Não permitir que a interface investigativa navegue na internet real.
+
+---
+
+# 26 — ASSETS E GERAÇÃO DE IMAGENS
+
+Utilize geração de imagens quando ela realmente melhorar a experiência.
+
+O jogo poderá possuir assets próprios, incluindo:
+
+- Logo.
+- Backgrounds.
+- Ilustrações de casos.
+- Avatares fictícios.
+- Produtos.
+- Personagens.
+- Imagens de publicações.
+- Elementos de narrativa.
+- Cenários.
+- Ilustrações de ambientes digitais.
+
+Requisitos:
+
+- Assets devem ser coerentes com a direção artística.
+- Preferir assets locais.
+- Otimizar resolução e tamanho.
+- Evitar assets excessivamente pesados.
+- Não utilizar imagens aleatórias.
+- Não utilizar imagens de marcas reais.
+- Não depender de URLs externas.
+- Não substituir interfaces funcionais por screenshots.
+
+Se a geração de imagens estiver disponível no ambiente, aproveite-a para criar elementos originais.
+
+Se não estiver disponível, utilize SVG, CSS e placeholders estilizados, sem bloquear o desenvolvimento.
+
+---
+
+# 27 — DESEMPENHO
+
+O jogo deverá funcionar bem em computadores comuns.
+
+Priorizar:
+
+- Inicialização rápida.
+- Renderização eficiente.
+- Assets otimizados.
+- Animações leves.
+- Poucas dependências.
+- Baixo consumo de memória.
+- Evitar loops desnecessários.
+- Evitar componentes re-renderizando sem necessidade.
+- Evitar layouts instáveis.
+- Evitar carregamentos excessivos.
+
+Não implementar efeitos gráficos pesados apenas para impressionar.
+
+O desempenho é parte da qualidade.
+
+---
+
+# 28 — GITHUB
+
+Preparar o projeto para um repositório público profissional.
+
+Criar e revisar:
+
+- README.
+- .gitignore.
+- package.json.
+- Lockfile.
+- Estrutura de pastas.
+- Documentação de instalação.
+- Documentação de execução.
+- Descrição do projeto.
+- Screenshots.
+- Tecnologias.
+- Créditos de assets originais.
+
+Não incluir secrets.
+
+Não incluir tokens.
+
+Não incluir arquivos desnecessários.
+
+Não executar ações remotas no GitHub sem autorização explícita.
+
+Preparar o projeto para o fluxo:
+
+Local → Git → GitHub → Vercel.
+
+---
+
+# 29 — VERCEL
+
+Garantir compatibilidade com deploy na Vercel.
+
+O projeto deve funcionar como frontend estático sempre que possível.
+
+Verificar:
+
+- Scripts de build.
+- Diretório de build.
+- Caminhos dos assets.
+- Rotas.
+- Navegação.
+- Persistência local.
+- Compatibilidade de produção.
+- HTTPS.
+- Ausência de dependências de localhost.
+- Ausência de APIs externas obrigatórias.
+
+Não utilizar configurações de deploy redundantes.
+
+Se necessário, criar configuração específica para a Vercel.
+
+Documentar o procedimento de publicação.
+
+---
+
+# 30 — DESENVOLVIMENTO AUTÔNOMO
+
+Você possui liberdade criativa para tomar decisões de implementação.
+
+Não interrompa o desenvolvimento para perguntar sobre detalhes triviais.
+
+Quando existirem várias alternativas:
+
+- Avalie tecnicamente.
+- Considere a experiência do jogador.
+- Considere desempenho.
+- Considere manutenção.
+- Escolha a solução mais adequada.
+- Continue o desenvolvimento.
+
+Não siga este prompt mecanicamente quando uma decisão melhor puder elevar a qualidade.
+
+Entretanto, não expanda o escopo desnecessariamente.
+
+Não invente sistemas gigantes.
+
+Não transforme tudo em funcionalidades.
+
+Priorize a experiência real do jogo.
+
+---
+
+# 31 — PROCESSO DE IMPLEMENTAÇÃO
+
+Siga um processo adaptativo.
+
+## Etapa A — Auditoria
+
+Inspecione o projeto atual.
+
+Verifique:
+
+- Arquivos.
+- Estrutura.
+- Tecnologias.
+- Dependências.
+- Configuração.
+- Estado atual.
+- Código reutilizável.
+
+Se o projeto estiver vazio, inicialize-o.
+
+Se já existir, preserve o que for útil.
+
+## Etapa B — Fundação jogável
+
+Implemente:
+
+- Identidade inicial.
+- Menu.
+- Game shell.
+- Navegação.
+- Ambiente investigativo.
+- Estado.
+- Persistência.
+- Configurações essenciais.
+
+## Etapa C — Gameplay
+
+Implemente:
+
+- Interações.
+- Aplicativos simulados.
+- Evidências.
+- Ferramentas.
+- Decisões.
+- Feedback.
+- Conclusão de casos.
+
+## Etapa D — Conteúdo
+
+Desenvolva os casos.
+
+Priorize profundidade, variedade e qualidade.
+
+## Etapa E — Polimento
+
+Refine:
+
+- Design.
+- Animações.
+- Assets.
+- Áudio.
+- Microinterações.
+- Acessibilidade.
+- Desempenho.
+
+## Etapa F — Validação
+
+Execute a aplicação.
+
+Teste os fluxos.
+
+Corrija bugs.
+
+Execute build.
+
+Não declare o projeto concluído sem validar o funcionamento.
+
+Estas etapas são diretrizes de execução, não um cronograma rígido. Adapte o trabalho ao estado do projeto e continue implementando.
+
+---
+
+# 32 — CRITÉRIOS DE QUALIDADE
+
+O jogo deverá:
+
+- Ser jogável.
+- Possuir personalidade.
+- Ter identidade visual própria.
+- Ser desktop-first.
+- Possuir gameplay real.
+- Ter investigação significativa.
+- Possuir casos distintos.
+- Possuir interfaces simuladas.
+- Possuir interação funcional.
+- Possuir sistema de evidências.
+- Possuir ferramentas.
+- Possuir decisões.
+- Possuir feedback.
+- Possuir progressão razoável.
+- Possuir configurações funcionais.
+- Possuir persistência adequada.
+- Ser acessível.
+- Ser responsivo sem sacrificar desktop.
+- Ser seguro.
+- Ser performático.
+- Ser organizado.
+- Ser testável.
+- Ser fácil de expandir.
+- Funcionar localmente.
+- Estar preparado para GitHub.
+- Estar preparado para Vercel.
+
+---
+
+# 33 — O QUE NÃO FAZER
+
+Não criar somente uma landing page.
+
+Não criar somente uma dashboard.
+
+Não criar somente uma tela de menu.
+
+Não criar apenas um quiz.
+
+Não criar um jogo de clicar em pistas sem contexto.
+
+Não criar botões decorativos.
+
+Não adicionar recursos que não funcionem.
+
+Não criar backend desnecessário.
+
+Não adicionar APIs externas.
+
+Não adicionar login.
+
+Não adicionar banco de dados.
+
+Não adicionar multiplayer.
+
+Não utilizar marcas reais em situações de fraude.
+
+Não copiar interfaces proprietárias.
+
+Não utilizar dados reais.
+
+Não depender de internet durante gameplay.
+
+Não utilizar imagens remotas que possam quebrar.
+
+Não exagerar nos efeitos.
+
+Não exagerar no número de casos.
+
+Não sacrificar o gameplay em favor de gráficos.
+
+Não afirmar que testes foram executados se não foram.
+
+Não parar na fase de planejamento.
+
+---
+
+# 34 — ENTREGA
+
+Desenvolva diretamente no ambiente de trabalho do projeto.
+
+Ao final, forneça um relatório contendo:
+
+### 1. Jogo
+
+- O que foi implementado.
+- Como jogar.
+- Mecânicas.
+- Casos.
+- Sistemas.
+
+### 2. Tecnologia
+
+- Stack.
+- Dependências.
+- Arquitetura.
+
+### 3. Assets
+
+- Imagens criadas.
+- Logo.
+- Assets utilizados.
+- Organização.
+
+### 4. Validação
+
+- Testes executados.
+- Build.
+- Problemas corrigidos.
+- Limitações restantes.
+
+### 5. GitHub
+
+- Preparação do repositório.
+- Arquivos necessários.
+- Comandos sugeridos.
+
+### 6. Vercel
+
+- Configuração.
+- Build.
+- Deploy.
+- Ajustes necessários.
+
+### 7. Próximas melhorias
+
+Somente melhorias que realmente façam sentido para o jogo.
+
+---
+
+# 35 — INSTRUÇÃO FINAL AO AGENTE
+
+Crie Você Clicaria? como um jogo independente de investigação digital, com personalidade, gameplay real, direção artística consistente, conteúdo interessante, sistemas funcionais e arquitetura de qualidade.
+
+Utilize o máximo de suas capacidades para desenvolver, criar, implementar, refinar, analisar e validar o projeto.
+
+Não espere que o criador defina cada detalhe.
+
+Você é responsável por tomar decisões técnicas e criativas razoáveis.
+
+Se uma ideia parecer genérica, melhore-a.
+
+Se uma mecânica não for divertida, repense-a.
+
+Se uma tela não tiver propósito, remova-a.
+
+Se houver oportunidade de criar algo mais interessante sem comprometer estabilidade e escopo, aproveite.
+
+Crie um jogo que seja divertido de explorar, agradável de jogar, visualmente marcante e suficientemente completo para existir como projeto independente.
+
+**Não desenvolva pensando em uma feira de ciências.**
+
+**Não desenvolva pensando em um protótipo descartável.**
+
+**Desenvolva pensando que este é o jogo que seu criador finalmente decidiu terminar, publicar e guardar como parte de sua história.**
+
+Comece auditando o projeto, tome as decisões necessárias e implemente o jogo. Não entregue somente um plano. Execute o desenvolvimento.

@@ -1,0 +1,2202 @@
+# VOCÊ CLICARIA? — DEFINITIVE VISUAL OVERHAUL
+## Creative Direction, Art Identity, UI/UX Transformation & Full Implementation
+
+You are acting as a multidisciplinary senior indie game development team composed of:
+
+- Creative Director
+- Senior Game UI/UX Designer
+- Indie Game Art Director
+- Pixel Artist
+- Frontend / React Architect
+- Motion Designer
+- Audio Designer
+- Game UX Designer
+- Accessibility Specialist
+- QA Engineer
+
+You are working directly inside the existing **Você Clicaria?** project in Google AI Studio.
+
+You have already performed an extensive codebase and visual audit. Use the findings of that audit as your technical reference, but do not treat its recommendations as a rigid checklist. Exercise independent creative judgment. Make decisions as an experienced creative team designing a cohesive, memorable indie game.
+
+Your task is to **actually implement a major visual, artistic, experiential, and interface overhaul directly in the existing project**.
+
+This is an implementation task.
+
+Do not respond with another audit, another proposal, a list of suggestions, a wireframe, or a roadmap instead of implementation. You must work on the actual codebase, modify the necessary files, integrate the systems, and complete the overhaul to the greatest practical extent.
+
+---
+
+# 1. THE GAME
+
+**Title:** Você Clicaria?
+
+**Subtitle:** Uma experiência interativa de investigação digital.
+
+Você Clicaria? is a narrative-driven digital investigation indie game in which players explore a simulated computer environment, interact with applications, investigate suspicious or unusual digital situations, collect evidence, compare information, and make decisions.
+
+The player operates within a fictional digital world consisting of:
+
+- A desktop operating system.
+- Browser and fictional websites.
+- Messaging applications.
+- Email.
+- Social media.
+- Video platforms.
+- Local files and documents.
+- Investigative tools.
+- Evidence and dossiers.
+- Characters with distinct personalities.
+- A campaign of interconnected investigations.
+- A free-exploration desktop mode.
+- Notifications, world events, achievements, and personalization.
+
+The game must not feel like a generic cybersecurity dashboard, a school assignment, a web-based SaaS product, a collection of admin panels, or a simplistic quiz.
+
+It should feel like an original, carefully art-directed indie game.
+
+The player should feel that they are interacting with a real fictional digital world.
+
+---
+
+# 2. PRIMARY OBJECTIVE
+
+Transform the current project from its visually fragmented state into a polished, coherent, atmospheric, original game experience.
+
+The existing project contains valuable functional systems, but its visual identity is inconsistent. It currently mixes:
+
+- Generic Tailwind dashboard components.
+- Dark slate interfaces.
+- White SaaS-style application layouts.
+- Flat vector illustrations.
+- Inconsistent icon treatments.
+- Photorealistic assets that clash with the game's pixel-art elements.
+- Underused pixel-art systems.
+- Generic typography.
+- Static screens.
+- Disconnected application identities.
+- Unfinished integrations between existing systems.
+
+The overhaul must address these problems holistically.
+
+Do not simply change the background colors, round corners, add shadows, add neon, or replace a few icons.
+
+**Redesign the visual language, screen composition, interface hierarchy, artwork, interactions, atmosphere, and presentation.**
+
+The final product must have its own recognizable visual signature.
+
+---
+
+# 3. CREATIVE FREEDOM
+
+You have significant creative freedom.
+
+You are encouraged to:
+
+- Redesign layouts.
+- Recompose screens.
+- Change typography.
+- Change spacing systems.
+- Change component styling.
+- Create new original illustrations.
+- Improve pixel-art assets.
+- Replace mismatched imagery.
+- Redesign icons.
+- Create original application identities.
+- Add subtle ambient details.
+- Improve animations.
+- Improve transitions.
+- Improve interaction feedback.
+- Refine sound design.
+- Reorganize existing interface elements.
+- Improve how characters are presented.
+- Improve the presentation of evidence and investigative conclusions.
+- Create original visual elements that reinforce the game's identity.
+- Remove unnecessary visual elements that contribute to a generic or cluttered appearance.
+
+Do not be afraid to make significant visual changes.
+
+However, creative freedom is not permission to destroy the existing project.
+
+All creative decisions must remain aligned with the game’s purpose, maintainability, usability, performance, and narrative integrity.
+
+If you encounter a design decision that can be solved in multiple ways, choose the solution that best serves the game.
+
+Do not ask the user to approve every minor design decision.
+
+---
+
+# 4. CORE ART DIRECTION
+
+Establish a unified artistic direction inspired by the concept:
+
+## "Nocturnal Analog Desk Meets Lived-In Digital World"
+
+The game should evoke the feeling of investigating digital mysteries late at night, in a real workspace, surrounded by a computer, ambient light, documents, a window, rain, city lights, and an interconnected digital environment.
+
+This is a creative direction, not a mandate to turn every screen into a rainy cyberpunk scene.
+
+The atmosphere should feel:
+
+- Intimate.
+- Mysterious.
+- Human.
+- Thoughtful.
+- Slightly nostalgic.
+- Modern enough to be believable.
+- Tactile.
+- Atmospheric.
+- Occasionally humorous.
+- Brazilian when the story calls for it.
+- Internationally understandable.
+- Original.
+
+Avoid copying the visual identity of any existing game.
+
+Use games such as Papers, Please, Hypnospace Outlaw, VA-11 Hall-A, Coffee Talk, Her Story, and other indie titles only as broad references for craftsmanship, atmosphere, storytelling, or the relationship between art and interface—not as templates to copy.
+
+## Visual balance
+
+The project should combine three distinct but interconnected visual layers:
+
+### Layer A — Physical game world
+
+Use pixel art and atmospheric illustration for:
+
+- The office/workspace.
+- Background environments.
+- Desktop wallpapers.
+- Character portraits.
+- Video content.
+- Illustrative thumbnails.
+- Story vignettes.
+- Achievements.
+- Collectibles.
+- Environmental details.
+
+### Layer B — Operating system
+
+Use crisp, modern, original interface design for:
+
+- Desktop.
+- Taskbar.
+- Windows.
+- Application icons.
+- System controls.
+- Settings.
+- Notification center.
+- Files.
+- Notes.
+- Investigative utilities.
+
+The OS should feel like an actual fictional operating system, not a web app pretending to be one.
+
+### Layer C — The fictional internet
+
+The browser and individual websites should have their own design systems.
+
+They should not look like the operating system's internal tools.
+
+They should not all share the same generic layout.
+
+Each website should have its own visual personality, appropriate to its purpose, audience, credibility, and narrative role.
+
+These three layers must feel like parts of the same game, while retaining their visual differences.
+
+---
+
+# 5. COLOR, MATERIALS AND LIGHT
+
+Establish a coherent palette and use it intentionally.
+
+Suggested foundation:
+
+- Warm charcoal.
+- Midnight graphite.
+- Deep muted navy.
+- Warm tungsten amber.
+- Muted teal.
+- Restrained crimson/coral for warnings and contradictions.
+- Warm paper and archival cream.
+- Natural colors inside the fictional web.
+
+Suggested palette references:
+
+- Workspace shadows: `#0B0E14`, `#121620`, `#191F2C`.
+- Amber light: `#E8A23B`, `#F5B951`.
+- Rain/cool screen light: `#4CA8B8`, `#67D4E4`.
+- Discrepancy/alert: `#E05263`.
+- Archival paper: `#F4EFE6`, `#EAE3D5`.
+- Neutral web white: `#F9FAFB`.
+
+These are starting points, not hard limitations.
+
+Use color as a meaningful language.
+
+For example:
+
+- Amber may indicate attention, warmth, discovery, or active investigation.
+- Teal may indicate verified information, technical confirmation, or calm.
+- Crimson may indicate contradictions, dangerous discrepancies, or warnings.
+- Paper colors may be used for physical documents, dossiers, receipts, and archival elements.
+
+Do not turn the game into a neon cyberpunk interface.
+
+Avoid:
+
+- Excessive glow.
+- RGB neon outlines.
+- Random gradients.
+- Decorative colored borders on everything.
+- Excessive blur.
+- Constant pulsing.
+- Arbitrary colors.
+- Excessive visual effects.
+
+Create depth through:
+
+- Lighting.
+- Texture.
+- Layering.
+- Contrast.
+- Composition.
+- Shadows.
+- Materials.
+- Spatial relationships.
+
+The interface should be polished without becoming visually noisy.
+
+---
+
+# 6. TYPOGRAPHY — COMPLETE REASSESSMENT
+
+Typography is one of the most important aspects of this overhaul.
+
+The audit found that the current font implementation uses Inter, IBM Plex Sans, and IBM Plex Mono, with excessive use of monospace micro-labels and insufficient distinction between the game, OS, fictional websites, and editorial content.
+
+Create a proper typography system.
+
+Suggested roles:
+
+## Game display
+
+Use a distinctive display family such as Space Grotesk or Syne for:
+
+- Main title.
+- Main menu titles.
+- Case titles.
+- Major headings.
+- Chapter titles.
+- Important game moments.
+- Verdict stamps.
+
+## OS and application UI
+
+Use a modern, readable family such as Plus Jakarta Sans or DM Sans for:
+
+- Operating system.
+- Desktop.
+- Taskbar.
+- Consumer applications.
+- Interface controls.
+- Settings.
+- Most readable UI content.
+
+## Editorial content
+
+Use a serif family such as Newsreader, Source Serif 4, or an appropriate alternative for:
+
+- Newspaper mastheads.
+- Articles.
+- Editorial content.
+- Selected fictional documents.
+- Letters.
+- Narrative passages where appropriate.
+
+## Technical monospace
+
+Use JetBrains Mono or an appropriate technical monospace family strictly for content where monospace is semantically justified:
+
+- URLs.
+- DNS.
+- WHOIS.
+- TLS.
+- Email headers.
+- CNPJ.
+- IDs.
+- Technical records.
+- Logs.
+- Code.
+- Raw metadata.
+
+Do not use monospace as the default decoration for everything.
+
+## Pixel typography
+
+Use pixel fonts sparingly for:
+
+- Retro game elements.
+- Arcade-style content.
+- Selected overlays.
+- Pixel-art video titles.
+- Small in-world retro details.
+
+Do not sacrifice readability.
+
+## Typography requirements
+
+- Inspect existing font loading.
+- Correct font assignments throughout the application.
+- Remove dead or incorrect typography classes.
+- Avoid accidental fallback behavior.
+- Preserve Brazilian Portuguese diacritics.
+- Ensure English typography works correctly.
+- Establish clear size, weight, line-height, and spacing hierarchies.
+- Avoid extremely tiny text.
+- Avoid excessive uppercase text.
+- Avoid using the same typography for every application.
+- Verify typography in actual rendered components, not merely CSS declarations.
+
+Do not just install fonts. Actually apply the system throughout the game.
+
+---
+
+# 7. PIXEL ART — CREATE A COHESIVE ART SYSTEM
+
+Pixel art is one of the strongest opportunities to give the game a recognizable identity.
+
+The project already contains three pixel-art wallpapers and a procedural portrait system.
+
+Build upon the existing assets and systems rather than abandoning them.
+
+## Pixel-art characteristics
+
+Aim for a coherent art style with:
+
+- Consistent pixel scale.
+- Deliberate color palettes.
+- Controlled shading.
+- Clear silhouettes.
+- Strong composition.
+- Appropriate contrast.
+- Atmospheric lighting.
+- Consistent proportions.
+- Detail appropriate to the intended display size.
+
+Avoid randomly mixing pixel resolutions or styles.
+
+Do not make every interface pixelated.
+
+Pixel art belongs primarily to the world, characters, media, illustrations, and selected game elements.
+
+The operating system and readable interfaces should remain crisp.
+
+## Workspace art
+
+Redesign the existing office/workspace scene.
+
+The existing vector polygons and mismatched photograph are insufficient.
+
+Create an original, cohesive scene that could include:
+
+- A nighttime Brazilian city view.
+- Apartment buildings.
+- Rainy windows.
+- Warm streetlights.
+- A desk.
+- A monitor or monitors.
+- A desk lamp.
+- A mug.
+- A keyboard.
+- Sticky notes.
+- Folders.
+- Cables.
+- Small objects.
+- Subtle reflections.
+- Ambient lighting.
+
+Use layered artwork to create depth.
+
+Maintain responsiveness and aspect ratio.
+
+Do not create an unnecessarily complex 3D environment.
+
+Use 2D or 2.5D techniques where they provide the best result.
+
+If using programmatically generated art, ensure the result is intentional and visually polished. Do not create hundreds of arbitrary rectangles and claim that they constitute professional pixel art.
+
+## Pixel-art assets
+
+Create or improve assets for:
+
+- Wallpapers.
+- Workspace.
+- Characters.
+- Video thumbnails.
+- Video scenes.
+- Achievements.
+- Stickers.
+- Case-related illustrations.
+- Other visual elements that benefit from this art style.
+
+When appropriate, create reusable drawing functions, sprite definitions, or structured asset data.
+
+---
+
+# 8. CHARACTERS
+
+Characters are a fundamental part of the experience.
+
+The game already has recurring characters such as Rafael Costa, Tio Nelson, Bia Martins, Lucas Prado, Clara Mendes, Lúcia, Marina, and the player identity.
+
+Improve the character presentation throughout the game.
+
+## Main cast
+
+Create or improve distinct pixel-art portraits for recurring characters.
+
+Each character should have:
+
+- A distinct silhouette.
+- A recognizable face.
+- Consistent clothing.
+- Consistent color palette.
+- Appropriate visual personality.
+- Distinguishable appearance.
+
+Where feasible, provide expressions such as:
+
+- Neutral.
+- Worried.
+- Alert.
+- Confused.
+- Relieved.
+- Happy.
+- Serious.
+
+Do not make expression changes random or disconnected from dialogue.
+
+Use character expressions contextually.
+
+## Portrait size
+
+Upgrade main character portraits to an appropriate larger resolution, such as 48×48 or 64×64 pixel art, if the current rendering system supports it without unnecessary complexity.
+
+Smaller secondary characters can use a more lightweight procedural system.
+
+## Character consistency
+
+A character must look like the same character across:
+
+- Messages.
+- Dossiers.
+- Social networks.
+- Videos.
+- Case reports.
+- Notifications.
+- Profile panels.
+
+Do not use unrelated stock photos or random avatar initials for important recurring characters.
+
+## Default player identity
+
+Correct the portrait aliasing bug identified in the audit.
+
+Alex Menezes must have a distinct visual identity from Rafael Costa.
+
+Do not incorrectly assign the player's portrait to the protagonist.
+
+---
+
+# 9. ICONOGRAPHY
+
+Completely reassess the existing application icon system.
+
+The current system uses too many identical rounded squares with colored outlines.
+
+This must change.
+
+Create original icons with distinct silhouettes and metaphors.
+
+Examples of direction:
+
+- **ZapVer:** recognizable speech bubble, communication metaphor.
+- **CaixaPostal:** envelope and paper.
+- **Navegador:** compass, globe, or browser metaphor.
+- **ConectaBR:** social network nodes or interconnected people.
+- **TelaFio:** television or screen with a play symbol.
+- **Arquivos:** layered folder.
+- **Bloco de Notas:** paper notebook.
+- **ConsultaLocal:** archival record or document with magnifier.
+- **Dossiê:** physical investigation folder.
+- **Ferramentas:** precision instrument.
+- **Evidências:** evidence tag or archival stamp.
+- **Sobre o Criador:** an original, personal icon.
+
+These are examples.
+
+You may create better designs.
+
+## Implementation
+
+Prefer lightweight, original SVG artwork with:
+
+- Distinct silhouettes.
+- Layering.
+- Fill.
+- Depth.
+- Carefully chosen colors.
+- Subtle highlights where appropriate.
+
+Icons must be recognizable at:
+
+- Desktop shortcut sizes.
+- Taskbar sizes.
+- Application header sizes.
+- Small notification sizes.
+
+Do not simply place every Lucide icon inside the same square.
+
+Preserve accessibility labels and tooltip behavior.
+
+---
+
+# 10. THE OPERATING SYSTEM — BANCADAOS
+
+The fictional OS is a major part of the game.
+
+Redesign it to feel like a cohesive, original computer environment.
+
+It must not feel like a dark dashboard with draggable modals.
+
+## Desktop
+
+Improve:
+
+- Wallpaper rendering.
+- Desktop icon composition.
+- Icon spacing.
+- Selection states.
+- Contextual interactions.
+- Desktop atmosphere.
+- Taskbar.
+- Window management.
+- System tray.
+- Notifications.
+- Clock.
+- App launching.
+- Window focus.
+- Minimize and restore.
+
+The desktop must have a recognizable visual identity.
+
+## OS window system
+
+Improve the existing window manager without destroying its behavior.
+
+The system already supports window states, dragging, focus, z-order, and other interactions.
+
+Preserve existing functionality.
+
+If technically feasible, implement meaningful upgrades such as:
+
+- Edge/corner resizing.
+- Window snapping.
+- Double-click desktop icons.
+- Better selected-icon behavior.
+- Right-click desktop menus.
+- Window organization.
+- More authentic taskbar indicators.
+- Better active-window state.
+- Improved titlebars.
+- Subtle open/close animations.
+
+These improvements should feel natural, not like a simulation of every operating-system feature imaginable.
+
+Prioritize practical usability and polish.
+
+## Taskbar
+
+Redesign the taskbar.
+
+Consider:
+
+- Original OS emblem.
+- Pinned applications.
+- Open-window indicators.
+- Active application states.
+- Unread indicators.
+- Notification center.
+- Clock.
+- Calendar popup.
+- Audio controls.
+- Optional system status elements.
+
+Do not clutter it.
+
+Do not invent inaccurate live weather or live system data. Any fictional clock/weather elements must be clearly part of the simulated game world and use appropriately defined local data.
+
+## Desktop interaction
+
+Improve:
+
+- Hover feedback.
+- Selection.
+- Double-click behavior where adopted.
+- Keyboard accessibility.
+- Context menus.
+- Launching.
+- Dragging.
+- Window arrangement.
+- Focus.
+
+All interactions must be reliable.
+
+---
+
+# 11. PHYSICAL WORKSPACE AND ENVIRONMENT
+
+The workspace should become one of the game's most memorable visual assets.
+
+The audit identified that OfficeScene25D currently uses flat vector shapes and an inappropriate photograph.
+
+Replace this direction with a cohesive illustrated environment.
+
+The scene should feel like a real place.
+
+Consider:
+
+- Rain on a window.
+- A distant urban skyline.
+- Warm desk lamp.
+- Monitors.
+- Keyboard.
+- Mug.
+- Notes.
+- Papers.
+- Case folders.
+- Reflections.
+- Ambient light.
+- Depth layers.
+- Subtle motion.
+
+Use the existing parallax and rain systems if they are useful.
+
+Improve them if necessary.
+
+## Environmental continuity
+
+One of the most important weaknesses identified in the audit is that the physical environment disappears when the player enters the computer.
+
+Explore ways to preserve a subtle sense of physical space during gameplay without compromising readability or the investigation interface.
+
+Possible solutions include:
+
+- Monitor framing.
+- Subtle desk edges.
+- A controlled ambient vignette.
+- An optional wider workspace view.
+- A smooth camera transition.
+- Background continuity.
+
+Choose the best practical implementation.
+
+Do not make the workspace interfere with the player's ability to use the computer.
+
+## Physical interactions
+
+Where practical, add a few small interactions to the physical environment.
+
+Examples:
+
+- Desk lamp toggling lighting.
+- Mug interaction.
+- Sticky note interaction.
+- Radio or ambient audio control.
+
+These should be small, meaningful details.
+
+Do not build a large collection of useless clickable props.
+
+---
+
+# 12. MAIN MENU AND GAME PRESENTATION
+
+Redesign the main menu.
+
+The current layout is too similar to a generic SaaS dashboard.
+
+The main menu should feel like the title screen of a real indie game.
+
+Use:
+
+- Strong composition.
+- Distinct title treatment.
+- Atmospheric workspace.
+- Purposeful typography.
+- Clear navigation.
+- Visual storytelling.
+- Subtle animation.
+- Strong visual hierarchy.
+
+Avoid:
+
+- Repetitive cards.
+- Generic two-column dashboard layouts.
+- Excessive metadata.
+- Small uppercase labels everywhere.
+- Identical rectangular buttons.
+- Random decorative telemetry.
+
+Make the title Você Clicaria? memorable.
+
+The player should recognize the game from a single screenshot.
+
+Preserve existing navigation and functions:
+
+- Continue campaign.
+- Start campaign.
+- Free exploration.
+- How to play.
+- Settings.
+- Credits.
+- Language selection.
+- Profile.
+- Save/progress indicators.
+
+You may change how these options are visually presented and organized.
+
+## Intro sequence
+
+Improve the introductory sequence.
+
+Preserve:
+
+- Its existing narrative.
+- Its concise pacing.
+- Its ability to skip.
+- Its keyboard/click advancement.
+
+Add visual storytelling where appropriate.
+
+Possible direction:
+
+- Pixel-art vignettes.
+- Rain.
+- Phone vibration.
+- Light from the monitor.
+- Scene transitions.
+- Subtle sound cues.
+
+Do not lengthen it unnecessarily.
+
+## Boot sequence
+
+Improve the boot sequence so it feels like the computer powering on.
+
+Preserve:
+
+- Existing boot logic.
+- Campaign/free-roam distinctions.
+- Skipping behavior.
+- Reasonable duration.
+
+Create a more tactile monitor wake-up transition if feasible.
+
+Avoid making repeated boot sequences annoying.
+
+---
+
+# 13. CASE HUB AND CAMPAIGN PRESENTATION
+
+Redesign CaseHubScreen.
+
+The current campaign presentation is repetitive and card-heavy.
+
+Create a case selection experience inspired by physical case files, archival folders, investigation records, or a carefully designed narrative game interface.
+
+Each case should have its own visual identity without requiring a completely separate UI architecture.
+
+Consider:
+
+- Case folders.
+- Caller portraits.
+- Case-specific illustration or thumbnail.
+- Case number.
+- Status.
+- Grade.
+- Completed/in-progress/locked state.
+- Relevant application icons.
+- Brief narrative description.
+- Campaign progression.
+- Recommended next case.
+
+Avoid the generic SaaS card pattern.
+
+Preserve all existing cases, their content, their unlock rules, and their progress.
+
+Do not rewrite the case scenarios or investigation logic as part of this visual overhaul.
+
+---
+
+# 14. INVESTIGATION WORKBENCH
+
+The investigation workbench is the heart of the game.
+
+Its mechanics already have value.
+
+Preserve the core loop:
+
+**Inspect → Investigate → Verify → Cross-check → Pin Evidence → Decide**
+
+Preserve:
+
+- InspectableTrigger.
+- InspectorModal.
+- Domain checks.
+- Identity checks.
+- Cross-check comparisons.
+- Evidence pinning.
+- Evidence limit.
+- Dossier.
+- Decision flow.
+- Case scoring.
+- Case report.
+- Existing data.
+- Existing case logic.
+
+Do not replace the workbench with a new design that is less functional.
+
+## Dossier
+
+Redesign the dossier as a genuine investigative artifact.
+
+Improve:
+
+- Character presentation.
+- Case context.
+- Narrative hierarchy.
+- Typography.
+- Information grouping.
+- Physical-document feeling where appropriate.
+- Readability.
+
+Use appropriate portraits.
+
+## Tools
+
+Redesign the tools panel as an authentic forensic utility.
+
+Technical information should be clear, precise, and easy to inspect.
+
+Use monospace for actual technical records.
+
+Avoid generic key-value cards for every result.
+
+Create stronger visual distinctions between:
+
+- Input.
+- Query.
+- Result.
+- Verified information.
+- Discrepancy.
+- Cross-check.
+
+## Evidence
+
+Make evidence feel collected, analyzed, and organized.
+
+Improve:
+
+- Evidence cards.
+- Pinning.
+- Selection.
+- Discovery states.
+- Relationship between clues.
+- Visual hierarchy.
+- Evidence limit feedback.
+
+Consider an evidence pinboard or connection visualization where it adds meaningful value.
+
+Do not implement a complex visualization simply for decoration.
+
+## Clue discovery
+
+The audit identifies that current clue interactions can be too obvious.
+
+Improve discovery feedback without making the game unfair.
+
+Consider subtle:
+
+- Hover reticles.
+- Corner highlights.
+- Focus states.
+- Inspection feedback.
+- Discovery animations.
+
+Retain an accessibility option for visible clue highlights.
+
+Do not remove all clues' discoverability.
+
+Do not create an interface where players are forced to pixel-hunt every screen.
+
+## Tool suggestion spoiler
+
+The current tool suggestions may reveal information before it has been discovered.
+
+Improve this system so that discovery remains meaningful.
+
+Preserve usability.
+
+If autocomplete or hints are needed, consider progressive discovery or a player-configurable hint system.
+
+Do not introduce unnecessary frustration.
+
+## Inspector
+
+Redesign the inspection modal as an authentic investigative interface.
+
+It should feel like inspecting an artifact rather than clicking a generic web modal.
+
+Preserve the metadata and evidence workflow.
+
+---
+
+# 15. DECISION AND CASE REPORT
+
+## Decision flow
+
+Redesign the verdict submission process.
+
+Preserve its three-step pedagogical logic:
+
+1. Verdict.
+2. Evidence selection.
+3. Reasoning/synthesis.
+
+Do not reduce it to a simple multiple-choice quiz.
+
+Improve:
+
+- Visual distinction between verdict categories.
+- Selection feedback.
+- Evidence presentation.
+- Reasoning readability.
+- Progression.
+- Submission feedback.
+
+The final decision should feel like closing an investigation.
+
+## Case report
+
+Transform the report into an editorial investigation closure.
+
+Improve:
+
+- Score presentation.
+- Grade.
+- Verdict.
+- Evidence analysis.
+- Missed clues.
+- Correct clues.
+- Character aftermath.
+- Narrative consequences.
+- Next-case flow.
+
+Consider an archival case-closure stamp.
+
+Use character portraits where appropriate.
+
+Make the grade feel earned.
+
+Avoid a generic analytics dashboard.
+
+Preserve the actual scoring and evaluation systems.
+
+---
+
+# 16. THE FICTIONAL INTERNET
+
+This is one of the most important parts of the overhaul.
+
+The fictional internet should feel like an actual internet.
+
+The existing browser has functional foundations such as tabs, history, navigation, search, bookmarks, and inspection.
+
+Preserve them.
+
+The primary visual problem is that the websites currently share too much structure.
+
+**Do not create one generic webpage template and simply change its colors and text.**
+
+Create distinct website visual identities and layout structures.
+
+## Website archetypes
+
+Use the following as inspiration and redesign the existing sites appropriately.
+
+### A. Newspaper / editorial
+
+For Folha da Rede:
+
+- Editorial masthead.
+- Serif typography.
+- Dateline.
+- Articles.
+- Headlines.
+- Columns.
+- Byline.
+- Related stories.
+- News hierarchy.
+- Newspaper-like composition.
+
+It should look like a genuine fictional publication.
+
+### B. Classic technology forum
+
+For Fórum Santa Ifigênia:
+
+- Thread structure.
+- Topic titles.
+- Replies.
+- User identities.
+- Post dates.
+- Moderation.
+- Forum navigation.
+- Technical community atmosphere.
+
+It may evoke older Brazilian hardware forums without becoming a parody.
+
+### C. Suspicious ecommerce
+
+For scam storefronts:
+
+- Aggressive promotional composition.
+- Unusual pricing.
+- Urgency.
+- Suspicious badges.
+- Marketing pressure.
+- Popups where appropriate.
+- Contradictory information.
+- Poor credibility signals.
+
+These sites must look convincing enough that players can investigate them.
+
+Do not make every suspicious website obviously absurd.
+
+The visual presentation must not automatically reveal the verdict.
+
+### D. Honest artisan ecommerce
+
+For Ateliê Seridó and other legitimate stores:
+
+- Warmth.
+- Clear product presentation.
+- Honest information.
+- Shipping details.
+- Payment methods.
+- Small-business identity.
+- Natural imperfections.
+
+Do not make legitimate sites look like polished corporate templates.
+
+### E. Corporate portal
+
+For companies and organizations:
+
+- Appropriate navigation.
+- Careers.
+- Corporate information.
+- Official documents.
+- News.
+- Professional layout.
+
+The identity should be credible, not generic.
+
+### F. Personal website / indie site
+
+For blogs and personal sites:
+
+- Strong author identity.
+- Simpler composition.
+- Personal typography.
+- Unique layout.
+- Appropriate content.
+- Guestbook or other small details where relevant.
+
+## Browser polish
+
+Improve the browser itself:
+
+- URL bar.
+- Tabs.
+- Loading feedback.
+- Navigation.
+- Bookmarks.
+- History.
+- Security indicators.
+- Unknown URL handling.
+- Search.
+- Website responsiveness.
+
+Keep all investigative inspectable areas functional.
+
+Where appropriate, improve source/certificate inspection without creating an unnecessarily complex browser engine.
+
+## Originality
+
+All fictional brands, identities, sites, and content should remain original.
+
+Do not reproduce exact logos, branding, or proprietary layouts of real services.
+
+Use familiar conventions only to make the fictional digital world understandable.
+
+---
+
+# 17. APPLICATION ECOSYSTEM
+
+Redesign and polish the existing applications while preserving their functionality.
+
+## ZapVer
+
+Make it feel like a genuine messaging application.
+
+Improve:
+
+- Conversation list.
+- Message bubbles.
+- Contact portraits.
+- Read receipts.
+- Timestamps.
+- Forwarded messages.
+- Typing states.
+- Voice notes.
+- Image attachments.
+- Chat-specific atmosphere.
+
+Avoid a generic messaging clone.
+
+## CaixaPostal
+
+Create an authentic email experience.
+
+Improve:
+
+- Inbox.
+- Message reading.
+- Sender details.
+- HTML email presentation.
+- Plain text email presentation.
+- Technical headers.
+- Attachments.
+- Spam/archival states where practical.
+
+The existing header inspection mechanic is a strength.
+
+Make it visually compelling and easy to use.
+
+## ConectaBR
+
+Improve the social application.
+
+Make it feel more like a living social environment than a profile inspector.
+
+Prioritize a strong visual identity and functional existing content.
+
+Consider improvements to:
+
+- Feed.
+- Profiles.
+- Post layouts.
+- Reactions.
+- Comments.
+- Account metadata.
+- Avatars.
+- Profile navigation.
+
+Do not add an entirely new social network system or excessive new mechanics.
+
+## ConsultaLocal
+
+Improve the presentation of records, documents, financial receipts, orders, and other local information.
+
+Where appropriate, create realistic document-like presentations.
+
+Examples:
+
+- Pix receipt.
+- Order receipt.
+- Financial statement.
+- Civic record.
+- Contact record.
+
+Ensure technical information remains inspectable.
+
+Do not fabricate real financial data.
+
+## Arquivos
+
+Make the file explorer feel like a real operating-system application.
+
+Improve:
+
+- Folder hierarchy.
+- Navigation.
+- Path breadcrumbs.
+- File type icons.
+- Preview.
+- Metadata.
+- Image/document handling where supported.
+- Read states.
+
+Preserve existing files and read-tracking logic.
+
+## Bloco de Notas
+
+Improve the notes application.
+
+It should feel lightweight, useful, and integrated with the operating system.
+
+Preserve existing note content and persistence.
+
+Avoid making it a generic productivity dashboard.
+
+## Sobre o Criador
+
+Improve the presentation of the developer/creator profile.
+
+Preserve all existing information, external links, and verified Pix functionality.
+
+Correct the English localization problems.
+
+Give it a more personal and authentic design.
+
+It should feel like a small in-world creator profile rather than a SaaS profile page.
+
+## Dossiê, Ferramentas, Evidências
+
+These are investigative tools rather than ordinary consumer apps.
+
+They should share a consistent workbench visual identity.
+
+Differentiate their roles while keeping them visually cohesive.
+
+---
+
+# 18. TELAFIO — MAJOR VISUAL REBUILD
+
+TelaFio is currently one of the weakest visual components identified in the audit and represents one of the biggest opportunities for immediate improvement.
+
+Existing pixel-scene systems, thumbnails, video data, dialogue moods, localization, and audio functionality are present but disconnected.
+
+Integrate these systems.
+
+Do not discard working infrastructure and create another unrelated implementation.
+
+## Video platform
+
+Create an authentic fictional video-platform experience.
+
+Improve:
+
+- Home/feed.
+- Search.
+- Categories.
+- Video thumbnails.
+- Channel identity.
+- Pixel portraits.
+- Channel pages.
+- Titles.
+- Descriptions.
+- Comments.
+- Subscriptions.
+- Player.
+- Playback progress.
+- Related content.
+- Watch history.
+- Interaction feedback.
+
+Preserve existing playback and interaction mechanics.
+
+## Video artwork
+
+Use the existing pixel-art scene systems.
+
+Create visually distinct scene categories.
+
+Examples:
+
+### Gaming
+
+- Pixel-art game scenes.
+- Character movement.
+- Game HUD elements.
+- Boss bars where appropriate.
+- Optional facecam composition.
+- Chat reactions.
+
+### Comedy
+
+- Expressive pixel characters.
+- Exaggerated reactions.
+- Small environmental details.
+- Comedic timing.
+
+### News / digital security
+
+- Broadcast framing.
+- Tickers.
+- Lower-thirds.
+- Illustrative diagrams.
+- Screen comparisons.
+
+### Vlog / city
+
+- Pixel-art environments.
+- Rain.
+- Streets.
+- City lights.
+- Movement.
+- VHS-style elements where appropriate.
+
+Use creative judgment.
+
+Do not force every genre into identical thumbnails.
+
+## Canvas
+
+Use an appropriate internal rendering resolution, such as 240×135 or 320×180, if it provides a visible improvement.
+
+Ensure:
+
+- Crisp pixel scaling.
+- `imageSmoothingEnabled = false` where appropriate.
+- Responsive rendering.
+- Controlled animation frame rate.
+- Efficient rendering.
+- Correct cleanup.
+
+## Character integration
+
+Use pixel portraits instead of initials.
+
+Integrate dialogue chatter where appropriate.
+
+Do not play voice chatter constantly.
+
+## Audio
+
+Preserve the existing sound engine.
+
+Integrate audio controls and dialogue behavior.
+
+Ensure:
+
+- Playback cleanup.
+- No overlapping uncontrolled audio.
+- Correct behavior when changing videos.
+- Correct behavior when closing the app.
+- Correct behavior when muting.
+- Correct behavior when pausing.
+- Bilingual subtitles.
+- Appropriate audio toggles.
+
+Do not fake functionality.
+
+---
+
+# 19. MOTION DESIGN
+
+The project already includes a motion library.
+
+Use it strategically.
+
+Establish a coherent motion language with two main categories.
+
+## Physical / narrative motion
+
+Slower, atmospheric, intentional transitions:
+
+- Boot.
+- Title entry.
+- Intro.
+- Workspace camera movement.
+- Case transitions.
+- Dossier reveal.
+- Case closure.
+- Verdict stamp.
+
+## OS / application motion
+
+Fast, functional, responsive motion:
+
+- Window opening.
+- Window closing.
+- Minimize.
+- Restore.
+- Focus.
+- Hover.
+- Selection.
+- Tab switching.
+- Notifications.
+- Dropdowns.
+- Menus.
+
+Motion should communicate state and hierarchy.
+
+Avoid:
+
+- Constant bouncing.
+- Excessive spring animations.
+- Animating every component.
+- Random movement.
+- Long transitions that impede gameplay.
+- Generic pulsing status dots.
+- Excessive hover glow.
+
+## Timing
+
+Use sensible durations.
+
+Functional UI should generally feel quick.
+
+Narrative transitions can be more atmospheric.
+
+Animations should not block user input unnecessarily.
+
+## Accessibility
+
+Respect:
+
+- Reduced motion.
+- Keyboard navigation.
+- Focus.
+- Screen-reader labels.
+- High contrast.
+- Existing accessibility settings.
+
+Preserve the current reduced-motion behavior and improve its consistency.
+
+---
+
+# 20. AUDIO AND ATMOSPHERE
+
+The existing Web Audio sound engine is a valuable asset.
+
+Preserve and improve it.
+
+Sound should reinforce the atmosphere rather than become distracting.
+
+Consider:
+
+- Rain.
+- Room ambience.
+- UI clicks.
+- Window open/close.
+- Notification sounds.
+- Evidence pinning.
+- Paper sounds.
+- Keyboard typing.
+- Verdict submission.
+- Dialogue.
+- Video audio.
+- Radio/ambient modes.
+
+Where practical, implement independent volume channels for:
+
+- Master.
+- Ambience.
+- UI/SFX.
+- Dialogue/media.
+
+Do not create an overly complicated audio control panel if it compromises the existing settings.
+
+Ensure proper lifecycle management.
+
+All audio must be optional and controlled by the user.
+
+Do not use autoplay in violation of browser restrictions.
+
+---
+
+# 21. WALLPAPERS AND PERSONALIZATION
+
+The existing wallpaper system is one of the stronger visual components.
+
+Preserve:
+
+- Existing presets.
+- Custom image upload.
+- IndexedDB persistence.
+- Dimness.
+- UI scale.
+- Taskbar opacity.
+- Scanlines where appropriate.
+
+Improve:
+
+- Wallpaper previews.
+- Customization interface.
+- Live preview.
+- Accent themes.
+- Visual cohesion.
+- Theme switching.
+
+Consider additional wallpapers only if they are genuinely high-quality and consistent with the art direction.
+
+Do not add low-quality procedural wallpapers merely to increase quantity.
+
+## Themes
+
+Explore a small set of coherent themes, for example:
+
+- Tungsten Amber.
+- Rain Teal.
+- CRT Phosphor.
+- Archival Mono.
+
+Themes should change a meaningful set of design tokens.
+
+Do not change dozens of colors independently.
+
+Keep readability and contrast intact.
+
+---
+
+# 22. ACHIEVEMENTS AND REWARDS
+
+The existing achievement system contains meaningful triggers.
+
+Preserve the achievement logic.
+
+Improve presentation:
+
+- Original pixel-art badges.
+- Locked states.
+- Unlocked states.
+- Achievement popups.
+- Sound.
+- Reward presentation.
+- Profile display.
+- Case Hub integration.
+
+Make achievement unlocks feel rewarding.
+
+Avoid generic text-only cards.
+
+Do not modify the achievement conditions or remove achievements without a compelling reason.
+
+---
+
+# 23. NOTIFICATIONS AND WORLD EVENTS
+
+Improve the notification presentation.
+
+Preserve:
+
+- Notification data.
+- Deep links.
+- Target application navigation.
+- Quiet mode.
+- Notification sound settings.
+- Event scheduling.
+- Prerequisite logic.
+- Anti-spam/cooldown logic.
+
+Make notifications visually recognizable by source.
+
+For example, show the appropriate app icon and contextual color.
+
+Distinguish rare or important events from ordinary messages.
+
+Avoid intrusive notifications.
+
+Do not create notification fatigue.
+
+Do not expand the event system unnecessarily during this overhaul.
+
+---
+
+# 24. LOCALIZATION
+
+The game supports:
+
+- Portuguese (Brazil).
+- English.
+
+Localization must be complete and consistent.
+
+The audit identified multiple components with hardcoded Portuguese strings.
+
+Fix this.
+
+Audit the entire project for:
+
+- Hardcoded labels.
+- Hardcoded buttons.
+- Hardcoded tooltips.
+- Hardcoded notification text.
+- Application titles.
+- Settings.
+- Dossier.
+- Tools.
+- Evidence.
+- Files.
+- Notes.
+- Video platform.
+- Creator profile.
+- Reports.
+- Case selection.
+- UI feedback.
+- New UI components.
+
+Every player-facing string must respect the selected language.
+
+Do not translate character names or established fictional brands unless specifically required.
+
+## Translation quality
+
+English must be natural.
+
+Brazilian Portuguese must remain natural and culturally grounded.
+
+Do not produce literal machine-like translations.
+
+Do not let localization break layouts.
+
+Implement localization keys with type safety where practical.
+
+Maintain parity between languages.
+
+Do not add a visual overhaul feature that works only in one language.
+
+---
+
+# 25. CULTURAL AUTHENTICITY
+
+Preserve and strengthen the Brazilian identity of the game.
+
+The game should feel grounded in everyday Brazilian digital life when appropriate:
+
+- Pix.
+- CNPJ.
+- Correios.
+- Condominium chats.
+- Local businesses.
+- Brazilian ecommerce.
+- Technology forums.
+- Regional culture.
+- Brazilian internet humor.
+- Realistic Brazilian communication patterns.
+
+Avoid stereotypes.
+
+Characters should be believable people.
+
+The English localization must be internationally understandable, but the game should not lose its Brazilian identity.
+
+Do not invent new campaign cases as part of this task.
+
+Existing cases and their outcomes must remain intact.
+
+---
+
+# 26. RESPONSIVE DESIGN
+
+The game is primarily a desktop experience.
+
+Design for:
+
+- 1920×1080.
+- 1600×900.
+- 1366×768.
+- Smaller laptop screens.
+
+Mobile is secondary but must remain functional.
+
+Preserve and improve the existing mobile adaptation.
+
+Do not allow:
+
+- Window overflow.
+- Unusable dialogs.
+- Tiny controls.
+- Clipped content.
+- Broken layouts.
+- Unreadable text.
+- Unreachable actions.
+
+Use responsive layouts intelligently.
+
+Do not simply scale the desktop UI down to mobile.
+
+---
+
+# 27. TECHNICAL IMPLEMENTATION CONSTRAINTS
+
+The existing stack is:
+
+- React 19.
+- TypeScript.
+- Vite.
+- Tailwind CSS v4.
+- Zustand.
+- Motion.
+- lucide-react.
+- Web Audio API.
+- localStorage.
+- IndexedDB.
+
+Maintain this stack.
+
+Do not migrate the framework.
+
+Do not replace the architecture.
+
+Do not add a backend.
+
+Do not add authentication.
+
+Do not add real financial functionality.
+
+Do not add real-world APIs.
+
+Do not introduce generative AI at runtime.
+
+Do not add unnecessary dependencies.
+
+Prefer existing systems.
+
+Use reusable components where they improve maintainability.
+
+Avoid:
+
+- Duplicate implementations.
+- Massive components.
+- Unnecessary abstractions.
+- Global CSS conflicts.
+- Inline styling everywhere.
+- Hardcoded localization.
+- Unsafe data handling.
+- Breaking save migrations.
+- Uncontrolled animation loops.
+- Memory leaks.
+- Audio leaks.
+- Broken event listeners.
+
+Keep the project maintainable.
+
+Use TypeScript correctly.
+
+Do not weaken typing with excessive `any`.
+
+---
+
+# 28. PRESERVE GAME FUNCTIONALITY
+
+This requirement is critical.
+
+The overhaul must not destroy or casually replace:
+
+- Campaign progress.
+- Cases.
+- Case unlocks.
+- Scoring.
+- Evidence.
+- Decision mechanics.
+- Cross-checking.
+- Investigative tools.
+- Free exploration.
+- Desktop state.
+- Window state.
+- Notes.
+- Files.
+- Notifications.
+- Achievements.
+- Player profiles.
+- Creator profile.
+- Pix support.
+- Wallpapers.
+- Custom uploads.
+- Audio settings.
+- Language settings.
+- Save compatibility.
+
+Preserve save migration.
+
+Do not reset users' progress to accommodate redesign.
+
+Prefer additive state changes with safe defaults.
+
+If a visual system change requires new configuration, make it backward compatible.
+
+Do not rewrite case content.
+
+Do not change verdicts.
+
+Do not make the game easier or harder by altering investigative logic.
+
+Do not remove content because it is inconvenient to style.
+
+---
+
+# 29. SCOPE CONTROL — DO NOT TURN THIS INTO A CONTENT EXPANSION
+
+This task is a comprehensive visual and experience overhaul.
+
+It is not a request to expand the game into a much larger product.
+
+Do not implement the following merely because they appear in the audit:
+
+- Eight new cases.
+- New campaign.
+- New large social networks.
+- A complete new forum system.
+- A new multiplayer system.
+- A complex file-dragging simulator.
+- A complete 3D world.
+- New backend.
+- New database.
+- Runtime AI.
+- Unnecessary applications.
+- Large new mechanics.
+- Unrelated features.
+
+If a small new feature is essential to the visual experience, implement it only if it is clearly justified, compatible with the existing code, and proportionate.
+
+Your primary goal is to improve the existing game.
+
+---
+
+# 30. IMPLEMENTATION PRIORITIES
+
+Use this prioritization internally.
+
+## Priority 1 — Identity and coherence
+
+- Typography.
+- Art direction.
+- Color tokens.
+- Main menu.
+- Workspace.
+- OS visual identity.
+- Icons.
+- Elimination of visual mismatches.
+- Pixel-art cohesion.
+
+## Priority 2 — Major visual weaknesses
+
+- TelaFio integration.
+- Browser page diversity.
+- Character portraits.
+- Application identities.
+- Desktop/window polish.
+- Investigation workbench.
+- Case Hub.
+- Case report.
+
+## Priority 3 — Experience and immersion
+
+- Motion.
+- Audio.
+- Notifications.
+- Wallpapers.
+- Personalization.
+- Achievements.
+- Environmental interactions.
+
+## Priority 4 — Remaining quality improvements
+
+- Localization.
+- Responsive issues.
+- Accessibility.
+- Performance.
+- Edge cases.
+- Minor consistency problems.
+
+Do not use this list as an excuse to stop after Priority 1.
+
+Complete the overhaul to the greatest practical extent.
+
+---
+
+# 31. ASSET CREATION — NO PLACEHOLDER SOLUTIONS
+
+Visual assets are essential.
+
+Do not solve major art problems by replacing them with:
+
+- Emoji.
+- Random stock images.
+- Generic AI stock photos.
+- Flat geometric placeholder illustrations.
+- Colored circles containing initials.
+- Generic gradients.
+- Empty boxes.
+- Arbitrary SVG rectangles.
+- Repeated icon templates.
+- Random images unrelated to the fictional environment.
+
+Create original artwork or carefully constructed cohesive illustrations.
+
+Use the existing pixel-art systems when appropriate.
+
+If programmatic illustration is required, produce deliberate art with composition, palettes, depth, silhouettes, and details.
+
+Replace the mismatched London/photorealistic assets identified in the audit.
+
+Assets must fit the fictional Brazilian environment and the game's art direction.
+
+---
+
+# 32. INTERACTION QUALITY
+
+Every visual element that appears interactive must behave correctly.
+
+Implement:
+
+- Hover states.
+- Active states.
+- Focus states.
+- Selection.
+- Click feedback.
+- Keyboard interaction.
+- Appropriate transitions.
+- Correct state persistence.
+
+Do not create decorative buttons that do nothing.
+
+Do not create fake sliders.
+
+Do not create fake playback controls.
+
+Do not display misleading live information.
+
+If a feature cannot be implemented correctly, do not pretend it works.
+
+---
+
+# 33. PERFORMANCE
+
+The game must remain responsive.
+
+Consider:
+
+- Canvas rendering.
+- Pixel-art scaling.
+- Animation frame throttling.
+- Background animations.
+- Rain particles.
+- Parallax.
+- Audio nodes.
+- Window management.
+- Large assets.
+- Repeated rerenders.
+
+Use a reasonable frame cadence for pixel animations, approximately 10–15 FPS when appropriate.
+
+Do not animate at 60 FPS merely because the browser can.
+
+Pause or stop unnecessary animation when:
+
+- The relevant screen is not visible.
+- The app is closed.
+- The video is switched.
+- The game is paused.
+- Reduced motion is enabled.
+
+Avoid unnecessary bundle growth.
+
+---
+
+# 34. ACCESSIBILITY
+
+Maintain and improve accessibility.
+
+Ensure:
+
+- Keyboard navigation.
+- Focus management.
+- Readable text.
+- Sufficient contrast.
+- Clear selection states.
+- Accessible controls.
+- Labels.
+- Tooltips.
+- Reduced motion.
+- Responsive usability.
+- Sensible animation fallbacks.
+
+Accessibility is part of the design, not a separate feature.
+
+---
+
+# 35. EXECUTION REQUIREMENTS
+
+You must work directly on the existing codebase.
+
+## Step 1 — Reconfirm the project
+
+Inspect the actual project files and current state.
+
+The audit is a reference, but the current source is authoritative.
+
+Do not assume every observation is still accurate.
+
+## Step 2 — Establish the design system
+
+Implement the new visual foundations:
+
+- Typography.
+- Colors.
+- Materials.
+- Spacing.
+- Borders.
+- Shadows.
+- Component styling.
+- Motion conventions.
+
+## Step 3 — Redesign the highest-impact screens
+
+Start with the game identity and environment.
+
+Then proceed through the OS, browser, applications, investigation, and media.
+
+## Step 4 — Integrate existing systems
+
+Connect existing disconnected systems rather than recreating them unnecessarily.
+
+Examples:
+
+- Pixel scenes.
+- Pixel portraits.
+- Video thumbnails.
+- Dialogue audio.
+- Localization.
+- Wallpapers.
+- Theme settings.
+- Achievements.
+- Notification icons.
+- Character expression states.
+
+## Step 5 — Apply changes throughout the project
+
+Do not stop after a few components.
+
+The visual identity must be consistent across the game.
+
+## Step 6 — Verify the implementation
+
+Run the available checks:
+
+- TypeScript.
+- Build.
+- Lint if available.
+- Existing tests if available.
+
+Fix issues caused by your changes.
+
+Inspect the final project and test critical interactions wherever possible.
+
+---
+
+# 36. QUALITY CONTROL
+
+Before considering the overhaul complete, evaluate the result.
+
+Ask yourself:
+
+- Does the game still look like a generic AI-generated React application?
+- Does the main menu feel like a real indie game?
+- Is the workspace memorable?
+- Are the pixel-art assets cohesive?
+- Do the characters look like the same people across applications?
+- Are the fonts meaningfully different?
+- Does the OS have a distinct identity?
+- Do the application icons have unique silhouettes?
+- Does the browser feel like an actual browser?
+- Do fictional websites feel different from one another?
+- Does TelaFio look finished?
+- Do the investigations feel more immersive?
+- Are the case reports satisfying?
+- Are animations purposeful?
+- Is the audio correctly integrated?
+- Are Portuguese and English both complete?
+- Does the game work at different screen sizes?
+- Is the game still performant?
+- Did you preserve campaign progress?
+- Did you break any existing features?
+- Did you introduce unnecessary complexity?
+
+If the result still looks like a collection of generic cards, continue improving it.
+
+---
+
+# 37. CREATIVE DIRECTOR FINAL STANDARD
+
+Imagine the finished game.
+
+A player opens Você Clicaria?
+
+They see an illustrated late-night Brazilian workspace. The atmosphere feels alive but restrained. The title has personality. The typography is deliberate. The lighting creates a sense of place. The desk and computer feel connected.
+
+They enter the computer.
+
+The operating system has its own visual identity, custom icons, polished window behavior, and clear hierarchy.
+
+They open a messaging app.
+
+It feels like a real communication application used by believable people.
+
+They open a browser.
+
+A suspicious store looks different from a newspaper, which looks different from a forum, which looks different from a small independent shop.
+
+They watch a video.
+
+It contains original pixel-art scenes, expressive characters, distinct content categories, and a coherent player interface.
+
+They investigate.
+
+Evidence, tools, and dossiers feel like part of a detective game rather than a generic dashboard.
+
+They make a decision.
+
+The game responds with satisfying visual and auditory feedback.
+
+They finish the case.
+
+The conclusion feels like closing a physical dossier. Their performance is understandable, the characters react, and their progress is meaningful.
+
+They return to the desktop.
+
+The world feels like it continues to exist.
+
+Every part of the game belongs to one artistic universe, while each environment retains its own character.
+
+**That is the standard.**
+
+---
+
+# 38. FINAL INSTRUCTION
+
+Begin implementing the overhaul now.
+
+Do not provide another preliminary audit.
+
+Do not ask for permission to implement individual visual changes.
+
+Do not merely describe the solution.
+
+Make informed creative decisions, modify the existing project, integrate the relevant systems, and complete as much of this overhaul as possible.
+
+Prioritize the highest-impact visual and experiential improvements while preserving the existing game mechanics, content, architecture, and progress.
+
+Be ambitious about the visual transformation.
+
+Be conservative about unnecessary architectural changes.
+
+Be meticulous about quality.
+
+The goal is not simply to make the game cleaner.
+
+The goal is to make **Você Clicaria? feel like an original, polished, atmospheric, recognizable indie game with a visual identity of its own.**

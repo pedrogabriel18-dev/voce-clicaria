@@ -1,0 +1,2633 @@
+# VOCÊ CLICARIA?
+## MASTER EXPANSION PROMPT — PLAYER IDENTITY, FREE ROAM, LIVING DIGITAL WORLD & DEVELOPER INTEGRATION
+
+---
+
+## 0. EXECUTION DIRECTIVE — READ BEFORE MODIFYING ANYTHING
+
+You are working on the existing **Você Clicaria?** game project.
+
+This is an expansion and refinement of an already existing game. It is NOT a new project, a replacement application, a redesign from scratch, or a standalone prototype.
+
+Your task is to inspect the current implementation, understand its architecture and gameplay, and directly implement a substantial expansion that makes the game feel more personal, immersive, interactive, alive, coherent, and memorable.
+
+Do not merely write a plan, a proposal, a checklist, a design document, or a list of recommendations.
+
+**You are expected to make the changes directly in the existing codebase.**
+
+Use your development capabilities to:
+
+- Inspect the existing project and its files.
+- Understand its current architecture, gameplay loop, design system, state management, and save system.
+- Identify the best integration points.
+- Implement the features described below.
+- Create and integrate visual assets when your tools support it and when those assets genuinely improve the game.
+- Implement interactions and state persistence.
+- Run the project.
+- Inspect the actual result.
+- Diagnose and correct problems.
+- Test important interactions.
+- Verify the production build.
+
+You have creative and technical autonomy regarding implementation details, but you must preserve the identity and existing functionality of the game.
+
+Do not ask the developer to manually implement the features you are capable of implementing yourself.
+
+Do not stop after auditing the project.
+
+Do not stop after generating a roadmap.
+
+Do not leave the major features as placeholders, mockups, buttons without behavior, or disconnected screens.
+
+Implement the expansion as a cohesive experience.
+
+---
+
+# 1. PROJECT IDENTITY AND CREATIVE DIRECTION
+
+The game is:
+
+**Você Clicaria?**
+
+Subtitle:
+
+**Uma experiência interativa de investigação digital.**
+
+The central experience is a narrative-driven digital investigation game. The player explores simulated digital environments, investigates situations, interacts with applications, examines evidence, verifies information, makes decisions, and discovers consequences.
+
+The game should continue to be an original interactive experience, not a quiz, dashboard, educational presentation, or conventional web application.
+
+The investigation gameplay remains the central pillar of the game.
+
+However, the game world must now become more than a collection of isolated investigation missions.
+
+We want to develop a more persistent and personal digital environment in which:
+
+- The player has an identity.
+- The player has a personal computer and environment.
+- The player can explore even without an active case.
+- Digital platforms exist for purposes beyond investigations.
+- Characters can have their own lives, activities, and presence.
+- Events may happen while the player is actively playing.
+- The game contains activities, discoveries, entertainment, easter eggs, and optional interactions.
+- Stories feel connected to a larger world.
+- The player can gradually discover new things without always being explicitly instructed.
+
+The central design philosophy is:
+
+**The player should feel that they are inhabiting a digital world, not navigating a website built to simulate a game.**
+
+---
+
+# 2. PRESERVE AND AUDIT THE EXISTING GAME
+
+Before implementation, carefully inspect the entire current project.
+
+Understand:
+
+- Existing main menu.
+- Existing gameplay environment.
+- Existing investigation cases.
+- Existing narrative.
+- Existing browser simulation.
+- Existing applications.
+- Existing interactions.
+- Existing evidence mechanics.
+- Existing progression.
+- Existing player data.
+- Existing achievements.
+- Existing settings.
+- Existing sound system.
+- Existing animation and transition systems.
+- Existing persistence.
+- Existing design system.
+- Existing technical architecture.
+- Existing assets and resource management.
+
+Identify which systems are already functional, which are incomplete, and which can be extended.
+
+## Preservation requirements
+
+Do not:
+
+- Delete existing cases.
+- Remove working gameplay mechanics.
+- Replace functional systems with simpler alternatives.
+- Reset or destroy existing save data.
+- Replace the game with a new template.
+- Rebuild the project unnecessarily.
+- Remove existing narrative content.
+- Break existing navigation.
+- Remove existing audio, animations, achievements, settings, or progression.
+- Make the game less immersive to accommodate new features.
+- Replace real interactions with static UI.
+
+Prefer extending existing systems and integrating new features into the existing architecture.
+
+If a system needs refactoring, perform it carefully, maintaining backward compatibility wherever possible.
+
+Create a clear internal implementation plan, but continue executing it without waiting for approval.
+
+---
+
+# 3. PLAYER IDENTITY — MAKE THE PLAYER THE PROTAGONIST
+
+Implement a real player identity system.
+
+The player should no longer be represented exclusively by an anonymous, generic profile.
+
+The game should allow the player to create an identity that will be used across the fictional digital environment.
+
+## 3.1 Initial identity setup
+
+Create a polished and immersive player profile setup.
+
+It should allow:
+
+- Display name.
+- Username or nickname.
+- Profile photo.
+- Optional profile customization.
+- Basic identity settings.
+- Ability to edit the identity later.
+
+Do not force users to provide real personal information.
+
+The default experience should be fictional and privacy-friendly.
+
+The player must be able to:
+
+- Enter their preferred name.
+- Choose a nickname.
+- Upload a profile photo from their device.
+- Preview the photo before saving.
+- Replace their photo.
+- Remove the photo.
+- Reset their profile to a default identity.
+
+The setup must feel like configuring a profile inside the game universe, not completing a generic registration form.
+
+Use the game’s existing visual identity.
+
+## 3.2 Profile photo upload
+
+Implement actual image upload functionality.
+
+Requirements:
+
+- Support common image formats such as PNG, JPEG, and WebP.
+- Validate the selected file.
+- Limit file size appropriately.
+- Handle invalid images gracefully.
+- Provide a preview.
+- Allow cancellation.
+- Allow replacing the image.
+- Allow removing the image.
+- Avoid stretching or distorting the photo.
+- Use consistent cropping and aspect ratios.
+- Keep the photo appropriately framed across different interfaces.
+
+The profile photo should be persisted locally.
+
+If the project uses localStorage and profile images would exceed reasonable storage limits, use IndexedDB or the most appropriate existing local persistence solution.
+
+Do not store large image files directly in localStorage if it creates unnecessary quota or performance problems.
+
+Use a clean persistence abstraction rather than scattering upload logic across unrelated components.
+
+## 3.3 Identity throughout the game
+
+The player's identity should appear naturally throughout the game.
+
+Integrate the player's name, username, and photo where appropriate:
+
+- Personal desktop environment.
+- System account.
+- Profile page.
+- Fictional social network.
+- Video platform account.
+- Messaging applications.
+- Personal settings.
+- Player profile.
+- Optional narrative scenes.
+- Relevant interactions.
+- Personal computer account information.
+
+Do not force the player's identity into every screen.
+
+The integration should feel natural and consistent.
+
+If the player changes their name or photo, relevant interfaces should update accordingly without restarting the game.
+
+## 3.4 Fictional identity fallback
+
+If the player skips setup, the game should use an original fictional identity.
+
+Do not use the developer's identity as the default player identity.
+
+Do not confuse:
+
+- The player.
+- The protagonist of the game's narrative.
+- The developer of the game.
+
+These can coexist as separate concepts.
+
+If the existing game already has a protagonist with a defined name and story, preserve that narrative identity. Player personalization should integrate with it carefully rather than silently rewriting the character.
+
+Where possible, use player identity for account-level personalization and retain the original narrative protagonist for authored story sequences.
+
+---
+
+# 4. PERSONAL COMPUTER — FREE ROAM / ENVIRONMENT MODE
+
+This is one of the most important new features.
+
+Implement a mode in which the player can access and explore their in-game computer without starting an investigation.
+
+The player should be able to enter the digital environment simply to explore, interact, browse, watch simulated content, read, discover things, and spend time in the world.
+
+This mode must be fully integrated into the game's structure.
+
+Potential names include:
+
+- Free Roam
+- Personal Computer
+- My Desktop
+- Digital Environment
+- Computer Access
+
+Choose a name that fits the game's narrative and existing interface.
+
+## 4.1 Access
+
+The player must be able to access this environment:
+
+- From the main menu.
+- From an appropriate in-game location.
+- After the initial introduction when contextually appropriate.
+- Without requiring an active case.
+
+The game should not force the player to start a case every time they want to interact with the computer.
+
+Allow the player to return to the main menu or exit the environment through a clear, immersive interaction.
+
+## 4.2 Free-roam computer
+
+Create a functional fictional computer environment.
+
+It should have a consistent visual identity and feel like a believable operating environment inside the game's universe.
+
+It may include:
+
+- Desktop.
+- Wallpaper.
+- Taskbar or system dock.
+- Clock.
+- System status.
+- User profile.
+- Application launcher.
+- Windows.
+- Notifications.
+- Browser.
+- Files.
+- Settings.
+- Applications.
+- Personal account information.
+- Search functionality where appropriate.
+
+Avoid a generic dashboard layout.
+
+The computer must feel like an actual digital environment.
+
+## 4.3 Desktop interactions
+
+Where appropriate, implement:
+
+- Open application.
+- Close application.
+- Minimize.
+- Restore.
+- Window focus.
+- Window stacking.
+- Switching between applications.
+- Dragging windows.
+- Resizing windows if appropriate.
+- Internal navigation.
+- Back and forward.
+- Search.
+- Notification handling.
+- Application state preservation.
+
+Use a consistent window management architecture.
+
+Do not implement every feature independently with incompatible behaviors.
+
+## 4.4 Computer applications
+
+Create or extend a collection of applications that the player can use outside investigation missions.
+
+Potential applications:
+
+- Browser.
+- Video platform.
+- Messaging.
+- E-mail.
+- Social network.
+- News.
+- File explorer.
+- Notes.
+- Settings.
+- Profile.
+- Entertainment.
+- Digital services.
+
+The application ecosystem should grow over time.
+
+Not every application needs to be complex, but every visible application should have a meaningful, working interaction.
+
+A few complete and convincing applications are preferable to many empty icons.
+
+---
+
+# 5. FICTIONAL INTERNET — MAKE THE WORLD FEEL REAL
+
+The game should have a larger fictional digital ecosystem.
+
+Create original websites, platforms, services, companies, characters, communities, and digital content.
+
+The player should be able to explore websites that are not necessarily associated with a current investigation.
+
+The fictional internet should contain ordinary content as well as suspicious content.
+
+Not every page should be a scam.
+
+Not every person should be suspicious.
+
+Not every notification should lead to a case.
+
+## 5.1 Fictional website quality
+
+Websites should not all share the same template.
+
+Create distinct identities through:
+
+- Layout.
+- Typography.
+- Color.
+- Navigation.
+- Branding.
+- Content.
+- Interaction patterns.
+- Responsive behavior.
+- Visual hierarchy.
+- Tone.
+- Purpose.
+
+Examples of fictional website categories:
+
+- E-commerce.
+- News.
+- Forums.
+- Video.
+- Social media.
+- Technology.
+- Entertainment.
+- Local businesses.
+- Customer support.
+- Delivery.
+- Education.
+- Jobs.
+- Community.
+- Personal blogs.
+- Digital services.
+
+Each website should feel as if it was created for a real purpose in the fictional world.
+
+## 5.2 World content
+
+Create content such as:
+
+- Articles.
+- Posts.
+- Comments.
+- Discussions.
+- Videos.
+- Product listings.
+- Advertisements.
+- Profiles.
+- Reviews.
+- News.
+- Search results.
+- Recommendations.
+- Messages.
+- Updates.
+
+Use coherent, original fictional content.
+
+Content should be diverse, believable, and not excessively repetitive.
+
+Do not fill the fictional internet with artificial text that clearly looks AI-generated.
+
+Avoid repetitive titles, generic descriptions, excessive emoji, unnatural language, and fabricated interface elements that have no purpose.
+
+---
+
+# 6. NEW FEATURE — FICTIONAL VIDEO PLATFORM
+
+Implement a fully simulated video-sharing platform inspired by the general concept of YouTube, but with an original name, brand, visual identity, design, and content.
+
+Do not copy YouTube's exact logo, branding, layout, assets, or interface.
+
+The platform should feel familiar enough that players understand it immediately, but distinctive enough to belong to the game universe.
+
+You have creative autonomy to name it.
+
+Potential naming directions:
+
+- ViewTube.
+- Loop.
+- Vidora.
+- StreamBox.
+- Something original and more fitting.
+
+Do not necessarily use the suggestions above. Create a better identity if appropriate.
+
+## 6.1 Platform architecture
+
+Implement the platform as a proper fictional application within the computer environment.
+
+It should contain:
+
+- Home feed.
+- Video thumbnails.
+- Video titles.
+- Channel names.
+- Channel profiles.
+- Descriptions.
+- Views.
+- Publication dates.
+- Categories.
+- Search.
+- Related videos.
+- Comments.
+- Likes.
+- Subscriptions or follows.
+- Video history.
+- Saved or bookmarked videos if appropriate.
+
+All interactions must be local and deterministic.
+
+No real APIs.
+
+No external authentication.
+
+No external content dependency.
+
+## 6.2 Video viewing
+
+Implement a convincing simulated video player.
+
+Videos may use:
+
+- Original generated assets.
+- Short locally stored video files.
+- Animated scenes.
+- CSS or canvas motion.
+- Motion graphics.
+- Still-image sequences.
+- Fictional video preview scenes.
+- Other appropriate locally available resources.
+
+Do not pretend a static image is a fully playable video.
+
+If actual video files are unavailable, design the viewing experience honestly as a playable simulated content experience with animation, sound, captions, narration, or scene transitions where feasible.
+
+The player should have relevant controls when applicable:
+
+- Play.
+- Pause.
+- Progress.
+- Volume.
+- Fullscreen where supported.
+- Captions where available.
+- Close.
+
+Do not implement fake controls that do nothing.
+
+## 6.3 Channels and personalities
+
+Create a collection of fictional video creators.
+
+They should have distinct personalities, content themes, visual styles, writing styles, interests, and motivations.
+
+Possible channel categories:
+
+- Technology.
+- Gaming.
+- Entertainment.
+- News.
+- Commentary.
+- Tutorials.
+- Personal vlogs.
+- Music.
+- Local community.
+- Reviews.
+- Investigative content.
+
+Some creators may reappear in other applications or storylines.
+
+A creator may publish a video, then later discuss something in a forum or appear in a news article.
+
+This should be intentional and consistent.
+
+## 6.4 Comments and community
+
+Implement a believable comment system with fictional users.
+
+Comments should:
+
+- Be distinct.
+- Feel natural.
+- Have varying opinions.
+- Include occasional humor.
+- Avoid unnatural AI-like phrasing.
+- Be relevant to the video.
+- Not all agree with each other.
+- Not always provide clues.
+
+Comments may contain subtle world-building or narrative information.
+
+The platform must not turn every comment into an investigation clue.
+
+## 6.5 Video content
+
+Populate the platform with meaningful initial content.
+
+Create enough videos to make browsing interesting, but avoid excessive artificial volume.
+
+Examples of possible content:
+
+- A technology creator discussing a recent device.
+- A gamer reviewing a game.
+- A local creator exploring a fictional city.
+- A tutorial.
+- A comedic video.
+- A news commentary.
+- A community discussion.
+- A music performance.
+- A review.
+- A personal vlog.
+- A video that subtly references another event in the game world.
+
+Create varied titles, thumbnails, channel names, descriptions, comments, and metadata.
+
+Do not use actual YouTube videos or copyrighted media without permission.
+
+---
+
+# 7. LIVING WORLD — REAL-TIME SESSION EVENTS
+
+Implement a dynamic event system that makes the fictional world feel alive while the player is actively playing.
+
+Events may occur during free-roam and, when appropriate, during investigations.
+
+The event system should not be merely a collection of hardcoded notification timers.
+
+It must have an architecture that supports different event types, timing rules, conditions, priorities, cooldowns, persistence, and delivery.
+
+## 7.1 Event categories
+
+Implement multiple categories.
+
+### Common events
+
+Examples:
+
+- A new message.
+- A new video.
+- A new post.
+- A comment.
+- A news update.
+- A service notification.
+- A small change in a fictional application.
+
+### Conditional events
+
+Triggered by:
+
+- Player progression.
+- Previously completed cases.
+- Player decisions.
+- Visiting particular websites.
+- Interacting with characters.
+- Certain application states.
+- Discovering specific evidence.
+- Spending time in the game.
+
+### Rare events
+
+Examples:
+
+- Unusual content.
+- Hidden messages.
+- Easter eggs.
+- Unexpected interactions.
+- Rare character appearances.
+- Unusual changes in the digital environment.
+
+These should be uncommon and not required for basic completion.
+
+### Narrative events
+
+Events that occur at specific story milestones or after particular decisions.
+
+They may contain:
+
+- Messages.
+- Updates.
+- Character reactions.
+- News.
+- New content.
+- New opportunities.
+- Consequences.
+
+## 7.2 Timing design
+
+Use a combination of:
+
+- Active session elapsed time.
+- Randomized intervals within defined ranges.
+- Event conditions.
+- Cooldowns.
+- Event priorities.
+- Player context.
+- Case state.
+
+Do not make the world excessively noisy.
+
+Initial timing can be configured approximately as follows, but tune it to the actual experience:
+
+- Small world updates: every few minutes.
+- Common events: approximately 5–8 minutes, depending on session conditions.
+- Special events: longer intervals, approximately 10–20 minutes or condition-driven.
+- Rare events: low probability and appropriate conditions.
+
+These are guidelines, not rigid requirements.
+
+The system must support changing timing parameters without rewriting the event logic.
+
+## 7.3 Event scheduling architecture
+
+Create a maintainable event system.
+
+Each event should have an appropriate definition containing fields such as:
+
+- Unique ID.
+- Type.
+- Category.
+- Priority.
+- Trigger conditions.
+- Minimum elapsed time.
+- Random interval or schedule.
+- Cooldown.
+- Expiration if appropriate.
+- Target application.
+- Payload.
+- Persistence policy.
+- Delivery policy.
+- Whether it is repeatable.
+- Whether it is story-related.
+- Whether it is rare.
+
+Do not put the entire event system into a single component.
+
+Use a centralized scheduler or an existing compatible architecture.
+
+## 7.4 Time behavior
+
+Events should be tied to active gameplay time, not simply wall-clock time.
+
+Important requirements:
+
+- Pausing the game pauses active-time event progression.
+- Menu transitions should not accidentally reset timers.
+- Closing the game should not create missed-event spam on the next launch.
+- Reopening the game should not simulate dozens of events instantly.
+- The system must not punish players for leaving.
+- Avoid hidden offline timers unless a feature explicitly requires them and the player understands their behavior.
+- Respect game context.
+
+If an event is due during a cinematic, important narrative scene, or critical investigation interaction, queue it and deliver it at an appropriate time.
+
+## 7.5 Event delivery
+
+Events may appear as:
+
+- System notifications.
+- Application badges.
+- Messages.
+- New content indicators.
+- Browser updates.
+- News updates.
+- Ambient changes.
+- Small narrative interactions.
+
+Create a notification system that feels native to the game's operating environment.
+
+Do not use a generic toast for every event.
+
+Vary delivery according to event type and context.
+
+## 7.6 Event controls
+
+Add player controls for:
+
+- Notifications enabled/disabled.
+- Event frequency.
+- Sound.
+- Reduced interruptions.
+- Optional quiet mode.
+
+Frequency options may include:
+
+- Minimal.
+- Normal.
+- Frequent.
+
+Ensure these settings have real effects and persist.
+
+---
+
+# 8. STORY DEPTH — CHARACTERS, CONTEXT, AND CONTINUITY
+
+Improve the depth of the stories without turning the game into a dialogue-heavy visual novel.
+
+The player should have more reasons to care about the people and situations involved.
+
+## 8.1 Character development
+
+Characters should have:
+
+- Names.
+- Personalities.
+- Backgrounds.
+- Goals.
+- Relationships.
+- Distinct communication styles.
+- Relevant histories.
+- Motivations.
+- Believable behavior.
+
+Not every character needs a full biography.
+
+The amount of detail should match their role.
+
+Avoid stereotypical characters and generic AI-generated dialogue.
+
+## 8.2 Cases
+
+Every investigation should feel like an actual situation.
+
+Cases should contain appropriate context:
+
+- What happened.
+- Who is involved.
+- Why the player is investigating.
+- What is at stake.
+- Relevant background.
+- Information available before the investigation.
+- The digital environment.
+- Clues.
+- Contradictions.
+- Decisions.
+- Consequences.
+- Resolution.
+
+Cases should have different rhythms and investigation styles.
+
+Do not make every case follow exactly the same sequence of screens.
+
+Some cases may involve careful verification.
+
+Others may involve connecting information across multiple applications.
+
+Some may involve legitimate activity that is initially suspicious.
+
+Some may be ambiguous.
+
+Some may contain unexpected discoveries.
+
+## 8.3 Narrative continuity
+
+Build a narrative layer that allows:
+
+- Recurring characters.
+- References to previous events.
+- Consequences of decisions.
+- Updates between cases.
+- Background story.
+- Hidden details.
+- Relationships between digital platforms.
+- Long-term narrative hints.
+
+Do not create a massive forced conspiracy.
+
+Avoid revealing everything immediately.
+
+Keep the world believable.
+
+## 8.4 Content outside investigations
+
+The player should occasionally discover stories that have nothing to do with fraud.
+
+Examples:
+
+- A creator posting a personal update.
+- A character discussing an ordinary problem.
+- A local event.
+- A humorous forum post.
+- A new game release.
+- A fictional product review.
+- A news article.
+- An ongoing community debate.
+- An easter egg.
+- A personal message.
+
+These interactions should make the world feel independent of the player's investigative objectives.
+
+---
+
+# 9. FREE-ROAM ACTIVITIES AND OPTIONAL CONTENT
+
+Add optional activities that are accessible from the personal computer.
+
+These activities must be appropriately scoped and implemented as real interactions.
+
+Potential activities:
+
+- Browse fictional videos.
+- Read news.
+- Explore forums.
+- View social posts.
+- Read messages.
+- Discover easter eggs.
+- Search the fictional internet.
+- Read documents.
+- Explore files.
+- Interact with fictional entertainment.
+- View personal profile.
+- Explore developer-related content.
+- Discover new websites.
+- Review previously encountered content.
+
+Do not attempt to build dozens of applications at once.
+
+Prioritize depth, quality, and coherence.
+
+The initial free-roam experience should have enough content to feel interesting without becoming overwhelming.
+
+The architecture should allow adding new applications and content in the future.
+
+---
+
+# 10. TYPOGRAPHY — REMOVE GENERIC AI-GENERATED FONT STYLING
+
+Perform a comprehensive typographic audit of the entire game.
+
+The current game still contains fonts and typography choices that feel artificial, overly futuristic, or generic AI-generated.
+
+We want the game to look like a professionally designed game and believable digital products.
+
+## 10.1 Font philosophy
+
+Use real, established, high-quality fonts that are commonly used in:
+
+- Operating systems.
+- Desktop applications.
+- Browsers.
+- Modern websites.
+- Professional interfaces.
+- Editorial design.
+- Technical tools.
+
+Avoid:
+
+- Overused sci-fi fonts.
+- Excessively futuristic fonts.
+- Fake hacker typography.
+- Unreadable display fonts.
+- Excessive condensed typography.
+- Random font combinations.
+- Fonts that exist only to make the interface look artificial.
+- Inconsistent typography between applications.
+
+## 10.2 Recommended font candidates
+
+Evaluate appropriate options such as:
+
+### Inter
+
+Use for:
+
+- General UI.
+- Menus.
+- Body text.
+- Modern interfaces.
+- Application content.
+
+### Roboto
+
+Use for:
+
+- System interfaces.
+- General application text.
+- Compact layouts.
+
+### Segoe UI
+
+Use for:
+
+- Desktop operating system references.
+- Familiar system-style interfaces.
+
+### IBM Plex Sans
+
+Use for:
+
+- Professional interfaces.
+- Editorial content.
+- System-oriented design.
+
+### IBM Plex Mono
+
+Use for:
+
+- Technical details.
+- Logs.
+- Terminal.
+- Metadata.
+- Addresses.
+- System information.
+
+### JetBrains Mono
+
+Use for:
+
+- Programming-oriented contexts.
+- Technical information.
+- Developer tools.
+
+### Source Sans 3
+
+Use for:
+
+- Long-form reading.
+- Website content.
+- General interfaces.
+
+### Geist
+
+Use for:
+
+- Contemporary interface design.
+- Minimal UI.
+
+These are candidates, not instructions to use every font.
+
+Choose a small and coherent typographic system.
+
+## 10.3 Font sourcing
+
+Prefer fonts that can be:
+
+- Used legally.
+- Bundled locally.
+- Loaded reliably.
+- Used offline.
+- Consistently rendered across environments.
+
+Do not depend on external font servers at runtime.
+
+If fonts are downloaded or added, verify licensing and use the appropriate files.
+
+## 10.4 Typography hierarchy
+
+Establish consistent roles for:
+
+- Game title.
+- Main menu.
+- Chapter headings.
+- Case titles.
+- Section titles.
+- Body text.
+- Application text.
+- Labels.
+- Metadata.
+- Buttons.
+- Notifications.
+- Technical content.
+- Monospaced information.
+
+Use font weight, size, spacing, line-height, and hierarchy intentionally.
+
+Avoid unnecessary uppercase text.
+
+Avoid excessive tracking.
+
+Avoid using a technical font everywhere.
+
+## 10.5 Simulated applications
+
+The fictional browser, video platform, social network, e-mail, messaging, and other applications should use typography appropriate to their own identity.
+
+Do not make every application look like a variation of the main game interface.
+
+The main game UI should retain its monochromatic visual identity, while fictional applications may use their own colors, branding, and design language.
+
+---
+
+# 11. DEVELOPER PROFILE — PEDRO GABRIEL
+
+Create an authentic, polished, and immersive developer profile integrated into the game.
+
+This is a personal feature.
+
+It should not feel like an external portfolio website pasted into the game.
+
+It should not feel like an advertisement.
+
+It should not feel like a corporate résumé.
+
+It should be a small, meaningful part of the game world that lets interested players discover who created the experience.
+
+The profile should be accessible through an appropriate location, such as:
+
+- Main menu credits.
+- A dedicated developer section.
+- An application on the personal computer.
+- A fictional website.
+- A system information page.
+- A discoverable digital location.
+
+You have creative autonomy to choose the best presentation, but ensure the information is accessible without requiring the player to solve an investigation.
+
+The profile must be discoverable, not hidden behind an obscure puzzle.
+
+---
+
+# 12. DEVELOPER INFORMATION — USE ACCURATE DATA
+
+Use the following information as the authoritative developer data provided by the developer.
+
+Do not invent additional biographical facts.
+
+Do not exaggerate professional experience.
+
+Do not imply that the developer is an experienced professional software engineer.
+
+Do not present certifications, awards, or accomplishments that were not provided.
+
+## 12.1 Name
+
+Pedro Gabriel
+
+## 12.2 Developer identity
+
+Pedro is a Brazilian IT student and technology/programming enthusiast.
+
+He is completing a technical course in Maintenance and IT Support at EETIJA in Caicó, during the 2024–2026 period.
+
+He is interested in technology, programming, software development, learning, building projects, and continuously improving his technical skills.
+
+His current stage should be described honestly as a developing programmer and student, not an established senior engineer.
+
+## 12.3 Biography
+
+Use the following information as the basis for the developer profile:
+
+Pedro is an IT student and technology and programming enthusiast. He is completing a technical course in Maintenance and IT Support at EETIJA in Caicó (2024–2026). He has certifications and educational experiences in Maker Culture, Educational Robotics, and Object-Oriented Programming. He participated in Maratona Tech 2026, receiving finalist recognition with an honorable mention, and has also presented projects at events related to professional and technological education.
+
+You may adapt this text into a shorter, natural, game-appropriate biography.
+
+The presentation must be personal and authentic.
+
+Do not turn the biography into exaggerated marketing language.
+
+## 12.4 Education
+
+Use the following facts:
+
+- Technical course in Maintenance and IT Support — EETIJA, Caicó — 2024–2026, concluding student.
+- Introduction to Maker Culture — IFRN Caicó — 2023.
+- Educational Robotics Extension Project — IFRN Caicó — 2025.
+- Introduction to Object-Oriented Programming — Fundação Bradesco — 2024.
+
+Do not invent certificate IDs, grades, course durations, or institutions.
+
+## 12.5 Maratona Tech
+
+Pedro participated in Maratona Tech 2026 and received finalist recognition with an honorable mention.
+
+This accomplishment may be displayed in the developer profile, but only with the information supplied.
+
+Do not invent:
+
+- Placement.
+- Team members.
+- Specific project title.
+- Prize.
+- Competition category.
+- Competition details.
+
+## 12.6 Projects and experience
+
+Pedro has presented projects at events focused on professional and technological education.
+
+This may be mentioned in the profile.
+
+Do not fabricate projects or project descriptions.
+
+If the public GitHub profile contains current projects that can be verified, use those projects selectively and accurately.
+
+## 12.7 Developer quote
+
+Use this phrase as an optional signature element:
+
+**Believe in yourself.**
+
+It may be included as a subtle developer signature, not repeated excessively.
+
+---
+
+# 13. DEVELOPER SOCIAL LINKS AND CONTACT
+
+Integrate the following verified links into the developer profile.
+
+## Email
+
+contact email:
+
+`contato.pedrogabriel18@gmail.com`
+
+This is the contact email supplied specifically for this game.
+
+Use it for the developer contact section.
+
+Do not substitute another email found elsewhere.
+
+Implement an appropriate mail link using:
+
+`mailto:contato.pedrogabriel18@gmail.com`
+
+## GitHub
+
+Profile:
+
+`https://github.com/pedrogabriel18-dev`
+
+Username:
+
+`pedrogabriel18-dev`
+
+Integrate:
+
+- GitHub link.
+- GitHub profile identity.
+- GitHub avatar if reliably accessible.
+- Selected public projects if verified and relevant.
+
+The link should open the real GitHub profile through an appropriate external-link interaction.
+
+Do not embed an external GitHub website inside the game unnecessarily.
+
+## Instagram — Developer profile
+
+Profile:
+
+`https://www.instagram.com/pedrogabriel_dev/`
+
+Username:
+
+`@pedrogabriel_dev`
+
+This is the developer-oriented Instagram account.
+
+Use it in the developer profile and appropriate social links.
+
+## Instagram — Personal profile
+
+Profile:
+
+`https://www.instagram.com/_pedrog18/`
+
+Username:
+
+`@_pedrog18`
+
+This is the personal Instagram account.
+
+Include it in the developer profile only if the developer section makes it clear that this is the personal account.
+
+The personal account should not be presented as a professional portfolio account.
+
+## Link behavior
+
+External links should:
+
+- Be visibly identifiable.
+- Have appropriate icons or text.
+- Open safely.
+- Use appropriate external navigation behavior.
+- Avoid accidental navigation from gameplay.
+- Be accessible via keyboard.
+
+Do not create fake social buttons.
+
+Every link must work.
+
+---
+
+# 14. DEVELOPER PHOTOGRAPH — REAL IMAGE, NOT AI SUBSTITUTE
+
+The developer has explicitly authorized the use of his profile photos from the supplied public profile links.
+
+Available sources:
+
+- GitHub: `https://github.com/pedrogabriel18-dev`
+- Developer Instagram: `https://www.instagram.com/pedrogabriel_dev/`
+- Personal Instagram: `https://www.instagram.com/_pedrog18/`
+
+## 14.1 Image retrieval
+
+Attempt to retrieve and inspect the real profile photos from these sources.
+
+Prioritize:
+
+1. The developer Instagram profile photo.
+2. The personal Instagram profile photo.
+3. The GitHub profile photo.
+
+Use the most appropriate image for the developer profile.
+
+Use the developer Instagram photo for the game developer identity if it is accessible and appropriate.
+
+The personal Instagram photo may be used as an alternative if the developer explicitly wants the personal image to represent him in the game, or if the two photos are clearly the same image and the available source is better quality.
+
+The GitHub avatar may be used if it is the most reliable accessible source and visually appropriate.
+
+Do not assume all three photos are identical.
+
+## 14.2 Image integrity
+
+Do not:
+
+- Use a photo of another person.
+- Generate an AI portrait to represent Pedro.
+- Alter facial identity.
+- Invent a portrait.
+- Use an unrelated stock photo.
+- Use a fictional character as the developer.
+- Apply AI face transformations.
+- Create a fake representation.
+
+The real photo should remain authentic.
+
+Permitted image presentation:
+
+- Crop.
+- Resize.
+- Circular avatar.
+- Rounded square.
+- Framing.
+- Background treatment.
+- Subtle visual adjustments that do not alter identity.
+
+## 14.3 If retrieval fails
+
+Instagram may block automated access.
+
+If you cannot retrieve the actual photo:
+
+- Do not invent an image.
+- Do not substitute a stock portrait.
+- Do not generate a fictional developer portrait.
+- Use the GitHub avatar if it can be verified.
+- If no authentic photo is available, create a clean image placeholder with an explicit fallback mechanism.
+- Ensure that the image can be replaced later by a local asset without modifying application architecture.
+
+Do not stop the implementation because image retrieval failed.
+
+Implement the rest of the feature completely.
+
+---
+
+# 15. DEVELOPER PROFILE — DESIGN AND CONTENT
+
+The developer profile should have its own design treatment, consistent with the game but distinct from the main menu.
+
+It should feel like a discovered or integrated digital profile.
+
+Potential elements:
+
+- Developer portrait.
+- Name.
+- Short biography.
+- Education.
+- Certifications.
+- Achievement.
+- Selected projects, if verified.
+- Interests.
+- Social links.
+- Contact.
+- Support section.
+- Pix QR Code.
+- Copy Pix key.
+- Developer signature.
+
+Do not display every piece of information simultaneously in a huge wall of text.
+
+Organize the profile into readable sections.
+
+Use visual hierarchy and intentional spacing.
+
+The profile must be accessible, polished, and enjoyable to explore.
+
+## 15.1 Suggested biography
+
+You may use and refine this Portuguese text:
+
+"Pedro Gabriel é estudante de informática e entusiasta da tecnologia e da programação. Está concluindo o curso técnico em Manutenção e Suporte à Informática pela EETIJA, em Caicó. Possui experiências formativas em Cultura Maker, Robótica Educacional e Programação Orientada a Objetos. Participou da Maratona Tech 2026, sendo reconhecido como finalista com menção honrosa, e também apresentou trabalhos em eventos voltados à educação profissional e tecnológica. Atualmente, continua aprendendo, explorando novas tecnologias e desenvolvendo projetos próprios."
+
+Adapt this to the game's tone without changing the meaning or adding invented accomplishments.
+
+---
+
+# 16. SUPPORT THE DEVELOPER — PIX CONTRIBUTION FEATURE
+
+Create a discreet, optional, honest support section that allows players who enjoyed the game to contribute to the developer.
+
+This is not a Patreon integration.
+
+It is not a subscription.
+
+It is not a paid feature.
+
+It is not a requirement for playing.
+
+It is a voluntary Pix contribution mechanism.
+
+Possible section names:
+
+- Support the Developer.
+- Apoie o Projeto.
+- Keep the Signal Alive.
+- Support Independent Development.
+- Ajude a Continuar.
+
+Choose a name that fits the game's atmosphere while remaining understandable.
+
+The support section should explain briefly that:
+
+- Você Clicaria? is an independent project.
+- Contributions are voluntary.
+- Contributions may help the developer continue working on the game and future projects.
+- The game does not require payment.
+- The support feature is optional.
+
+Avoid emotional manipulation.
+
+Avoid guilt.
+
+Avoid repeated requests for money.
+
+Do not interrupt gameplay with donation prompts.
+
+Do not make contribution a requirement for unlocking gameplay, cases, achievements, or progression.
+
+---
+
+# 17. PIX DATA — AUTHORITATIVE PAYMENT INFORMATION
+
+Use the exact Pix information supplied by the developer.
+
+Do not modify, truncate, normalize incorrectly, or invent Pix data.
+
+## 17.1 Pix key type
+
+The Pix key is a random UUID key.
+
+Exact key:
+
+`1f63832f-e51f-422d-a1d7-af81b040dfdc`
+
+Use this exact value for the copy-key interaction.
+
+## 17.2 Pix Copia e Cola payload
+
+Exact payload supplied:
+
+`00020126580014BR.GOV.BCB.PIX01361f63832f-e51f-422d-a1d7-af81b040dfdc5204000053039865802BR5925Pedro Gabriel da Silva Br6009SAO PAULO62140510x1fG0dyLOn63045E40`
+
+The supplied payload has already been preliminarily checked for CRC consistency, but you must independently verify its structural integrity before implementing payment interactions.
+
+## 17.3 Payment information integrity
+
+The QR Code must be generated from the full Pix payload.
+
+Do not generate the QR Code from the UUID key alone.
+
+Do not replace the payload with the Pix key.
+
+Do not modify the receiver name.
+
+Do not change the CRC.
+
+Do not add arbitrary fields.
+
+Do not create a new payment payload.
+
+Do not use a fake QR Code.
+
+Do not display an unverified QR Code.
+
+The QR Code and copy-and-paste payload must correspond to the exact supplied payment information.
+
+## 17.4 QR Code implementation
+
+If the supplied Pix payload is valid and appropriate for the Brazilian Pix QR format:
+
+- Generate the QR Code locally.
+- Use a reliable QR generation library if one already exists or can be added safely.
+- Ensure the QR Code encodes the exact payload.
+- Verify that the generated QR Code can be decoded back to the original payload.
+- Use appropriate error correction.
+- Ensure sufficient resolution.
+- Ensure adequate quiet zone.
+- Ensure good contrast.
+- Avoid unnecessary visual overlays.
+- Ensure the QR Code can be scanned on a desktop monitor.
+- Support a larger QR display when needed.
+
+Do not depend on an external QR generation service.
+
+The QR Code should work offline.
+
+## 17.5 Payment UI
+
+Implement:
+
+- Pix QR Code.
+- Copy Pix key.
+- Copy full Pix payload, if appropriate.
+- Clear distinction between copying the random key and copying the payment payload.
+- A visible confirmation after copying.
+- A clean support explanation.
+- Receiver information only as encoded in the supplied payment payload.
+- Optional QR enlargement.
+- Optional payment instructions.
+
+Use a professional, minimal design.
+
+Do not expose payment details on every screen.
+
+Keep the feature inside the developer/support section.
+
+## 17.6 Payment privacy and safety
+
+Do not store the player's payment information.
+
+The payment information belongs to the developer.
+
+Do not collect player financial information.
+
+Do not request banking login, passwords, card numbers, or sensitive data.
+
+The game does not process payments.
+
+The Pix interaction should simply provide the QR Code and copyable payment information for the player to use through their own banking application.
+
+Do not claim that a payment was received.
+
+---
+
+# 18. DEVELOPER PROFILE — POSSIBLE DIEGETIC INTEGRATION
+
+The developer profile may be integrated into the fictional computer in creative ways.
+
+Potential ideas:
+
+### Computer About page
+
+A system page containing:
+
+- About the creator.
+- Game version.
+- Developer identity.
+- Links.
+- Support.
+- Credits.
+
+### Fictional developer website
+
+An original website accessible from the fictional browser.
+
+It could contain:
+
+- A profile.
+- Project description.
+- Contact.
+- Social links.
+- A section about the game.
+- Voluntary support.
+
+### Credits page
+
+A more traditional, accessible credits section from the main menu.
+
+### Developer application
+
+A profile application inside the fictional computer.
+
+Choose a cohesive approach.
+
+You may combine the main-menu credits with a more immersive developer profile inside the game computer.
+
+However, avoid duplicating the entire biography in several locations.
+
+The profile should feel like a natural part of the game universe.
+
+---
+
+# 19. RANDOM EVENTS — EXAMPLES AND DESIGN EXPECTATIONS
+
+Use the following examples as creative inspiration.
+
+Do not implement all events identically.
+
+## Event example A — New video
+
+A fictional creator uploads a new video.
+
+The player receives a subtle notification.
+
+If the player opens the video platform, the video is available.
+
+The video may be entertaining, informative, humorous, or connected to world-building.
+
+## Event example B — Message
+
+A fictional contact sends a message.
+
+The message may be:
+
+- A casual conversation.
+- A question.
+- A joke.
+- An update.
+- A reaction to a previous event.
+- An optional story development.
+
+## Event example C — News
+
+A fictional news site publishes an update.
+
+The update may refer to:
+
+- A fictional city event.
+- A business.
+- A digital service.
+- A public discussion.
+- A community event.
+- A previous case.
+
+## Event example D — Social post
+
+A character publishes a new post.
+
+Comments may evolve over time.
+
+The player can optionally open it.
+
+## Event example E — Rare discovery
+
+A rare event occurs under appropriate conditions.
+
+Examples:
+
+- An unusual website appears.
+- A hidden application becomes accessible.
+- A character posts something unexpected.
+- A strange but harmless digital easter egg appears.
+- A subtle detail changes in the environment.
+
+## Event example F — Narrative consequence
+
+A previous case decision causes a new event.
+
+For example:
+
+- A contact reacts.
+- A news article changes.
+- A fictional service updates.
+- A character references a previous outcome.
+
+Events should feel authored.
+
+Randomness should determine when and which eligible event occurs, not produce nonsensical content.
+
+---
+
+# 20. WORLD CONSISTENCY — BUILD A COHERENT CONTENT SYSTEM
+
+Create a consistent fictional world model.
+
+Avoid storing the same character, channel, company, or event as unrelated hardcoded strings in several components.
+
+Where appropriate, create structured content entities:
+
+- Characters.
+- Applications.
+- Websites.
+- Channels.
+- Videos.
+- Posts.
+- Messages.
+- News.
+- Events.
+- Cases.
+- Locations.
+- Relationships.
+
+Use stable IDs.
+
+Use structured content definitions.
+
+Allow events to reference existing entities.
+
+Allow a creator to publish multiple videos.
+
+Allow a character to appear in different applications.
+
+Allow a company to be referenced by news and cases.
+
+Allow progression to unlock content.
+
+Avoid overengineering.
+
+The architecture should be appropriate for a local-first indie game, not an enterprise CMS.
+
+---
+
+# 21. PERSISTENCE — PLAYER PROFILE, WORLD STATE, AND SAVE DATA
+
+Extend the existing persistence system.
+
+Preserve existing save data.
+
+Implement persistence for:
+
+- Player name.
+- Username.
+- Profile image.
+- Profile preferences.
+- Free-roam state where appropriate.
+- Applications and their states.
+- Video platform history.
+- Viewed videos.
+- Optional subscriptions.
+- Bookmarks.
+- Notifications.
+- Event history.
+- Event cooldowns.
+- Event eligibility.
+- Progression.
+- Settings.
+- Developer profile discovery state, if appropriate.
+- Achievements.
+
+Use the existing save architecture whenever feasible.
+
+If the current persistence structure needs to evolve:
+
+- Use explicit schema versions.
+- Implement migrations.
+- Maintain backward compatibility.
+- Validate loaded data.
+- Handle missing fields.
+- Handle malformed data.
+- Handle storage failure.
+- Avoid corrupting existing saves.
+
+Do not silently reset player progress when new fields are introduced.
+
+## 21.1 Persistence architecture
+
+Use the most appropriate existing system.
+
+Avoid storing everything in one massive JSON object if it becomes difficult to maintain.
+
+Use an organized persistence layer.
+
+For profile photos, prefer IndexedDB or an existing asset-storage solution over localStorage if needed.
+
+For small preferences and settings, localStorage may remain appropriate.
+
+Ensure save/load behavior is predictable.
+
+---
+
+# 22. SETTINGS — NEW CONTROLS
+
+Extend the existing options menu rather than creating a separate disconnected settings system.
+
+Add appropriate options for:
+
+### Player profile
+
+- Edit name.
+- Edit nickname.
+- Change profile image.
+- Remove profile image.
+- Reset profile.
+
+### Notifications
+
+- Enable or disable.
+- Frequency.
+- Quiet mode.
+- Notification sound.
+
+### Audio
+
+- Music.
+- Ambient sound.
+- Sound effects.
+- Notification sound.
+
+### Gameplay
+
+- Reduced motion.
+- Optional interaction settings.
+- Window behavior, where relevant.
+
+All settings must actually work.
+
+Persist them.
+
+Respect them across the game.
+
+Avoid duplicate controls that modify the same setting independently.
+
+---
+
+# 23. UX — HOW NEW FEATURES SHOULD BE DISCOVERED
+
+The game must not overwhelm the player with a tutorial describing every new feature.
+
+Use contextual onboarding.
+
+Examples:
+
+- After the intro, the player may be introduced to their computer.
+- The player may discover the free-roam environment through the main menu.
+- A short notification may introduce the video platform.
+- The developer profile may be accessible through credits or an application.
+- The Pix support section should be clearly voluntary.
+- Rare events should not be explained in advance.
+- Optional activities should be discoverable without being forced.
+
+Use concise onboarding.
+
+Avoid excessive dialogue.
+
+Avoid large tutorial overlays.
+
+Do not interrupt the player unnecessarily.
+
+---
+
+# 24. VISUAL DESIGN — MAINTAIN THE GAME'S IDENTITY
+
+Preserve the game's existing visual direction and improve it.
+
+Primary game UI:
+
+- Black.
+- White.
+- Gray.
+- Monochrome.
+- Sophisticated.
+- Cinematic.
+- Minimal.
+- Atmospheric.
+- Desktop-first.
+
+Avoid:
+
+- Childish styling.
+- Generic SaaS layouts.
+- Dashboard design.
+- Excessive rounded cards.
+- Excessive glassmorphism.
+- Unnecessary gradients.
+- Random futuristic decorations.
+- Overly bright neon.
+- Artificial AI-looking UI.
+- Repetitive card grids.
+- Excessive empty placeholder sections.
+- Unnecessary animations.
+
+Use color within fictional applications where it contributes to their identity.
+
+The video platform, social network, news site, browser, and other applications may have their own colors and branding.
+
+The main game environment should remain visually coherent.
+
+## 24.1 UI composition
+
+Use:
+
+- Proper spacing.
+- Strong hierarchy.
+- Natural alignment.
+- Realistic window proportions.
+- Consistent typography.
+- Purposeful motion.
+- High-quality imagery.
+- Appropriate contrast.
+- Responsive sizing.
+- Good visual balance.
+
+Avoid making every element a rounded rectangle.
+
+Avoid using the same layout for every application.
+
+---
+
+# 25. ANIMATION AND IMMERSION
+
+Implement subtle, purposeful animation.
+
+Potential areas:
+
+- Desktop entrance.
+- Window opening.
+- Window closing.
+- Window switching.
+- Profile changes.
+- Video transitions.
+- Notification delivery.
+- Event appearance.
+- New content indicators.
+- Developer profile entrance.
+- QR Code display.
+- Copy confirmation.
+- Application loading.
+- Ambient environment.
+
+Animations must:
+
+- Be smooth.
+- Be short.
+- Be intentional.
+- Not interfere with interactions.
+- Avoid excessive bouncing.
+- Avoid unnecessary delays.
+- Respect reduced-motion settings.
+
+Use CSS animations and transitions where sufficient.
+
+Do not introduce heavy animation libraries unless justified.
+
+---
+
+# 26. AUDIO
+
+Extend the existing audio system.
+
+New optional sounds may include:
+
+- Computer notifications.
+- Application opening.
+- Video platform interactions.
+- New video arrival.
+- New message.
+- Event delivery.
+- Copy confirmation.
+- Profile interactions.
+
+Audio must be controlled by the existing settings.
+
+Respect browser autoplay restrictions.
+
+Do not play sounds without appropriate user interaction.
+
+Do not make notifications excessively noisy.
+
+Use audio sparingly and purposefully.
+
+---
+
+# 27. TECHNICAL ARCHITECTURE
+
+Inspect the actual project before choosing implementation details.
+
+Prefer extending existing technologies and patterns.
+
+If the project uses React and TypeScript, maintain them.
+
+Use clean, modular architecture.
+
+Potential modules may include:
+
+- Player profile.
+- Profile image handling.
+- Computer environment.
+- Window manager.
+- Application registry.
+- Browser.
+- Video platform.
+- Fictional content.
+- Event scheduler.
+- Event definitions.
+- Notification center.
+- Narrative/world state.
+- Persistence.
+- Developer profile.
+- Pix support.
+- QR generation.
+- Settings.
+
+Do not create unnecessary abstractions.
+
+Do not create a huge architecture for a local game.
+
+However, avoid monolithic components containing the entire game.
+
+Use clear responsibilities.
+
+Use strong typing.
+
+Use predictable state transitions.
+
+Avoid:
+
+- `any` everywhere.
+- Duplicated state.
+- Uncontrolled global variables.
+- Excessive prop drilling.
+- Hardcoded state scattered throughout components.
+- Large monolithic files.
+- Fragile persistence.
+- Unnecessary dependencies.
+- Dead code.
+
+Use existing state management where appropriate.
+
+If the current architecture uses Zustand, extend it responsibly.
+
+Do not introduce another state-management library unless it provides a clear benefit.
+
+---
+
+# 28. LOCAL-FIRST AND OFFLINE FUNCTIONALITY
+
+The game should remain playable offline.
+
+New features should not depend on external services during gameplay.
+
+Do not require:
+
+- Real accounts.
+- Backend authentication.
+- Cloud database.
+- External APIs.
+- Real social network access.
+- External video services.
+- Remote payment services.
+- Server-side event scheduling.
+
+All fictional content should be local.
+
+External links in the developer profile are optional navigation and must not be necessary for gameplay.
+
+Player data should remain local.
+
+Profile photo handling must remain local.
+
+Pix QR generation must remain local.
+
+---
+
+# 29. PERFORMANCE AND COMPATIBILITY
+
+The game is desktop-first.
+
+Target:
+
+- 1920×1080.
+- 1366×768.
+- Standard modern desktop browsers.
+- Keyboard and mouse.
+
+Ensure the new features do not significantly degrade performance.
+
+Consider:
+
+- Image loading.
+- Thumbnail optimization.
+- Event scheduling.
+- State updates.
+- Window management.
+- Animation.
+- Memory usage.
+- Local persistence.
+- Large image uploads.
+- QR rendering.
+
+Avoid unnecessary rerenders.
+
+Avoid continuously running timers when not needed.
+
+Use efficient event scheduling.
+
+Ensure the game remains responsive during free-roam.
+
+Do not allow the event system to generate an unbounded number of notifications.
+
+Do not allow profile image uploads to consume unlimited storage.
+
+---
+
+# 30. ACCESSIBILITY
+
+Ensure:
+
+- Keyboard navigation.
+- Clear focus states.
+- Appropriate contrast.
+- Accessible labels.
+- Semantic controls.
+- Keyboard-accessible dialogs.
+- Correct focus management.
+- Escape behavior where appropriate.
+- Reduced-motion support.
+- Proper handling of profile upload controls.
+- Screen-reader-friendly descriptions where appropriate.
+
+Do not make important actions accessible only through mouse hover.
+
+---
+
+# 31. SECURITY AND DATA VALIDATION
+
+Although this is a local game, implement basic security and validation practices.
+
+Player image uploads:
+
+- Validate file types.
+- Validate size.
+- Avoid unsafe SVG uploads if they are not necessary.
+- Avoid rendering uploaded content as executable HTML.
+- Store files safely.
+- Handle failures.
+
+External links:
+
+- Use safe external navigation.
+- Avoid exposing unsafe URL handling.
+- Do not allow arbitrary executable content.
+
+Pix:
+
+- Treat the payment payload as immutable configuration.
+- Do not alter the supplied key or payload.
+- Do not generate a payment QR from unverified data.
+- Do not store payment secrets beyond the public payment information supplied.
+- Do not simulate successful payment.
+
+Content:
+
+- Keep fictional content separate from application code.
+- Avoid unsafe HTML injection.
+- Use appropriate rendering and escaping.
+
+---
+
+# 32. IMPLEMENTATION PRIORITIES
+
+Implement in the following order, adjusting if the existing architecture dictates a better sequence.
+
+## Phase 1 — Audit and integration foundation
+
+- Inspect existing project.
+- Identify architecture.
+- Preserve current functionality.
+- Identify save compatibility requirements.
+- Create an implementation plan internally.
+- Begin implementation.
+
+## Phase 2 — Player identity
+
+- Player profile.
+- Name and nickname.
+- Profile photo upload.
+- Image persistence.
+- Edit/reset controls.
+- Identity integration across the game.
+
+## Phase 3 — Free-roam computer
+
+- Accessible without active cases.
+- Desktop environment.
+- Application management.
+- Browser.
+- Existing applications integration.
+- Free exploration.
+
+## Phase 4 — Video platform
+
+- Original platform identity.
+- Home feed.
+- Videos.
+- Channels.
+- Thumbnails.
+- Search.
+- Comments.
+- Player.
+- History.
+- Optional saved content.
+
+## Phase 5 — Living world event system
+
+- Scheduler.
+- Event definitions.
+- Conditions.
+- Cooldowns.
+- Random intervals.
+- Notifications.
+- Persistence.
+- Settings.
+- Context-aware delivery.
+
+## Phase 6 — Story depth
+
+- Characters.
+- Narrative context.
+- Recurring identities.
+- World continuity.
+- New content outside investigations.
+- Optional story connections.
+
+## Phase 7 — Developer profile
+
+- Real biography.
+- Education.
+- Certifications.
+- Maratona Tech recognition.
+- Verified project details.
+- Real profile photo.
+- GitHub.
+- Instagram.
+- E-mail.
+- Support section.
+
+## Phase 8 — Pix support
+
+- Validate key and payload.
+- Generate QR.
+- Verify QR decodability.
+- Copy key.
+- Copy payload.
+- Confirmation feedback.
+- Voluntary support explanation.
+
+## Phase 9 — Typography and visual polish
+
+- Audit fonts.
+- Replace unsuitable typography.
+- Improve application identities.
+- Refine layouts.
+- Improve visual hierarchy.
+- Polish animation.
+
+## Phase 10 — QA
+
+- Run the game.
+- Test interactions.
+- Test persistence.
+- Test settings.
+- Test notifications.
+- Test profile upload.
+- Test video platform.
+- Test Pix copying.
+- Test QR.
+- Test external links.
+- Test existing gameplay.
+- Test build.
+- Fix issues.
+
+Do not treat these phases as a reason to stop between each one.
+
+Complete the entire expansion.
+
+---
+
+# 33. REQUIRED PLAYER PROFILE ACCEPTANCE CRITERIA
+
+The player identity system is complete only if:
+
+- The player can create an identity.
+- The player can skip personalization.
+- The player can upload a photo.
+- The photo is validated.
+- The photo is persisted correctly.
+- The photo can be replaced.
+- The photo can be removed.
+- The name can be edited.
+- The identity appears in appropriate applications.
+- Changes propagate correctly.
+- Existing save data is preserved.
+- No default profile is broken.
+
+---
+
+# 34. REQUIRED FREE-ROAM ACCEPTANCE CRITERIA
+
+Free-roam is complete only if:
+
+- It can be accessed without starting a case.
+- The player can explore the computer.
+- Applications can be opened.
+- Applications have real interactions.
+- Windows behave consistently.
+- Browser navigation works.
+- Fictional content is available.
+- The video platform is accessible.
+- The player can leave free-roam safely.
+- Existing investigation functionality remains intact.
+- The environment feels like part of the game.
+
+---
+
+# 35. REQUIRED VIDEO PLATFORM ACCEPTANCE CRITERIA
+
+The platform is complete only if:
+
+- It has an original name and identity.
+- It has a home feed.
+- It contains multiple fictional videos.
+- It contains multiple channels.
+- It has meaningful thumbnails.
+- It has distinct content.
+- Search works against available content.
+- Videos can be opened.
+- Viewing interactions work.
+- Comments are available.
+- Related content works.
+- Content is local and deterministic.
+- It does not depend on YouTube.
+- It does not copy YouTube branding.
+- It feels like a real application inside the game.
+
+---
+
+# 36. REQUIRED EVENT SYSTEM ACCEPTANCE CRITERIA
+
+The event system is complete only if:
+
+- Events can occur during an active session.
+- Event timing is configurable.
+- Events have conditions.
+- Events have cooldowns.
+- Events have priorities.
+- Events are context-aware.
+- Events do not interrupt important gameplay.
+- Events do not spam.
+- Events do not accumulate excessively.
+- Events can be disabled.
+- Frequency can be changed.
+- Notification sound can be controlled.
+- Settings persist.
+- Event state persists appropriately.
+- The scheduler is modular.
+- Random events are coherent.
+- Rare events are appropriately rare.
+- The game remains playable offline.
+
+---
+
+# 37. REQUIRED DEVELOPER PROFILE ACCEPTANCE CRITERIA
+
+The developer profile is complete only if:
+
+- Pedro Gabriel is identified accurately.
+- The biography is factual.
+- The technical education is included.
+- The supplied certifications are included.
+- Maratona Tech 2026 recognition is included accurately.
+- The developer photo is authentic if available.
+- The profile is visually polished.
+- GitHub link works.
+- Developer Instagram link works.
+- Personal Instagram link works and is clearly identified.
+- Contact e-mail works.
+- The profile can be accessed without completing an investigation.
+- It does not feel like an external portfolio pasted into the game.
+- It does not feel like an intrusive advertisement.
+
+---
+
+# 38. REQUIRED PIX ACCEPTANCE CRITERIA
+
+The Pix feature is complete only if:
+
+- The exact UUID key is preserved.
+- The full supplied payload is preserved.
+- Payload validation is successful.
+- QR Code is generated from the full payload.
+- QR Code decodes to the exact payload.
+- QR is scannable.
+- The player can copy the Pix key.
+- The player can copy the payload.
+- Copy confirmations work.
+- The receiver information is displayed correctly.
+- The support explanation is clear.
+- The contribution is voluntary.
+- No payment is processed by the game.
+- No payment success is falsely simulated.
+- No banking information is collected.
+- The feature works offline.
+
+---
+
+# 39. QUALITY BAR — DO NOT ACCEPT A SUPERFICIAL IMPLEMENTATION
+
+Do not consider the expansion complete simply because:
+
+- A profile screen exists.
+- A photo appears in one place.
+- An icon was added.
+- A browser window exists.
+- A video platform has thumbnails.
+- A notification appears.
+- A Pix QR Code is displayed.
+- A developer page exists.
+- Buttons are visually present.
+
+The quality comes from the integration.
+
+The player profile should affect the world.
+
+Free-roam should be genuinely usable.
+
+The video platform should have meaningful content and interactions.
+
+Events should behave coherently.
+
+Characters should have continuity.
+
+The developer profile should be authentic and naturally integrated.
+
+The Pix implementation should be technically valid.
+
+The typography should be noticeably improved.
+
+The entire game should remain coherent.
+
+---
+
+# 40. TESTING AND VERIFICATION
+
+After implementation, test the actual game.
+
+Do not simply inspect the code and assume it works.
+
+Test:
+
+### Profile
+
+- Create identity.
+- Skip.
+- Upload.
+- Invalid file.
+- Oversized file.
+- Replace photo.
+- Remove photo.
+- Reload.
+- Edit name.
+
+### Free-roam
+
+- Enter without a case.
+- Open applications.
+- Close applications.
+- Switch windows.
+- Navigate browser.
+- Explore content.
+- Exit.
+
+### Video platform
+
+- Open platform.
+- Browse.
+- Search.
+- Open video.
+- Play/pause where supported.
+- Inspect comments.
+- Navigate related content.
+- Return to feed.
+
+### Events
+
+- Trigger a test event.
+- Verify notification.
+- Verify cooldown.
+- Verify event frequency.
+- Verify quiet mode.
+- Verify disabling notifications.
+- Verify pause behavior.
+- Verify event state after reload.
+
+### Developer profile
+
+- Open profile.
+- Inspect photo.
+- Test GitHub.
+- Test Instagram links.
+- Test e-mail.
+- Check biography.
+- Check layout.
+
+### Pix
+
+- Copy key.
+- Copy payload.
+- Generate QR.
+- Decode QR.
+- Compare decoded value with original payload.
+- Test QR display size.
+- Test scanning if possible.
+
+### Existing game
+
+- Main menu.
+- Start.
+- Intro.
+- Existing cases.
+- Existing evidence.
+- Existing decisions.
+- Existing progression.
+- Existing save data.
+- Settings.
+- Audio.
+- Achievements.
+
+Fix any regressions.
+
+---
+
+# 41. BUILD, PROJECT HEALTH, AND DEPLOYMENT
+
+Ensure the project remains compatible with its existing workflow.
+
+If it is already configured for GitHub and Vercel, preserve that setup.
+
+Verify:
+
+- Dependencies.
+- TypeScript.
+- Build.
+- Production assets.
+- Routes.
+- Asset paths.
+- Local persistence.
+- Deployment compatibility.
+- No missing assets.
+- No runtime errors.
+- No critical console errors.
+- No external dependencies required for gameplay.
+
+Do not create secrets.
+
+Do not introduce backend services.
+
+Do not add unnecessary infrastructure.
+
+Do not leave the game dependent on the AI Studio preview environment.
+
+---
+
+# 42. CREATIVE AUTONOMY
+
+You are encouraged to make creative decisions beyond the exact examples above when those decisions genuinely improve the game.
+
+You may create:
+
+- New fictional brands.
+- New video creators.
+- New videos.
+- New digital websites.
+- New characters.
+- New stories.
+- New ambient interactions.
+- New easter eggs.
+- New optional content.
+- New application features.
+- Better ways to integrate the developer profile.
+- Better ways to represent the player.
+- Additional improvements to the living world.
+
+However:
+
+- Preserve the project's identity.
+- Do not invent developer biographical information.
+- Do not alter the Pix information.
+- Do not use copyrighted game assets or copied proprietary interfaces.
+- Do not make features unnecessarily complex.
+- Do not sacrifice usability for spectacle.
+- Do not sacrifice performance for visual effects.
+- Do not add random features unrelated to the experience.
+
+Use your judgment.
+
+---
+
+# 43. FINAL EXECUTION INSTRUCTIONS
+
+Start by auditing the existing codebase.
+
+Understand what is already implemented.
+
+Then directly implement the expansion.
+
+Use your available capabilities for coding, asset generation, previewing, debugging, testing, and refining.
+
+Do not return only a plan.
+
+Do not ask me to implement features manually.
+
+Do not pause after each phase for approval.
+
+Do not remove existing gameplay.
+
+Do not create a new project.
+
+Do not use placeholder implementations for the major features.
+
+If a specific resource cannot be retrieved, such as an Instagram photo, continue implementing the feature using an appropriate replaceable local asset mechanism and clearly report what resource is missing.
+
+If a specific capability cannot be fully implemented, provide the best functional alternative and explain the limitation honestly.
+
+Use creative autonomy to make the game better.
+
+---
+
+# 44. FINAL VISION
+
+The final result should feel like a richer version of Você Clicaria? — an original digital investigation game with a personal identity and a living fictional world.
+
+The player should be able to:
+
+- Enter the game.
+- Feel immersed in its atmosphere.
+- Create their own identity.
+- See that identity reflected in the game.
+- Access their computer without starting a case.
+- Browse a fictional internet.
+- Discover a video platform.
+- Watch and explore fictional content.
+- Read messages.
+- Discover characters.
+- Encounter random events.
+- Experience the world evolving during the session.
+- Investigate cases with more context and depth.
+- Discover connections between stories.
+- Explore content unrelated to investigations.
+- Find easter eggs.
+- Learn about the developer.
+- View the developer's authentic profile.
+- Visit the developer's social profiles.
+- Contact the developer.
+- Optionally support development via Pix.
+
+The game should be fun to explore even when the player is not solving anything.
+
+The digital world should feel like it exists independently.
+
+The player should have reasons to return.
+
+The developer profile should feel like a meaningful part of the project.
+
+The new features should reinforce one another rather than exist as disconnected additions.
+
+**Build a cohesive, memorable, polished experience.**
+
+Inspect the current project, make decisions, implement the features, test the result, and refine it.
+
+Do the work directly.
+
+Do not stop at describing what the game could become.
+
+Make it happen.

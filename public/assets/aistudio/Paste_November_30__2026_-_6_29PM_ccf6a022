@@ -1,0 +1,1603 @@
+# PROMPT 06 — GAME EXPERIENCE, IDENTITY & GAMEPLAY REWORK
+
+## PROJECT
+Você Clicaria? — Comprehensive Game Experience, Identity, Onboarding, Gameplay, Accessibility, and Engagement Rework
+
+## EXECUTION MODE
+
+This is a DIRECT IMPLEMENTATION TASK.
+
+You must work on the existing game project, inspect its actual source code and architecture, make real changes to the codebase, integrate them into the existing game, and verify that the result works.
+
+Do not merely provide:
+- An audit.
+- A plan.
+- Recommendations.
+- A design document.
+- A list of potential improvements.
+- A mockup.
+- A disconnected prototype.
+- A CSS-only visual adjustment.
+- A simulated implementation that is not connected to the actual game.
+
+You are authorized to make substantial changes across the existing project where necessary to accomplish the goals in this prompt.
+
+The project has already received previous development work, and several important systems are already implemented. Do not assume the project is starting from scratch. Before making modifications, inspect the existing implementation, understand how its systems work, identify what is already functional, and build upon it.
+
+This is Prompt 06 of a three-prompt final development initiative.
+
+The three remaining implementation stages are:
+
+- **Prompt 06 — Game Experience, Identity & Gameplay Rework:** This task. Rework the game's identity, opening experience, onboarding, usability, gameplay clarity, difficulty, feedback, and enjoyment.
+- **Prompt 07 — Complete Visual Identity & Game World Reconstruction:** A subsequent task focused on substantial visual reconstruction, environment, desktop, game world, applications, art direction, and visual consistency.
+- **Prompt 08 — Content, Systems, Optimization & Final QA:** A subsequent task focused on overall integration, content, systems, events, final balance, technical improvements, bug fixing, performance, and final quality assurance.
+
+Do not attempt to prematurely implement the entire scope of Prompts 07 and 08. However, do not artificially limit your work when a small or medium-sized visual, technical, or architectural change is necessary to accomplish this prompt properly.
+
+The goal of this task is not to make the game look like an AI-generated application with more polished CSS.
+
+The goal is to make it feel like a genuinely designed, enjoyable, original game.
+
+---
+
+# 1. UNDERSTAND THE GAME'S ACTUAL IDENTITY
+
+The game is called **Você Clicaria?**
+
+It is an interactive game about investigating digital situations, recognizing suspicious behavior, understanding context, exploring simulated digital environments, examining evidence, making decisions, and experiencing the consequences of those decisions.
+
+The game should not be treated as:
+- A traditional cybersecurity course.
+- A technical examination.
+- A quiz with disguised questions.
+- A sequence of educational slides.
+- A boring checklist of suspicious characteristics.
+- A generic detective game that happens to display websites.
+- A cybersecurity dashboard.
+- A repetitive process of opening windows, reading text, and choosing an answer.
+
+Its core experience should be closer to a playful digital world in which the player encounters interesting situations, explores devices and applications, discovers things naturally, makes decisions, and enjoys the process.
+
+The investigation mechanic is important, but the player experience is equally important.
+
+The player should feel:
+
+- Curious about what is happening.
+- Interested in exploring.
+- Comfortable interacting with the game.
+- Capable of understanding what to do.
+- Rewarded for paying attention.
+- Encouraged to experiment.
+- Satisfied when discovering something.
+- Amused by appropriate situations, characters, details, and events.
+- Motivated to continue playing another case or explore the environment.
+- Free to play without feeling like they are taking a cybersecurity exam.
+
+The game should be accessible to someone with little or no cybersecurity knowledge.
+
+The player should not need to be a technically knowledgeable person to enjoy the game.
+
+Investigative depth should emerge from the game itself, its environments, its interactions, its narrative, and its evidence—not from unnecessarily complicated instructions or obscure technical requirements.
+
+## PRIMARY EXPERIENCE PRINCIPLE
+
+Make the game easier to understand, more enjoyable to play, more interesting to explore, and more satisfying to interact with.
+
+Do not remove the game's investigative substance to achieve simplicity.
+
+Instead, improve how that substance is presented, experienced, discovered, and understood.
+
+---
+
+# 2. REMOVE BLACKWATCH INTERACTIVE COMPLETELY
+
+The existing Blackwatch Interactive studio introduction must be removed.
+
+This includes removing the old company/studio presentation as part of the game's startup experience.
+
+Inspect the complete startup flow and identify every component associated with the Blackwatch Interactive intro, including where applicable:
+
+- Intro screens.
+- Startup state logic.
+- Routing or screen transitions.
+- Branding.
+- Studio logo.
+- Studio name.
+- Intro animation.
+- Associated sound.
+- Related text.
+- Assets used exclusively by the old intro.
+- State flags.
+- Configuration.
+- References.
+- Unused components.
+- Old startup dependencies.
+
+Remove the old introduction completely and properly.
+
+Do not leave:
+- A hidden version of the old screen.
+- Dead code.
+- Unused startup state.
+- Unnecessary assets.
+- References that cause the old introduction to reappear.
+- Broken transitions caused by removing the old screen.
+
+Do not replace Blackwatch Interactive with another fictional development studio.
+
+The game should begin by introducing its own identity.
+
+Keep the game's name as **Você Clicaria?** for now.
+
+Do not rename the game during this task.
+
+---
+
+# 3. CREATE AN ORIGINAL GAME OPENING EXPERIENCE
+
+Create a completely new opening sequence for Você Clicaria?.
+
+This is not a studio splash screen.
+
+It is not a company logo animation.
+
+It is not a generic loading screen.
+
+It is not a title appearing over a dark background with particles.
+
+It must be an original, memorable, carefully designed introduction that establishes the personality and atmosphere of the game.
+
+The opening should introduce the player into the world of Você Clicaria? through an actual situation, visual sequence, environmental moment, or interactive narrative element.
+
+## Creative direction
+
+Use creative freedom to develop a concept that is genuinely appropriate for this game.
+
+The opening may involve an unexpected digital situation, a computer starting up, a notification arriving, a message appearing, a small environmental interaction, an unusual event, a moment of curiosity, or another original idea.
+
+These are examples of possible inspiration—not mandatory solutions.
+
+Develop something that feels authored specifically for Você Clicaria?.
+
+The opening should communicate the idea of the game without relying on a lengthy explanation.
+
+It should make the player curious.
+
+It should have a recognizable beginning, progression, and ending.
+
+The reveal of the game title should feel intentional and connected to the opening situation.
+
+The opening should leave the player with a natural desire to continue.
+
+## Opening sequence requirements
+
+Implement a real opening sequence using the existing project's capabilities.
+
+It should include appropriate elements such as:
+
+- A meaningful opening situation.
+- Carefully timed visual progression.
+- Purposeful animation.
+- Appropriate transitions.
+- Sound design where suitable.
+- A coherent title reveal.
+- A short introductory line or message.
+- A clear transition into the game.
+
+Use existing Canvas, SVG, CSS animation, Motion, Web Audio, or other already available technologies where appropriate.
+
+Do not create an unnecessarily elaborate cinematic that takes too long to watch.
+
+The introduction should be concise, interesting, polished, and enjoyable.
+
+Aim for approximately 10–25 seconds when experienced normally, but do not rigidly force the timing if the creative concept requires a different duration.
+
+The player must be able to skip it.
+
+Provide an unobtrusive but clearly understandable skip option, with keyboard support where appropriate.
+
+Do not make the player wait through a long animation before reaching the game.
+
+## Startup behavior
+
+The new opening must be integrated into the actual game startup flow.
+
+When the game is launched, the new introduction should be shown according to the intended startup experience.
+
+Ensure that:
+- It is not accidentally shown twice.
+- It does not conflict with save loading.
+- It does not break the new game flow.
+- It does not break the continue-game flow.
+- It does not interrupt a restored gameplay session incorrectly.
+- It transitions properly into the existing title/menu flow.
+- It can be skipped immediately.
+- It respects the current audio settings.
+- It respects the selected language.
+- It does not cause unwanted sound playback.
+- It does not interfere with loading or persistence.
+
+The opening must have a way to replay it later, preferably through an appropriate settings, credits, or extras area if the existing interface supports it. Do not unnecessarily clutter the main menu just to add this feature.
+
+## Localization
+
+The opening must be fully localized in:
+
+- Brazilian Portuguese (PT-BR).
+- English (EN).
+
+All spoken text, subtitles, UI labels, skip instructions, title-related text, and opening dialogue must respect the selected language.
+
+Do not mix Portuguese and English during a single language experience.
+
+Do not implement an English version with missing text, placeholder translations, or untranslated fallback strings.
+
+Ensure that the opening works correctly when the language is switched.
+
+---
+
+# 4. REDEFINE THE GAME'S PERSONALITY
+
+The current project has good underlying systems but risks feeling like a generic application, a serious investigation tool, or a cybersecurity training platform.
+
+The game needs a clearer personality.
+
+Its tone should be:
+
+- Light.
+- Playful.
+- Curious.
+- Relaxed.
+- Intelligent.
+- Occasionally humorous.
+- Accessible.
+- Contemporary.
+- Naturally Brazilian where appropriate.
+- Comfortable to spend time in.
+- Slightly surprising.
+
+It may have interesting mysteries and suspicious situations without making the entire experience excessively dark, stressful, or serious.
+
+Do not use a constant dark cybercrime atmosphere as a substitute for personality.
+
+Avoid excessive:
+- Neon.
+- Cyberpunk clichés.
+- Red warning screens.
+- Glitch effects everywhere.
+- Artificial scanlines.
+- Hacker clichés.
+- Dramatic alert sounds.
+- Generic futuristic dashboards.
+- Excessive technical jargon.
+- Artificially serious dialogue.
+- Unnecessary suspense.
+- Generic AI-generated decorative icons and layouts.
+
+The game should be able to communicate both suspicious and completely normal situations.
+
+Not every interaction should feel dangerous.
+
+Not every notification should be a threat.
+
+Not every website should look suspicious.
+
+Not every character should act like a criminal.
+
+Not every case should have an exaggerated dramatic atmosphere.
+
+The contrast between normal situations, unusual situations, humorous moments, ambiguous situations, and genuinely suspicious events is part of what makes the game interesting.
+
+## Establish personality through gameplay
+
+Do not attempt to establish the game's personality only through text.
+
+The personality should emerge through:
+
+- How characters communicate.
+- How the player interacts with devices.
+- Small discoveries.
+- Environmental details.
+- Interesting notifications.
+- Unexpected but appropriate events.
+- Reactions to player decisions.
+- Sound feedback.
+- Transitions.
+- The way the game rewards exploration.
+- The way the game communicates mistakes.
+- The way the game allows the player to recover.
+
+Avoid writing large amounts of dialogue simply to make the game appear more alive.
+
+Prefer short, natural, memorable interactions.
+
+---
+
+# 5. REWORK THE FIRST-TIME PLAYER EXPERIENCE
+
+The current onboarding experience must be reviewed critically.
+
+A new player should be able to launch the game and understand what it is, what they can do, and how to begin without needing the developer to explain it personally.
+
+Inspect the existing:
+
+- Main menu.
+- New game flow.
+- Continue flow.
+- Tutorial.
+- Instructions.
+- Case introduction.
+- Objectives.
+- Notebook.
+- Evidence system.
+- Phone system.
+- Desktop interaction.
+- Application navigation.
+- Decision-making interface.
+- Feedback.
+- Case completion.
+- Results and reports.
+
+Identify the moments where the player may become confused, overwhelmed, or unsure about their next action.
+
+Fix these problems directly.
+
+## The first few minutes matter
+
+The opening gameplay experience should be carefully designed.
+
+The first-time player should learn the core mechanics naturally, without being presented with a long manual.
+
+The game should introduce its systems progressively.
+
+Do not explain every system before the player has the opportunity to use it.
+
+Teach through short contextual guidance when the player first encounters a mechanic.
+
+For example, when the player first encounters an inspectable object, briefly explain what inspection does.
+
+When the player first uses the notebook, explain its purpose.
+
+When the player first encounters a decision, explain how to make it and what the decision represents.
+
+These explanations should appear at the relevant moment rather than all at once.
+
+## Tutorial requirements
+
+Review and improve the existing tutorial.
+
+It must:
+
+- Be concise.
+- Be understandable.
+- Be interactive.
+- Teach the actual game mechanics.
+- Avoid overwhelming the player.
+- Avoid excessive technical terminology.
+- Avoid unnecessary repetition.
+- Avoid forcing players to memorize instructions.
+- Use contextual guidance.
+- Allow players to learn by doing.
+- Make the tutorial experience enjoyable rather than tedious.
+
+If the existing tutorial is functional but confusing, redesign it.
+
+If existing tutorial mechanics can be reused, improve them rather than unnecessarily rebuilding them.
+
+If a tutorial step requires the player to perform an action, make it obvious what action is expected.
+
+Do not present unexplained buttons, arbitrary targets, or vague instructions.
+
+The tutorial should be completable without guessing.
+
+## Tutorial completion
+
+Provide clear and satisfying feedback when tutorial milestones are completed.
+
+Use the existing achievements, toast notifications, sound system, or other appropriate systems where possible.
+
+A tutorial completion moment should feel like the player has successfully learned something—not like a checkbox was ticked.
+
+---
+
+# 6. ELIMINATE CONFUSION DURING GAMEPLAY
+
+One of the most important problems to solve is player confusion.
+
+The game should never unnecessarily leave a player asking:
+
+- What am I supposed to do?
+- Where should I go?
+- What can I interact with?
+- Why is this clickable?
+- What does this button do?
+- What does this clue mean?
+- Did I do something correctly?
+- Why am I unable to continue?
+- How do I finish this case?
+- What is the difference between inspecting and deciding?
+- Do I have to investigate everything?
+- What happens if I don't know?
+
+Review the entire gameplay flow and eliminate these friction points wherever possible.
+
+## Objectives
+
+Every active gameplay situation should communicate the player's current goal clearly.
+
+Goals must be:
+- Short.
+- Action-oriented.
+- Written in natural language.
+- Specific enough to be understood.
+- Visible at an appropriate time.
+- Updated when the situation changes.
+
+Do not use vague objectives such as:
+- "Investigate the situation."
+- "Find out more."
+- "Analyze the information."
+- "Proceed carefully."
+
+Unless accompanied by specific contextual guidance.
+
+Prefer instructions that tell the player what they can actually do.
+
+For example, instead of saying "Investigate the case," provide an appropriate contextual direction such as:
+
+- Check the message and see whether the sender makes sense.
+- Look at the information available before replying.
+- Compare the contact details with the information in the conversation.
+- Open the relevant application and inspect the offer.
+- See whether the information provided is consistent.
+
+Do not blindly use these exact phrases in every case.
+
+The guidance must be adapted to each case and situation.
+
+## Action affordances
+
+The player should understand which elements can be interacted with.
+
+Review all important interaction cues.
+
+Clickable elements must not be visually indistinguishable from static content.
+
+Inspectable elements should communicate their inspectability naturally.
+
+However, do not solve the problem by placing a large "INSPECT" badge, a search icon, or a label under every single clickable element.
+
+Avoid the current excessive visible "Examinar detalhe" / inspect badge pattern if it is cluttering the interface.
+
+Replace repetitive interaction labels with a more subtle, intuitive, consistent affordance system.
+
+Possible approaches include:
+- Cursor changes.
+- Hover feedback.
+- Subtle highlighting.
+- Small contextual feedback.
+- Focus indicators.
+- A contextual action appearing when relevant.
+- An appropriate examination animation.
+- A magnifying-glass interaction when contextually appropriate.
+
+Use whichever approach works best with the existing game architecture.
+
+Important: The interface must still be accessible to players who cannot rely exclusively on hover, cursor changes, or color.
+
+Maintain keyboard navigation and clear interaction states.
+
+Do not remove necessary interaction instructions simply to make the UI cleaner.
+
+## Feedback
+
+Every meaningful action should have a reasonable response.
+
+When the player:
+- Opens something.
+- Inspects evidence.
+- Collects evidence.
+- Uses an application.
+- Completes an objective.
+- Makes a decision.
+- Receives a consequence.
+- Unlocks something.
+- Completes a case.
+
+The game should provide clear feedback that confirms what happened.
+
+Avoid excessive notifications.
+
+Avoid multiple simultaneous popups.
+
+Avoid redundant messages.
+
+Avoid unnecessary sound effects for every click.
+
+Feedback should be proportionate to the importance of the action.
+
+---
+
+# 7. REWORK CASE BRIEFINGS AND INVESTIGATION FLOW
+
+The cases are a core component of the game.
+
+There are currently 12 cases with an existing narrative, simulated environments, evidence, decision systems, and investigation mechanics.
+
+Do not delete the 12 cases.
+
+Do not reduce the case count.
+
+Do not casually rewrite their narratives, evidence, conclusions, or fundamental mechanics.
+
+Instead, inspect the existing case content and determine how the presentation and experience of each case can be improved.
+
+## Case briefing
+
+Each case briefing should communicate the situation in a way that makes the player interested and provides enough context to begin.
+
+The briefing should not become a long technical explanation.
+
+It should establish:
+- What situation the player is encountering.
+- Why the player is involved.
+- What is relevant to the player's task.
+- What they should initially look into.
+- What their goal is.
+
+The presentation should feel like entering a situation—not reading an assignment.
+
+Use short, engaging writing.
+
+Avoid excessive text.
+
+Avoid repeating information that will be shown immediately in the simulated application.
+
+Avoid revealing the answer before the player investigates.
+
+## Investigation progression
+
+Review each case for unnecessary friction.
+
+The investigation should have a natural progression:
+
+1. Understand the situation.
+2. Explore the relevant environment.
+3. Discover useful information.
+4. Examine or verify evidence.
+5. Connect information when appropriate.
+6. Make a decision.
+7. Receive a meaningful result and explanation.
+
+This is a conceptual framework, not a rigid seven-step interface.
+
+Do not make every case follow an identical formula if the narrative would benefit from variation.
+
+Do not force the player to interact with irrelevant applications.
+
+Do not force the player to open every window.
+
+Do not artificially lengthen a case.
+
+Do not require repetitive actions just to make the player feel they have completed an investigation.
+
+## Investigation notebook
+
+The notebook is a valuable system.
+
+Review its usability and integration with gameplay.
+
+The player should understand:
+- Why information appears in the notebook.
+- What evidence they have collected.
+- Which evidence has been inspected.
+- Which evidence has been verified.
+- What information remains incomplete.
+- How the notebook relates to the current case.
+- Whether they can make a decision now or should investigate further.
+
+Do not turn the notebook into a wall of technical text.
+
+Make it useful, readable, and easy to navigate.
+
+The notebook should support the player, not become another task they have to manage.
+
+Preserve the underlying evidence engine and notebook synchronization where possible.
+
+## Evidence presentation
+
+Evidence must be understandable and meaningful.
+
+When evidence is discovered, the game should provide appropriate context.
+
+When evidence requires inspection, make it clear that the player can inspect it.
+
+When evidence is verified, communicate that appropriately.
+
+The distinction between REDACTED, INSPECTED, and VERIFIED states must remain consistent with the existing system and be communicated in a way that is understandable.
+
+Do not falsely mark evidence as verified.
+
+Do not simplify evidence states by removing their underlying meaning.
+
+The player should feel that discoveries matter.
+
+## Avoid artificial difficulty
+
+Do not make cases difficult merely because:
+- The clue is hidden in an obscure location.
+- The player must click something without knowing it is clickable.
+- The instructions are vague.
+- The evidence description is ambiguous.
+- The game uses unexplained jargon.
+- The correct action requires an arbitrary sequence.
+- The player must search every application.
+- A clue is technically present but practically invisible.
+- The game requires a specific interpretation that was never communicated.
+
+Difficulty should come from interpreting the situation—not fighting the interface.
+
+---
+
+# 8. BALANCE ALL 12 CASES
+
+Inspect all 12 existing cases individually.
+
+Do not assume the same solution will work for every case.
+
+Evaluate the experience of each case, including:
+- Initial context.
+- Objective clarity.
+- Number of interactions.
+- Amount of information.
+- Information relevance.
+- Evidence availability.
+- Evidence inspection.
+- Evidence verification.
+- Notebook integration.
+- Application navigation.
+- Phone interactions where applicable.
+- Decision options.
+- Decision consequences.
+- Feedback.
+- Case completion conditions.
+- Estimated playtime.
+- Potential frustration points.
+- Unnecessary repetition.
+- Difficulty relative to the player's prior experience.
+
+Make targeted improvements where necessary.
+
+The first cases should be accessible to new players.
+
+Later cases can gradually introduce more nuanced situations and more complex reasoning.
+
+However, the progression should remain comfortable and enjoyable.
+
+Do not transform every case into a trivial one-step decision.
+
+Do not make every case excessively easy.
+
+Do not make later cases unnecessarily difficult.
+
+Preserve the possibility of:
+- Safe situations.
+- Suspicious situations.
+- Clearly fraudulent situations.
+- Legitimate situations.
+- Ambiguous situations.
+- Situations where the available evidence is insufficient for absolute certainty.
+
+The game should teach the player to consider context rather than memorize a single suspicious pattern.
+
+## Decision-making
+
+Review the decision interface and its options.
+
+Decisions must be understandable.
+
+The player should know what their available actions mean.
+
+Avoid options with ambiguous wording or subtle differences that cannot reasonably be understood.
+
+Where appropriate, decisions should represent realistic actions such as:
+- Proceeding.
+- Pausing.
+- Verifying.
+- Rejecting.
+- Reporting.
+- Contacting through another channel.
+- Taking no action until more information is available.
+
+These actions should only be included when appropriate to the specific case.
+
+Do not force the same three buttons into every situation.
+
+The game should distinguish between a decision based on a guess and a decision supported by investigation, without excessively punishing experimentation.
+
+## Consequences
+
+Consequences should be meaningful, understandable, and proportionate.
+
+When the player makes a decision:
+- Communicate what happened.
+- Explain the most relevant reasoning.
+- Connect the outcome to the evidence available.
+- Avoid excessively harsh penalties.
+- Avoid arbitrary failure.
+- Avoid making players feel stupid.
+- Avoid overly long explanations.
+
+A mistake should be an opportunity to understand the situation.
+
+The player should feel encouraged to continue rather than discouraged from playing.
+
+---
+
+# 9. INTRODUCE PROGRESSIVE, OPTIONAL HINTS
+
+Improve the game's assistance system.
+
+Players should have the ability to receive help when they are stuck.
+
+The assistance should preserve the investigative experience.
+
+Do not immediately reveal the answer.
+
+Implement or improve a progressive hint system where appropriate.
+
+A useful structure may be:
+
+### Level 1 — Direction
+
+A gentle hint about where to look or what type of information matters.
+
+### Level 2 — Focus
+
+A more specific hint directing attention toward a relevant clue, application, detail, or inconsistency.
+
+### Level 3 — Reasoning
+
+A stronger hint explaining how the relevant information relates to the situation without simply making the decision for the player.
+
+These are conceptual levels.
+
+Integrate them naturally into the existing game rather than adding a generic three-button hint panel to every screen.
+
+Hints should:
+- Be optional.
+- Be available when the player genuinely needs assistance.
+- Be concise.
+- Respect the selected language.
+- Avoid revealing more than necessary.
+- Be contextually appropriate.
+- Avoid shaming the player.
+- Not unnecessarily reduce rewards or progression.
+- Not penalize players for using accessibility assistance.
+
+If the player has already found the relevant evidence, the hint system should take that into account where practical.
+
+Avoid hints that simply repeat the objective.
+
+Hints should help the player make progress.
+
+## Hint writing quality
+
+Do not write robotic hints such as:
+
+"Find evidence."
+
+"Investigate the phone."
+
+"Look for suspicious details."
+
+Write contextual guidance that genuinely helps.
+
+Hints should sound like a natural part of the game.
+
+---
+
+# 10. MAKE INVESTIGATION FUN, NOT TEDIOUS
+
+Review the gameplay loop for repetition and unnecessary friction.
+
+The player should not spend most of their time doing repetitive window management, reading long messages, or clicking generic interface elements.
+
+The game should reward curiosity and meaningful exploration.
+
+## Improve the interaction rhythm
+
+The gameplay should alternate naturally between:
+- Exploration.
+- Discovery.
+- Interaction.
+- Short moments of interpretation.
+- Decision-making.
+- Feedback.
+- Progression.
+
+Avoid long stretches of reading without interaction.
+
+Avoid long stretches of clicking without meaningful discoveries.
+
+Avoid making the player feel like they are completing a form.
+
+Where appropriate, introduce small moments of enjoyment through:
+- Interesting character interactions.
+- Unexpected but contextually appropriate messages.
+- Small discoveries.
+- Humor.
+- Environmental details.
+- A satisfying evidence collection animation.
+- A reaction from the game world.
+- A short audio cue.
+- A small achievement.
+- A surprise that is not necessarily dangerous.
+- A playful event that adds personality.
+
+These elements should be integrated naturally.
+
+Do not add random distractions.
+
+Do not create activities that interrupt an investigation without a good reason.
+
+Do not force minigames into every case.
+
+Do not add meaningless collectibles.
+
+Do not introduce excessive gamification.
+
+The goal is to make the existing game more enjoyable, not to overwhelm it with features.
+
+## Satisfying interactions
+
+When the player discovers, inspects, verifies, or connects evidence, the interaction should feel satisfying.
+
+Use the existing Motion and sound systems where appropriate.
+
+Consider:
+- Short, meaningful animations.
+- Visual confirmation.
+- Subtle progression feedback.
+- Small sound cues.
+- Natural transitions.
+- A clear sense that an action has changed the game state.
+
+Avoid overusing:
+- Screen shakes.
+- Flashing.
+- Particle effects.
+- Confetti.
+- Large popups.
+- Dramatic alert sounds.
+
+The experience should be polished but restrained.
+
+---
+
+# 11. IMPROVE CASE RESULTS AND LEARNING FEEDBACK
+
+Review the existing case report/results experience.
+
+The end of a case should feel like a satisfying conclusion.
+
+It should not simply show a score and a list of technical metrics.
+
+The player should understand:
+- What happened.
+- Whether their decision was appropriate.
+- Why the decision was appropriate or inappropriate.
+- Which evidence mattered most.
+- What they could have noticed.
+- Whether their reasoning was supported by available evidence.
+- What they did well.
+- What could be improved next time.
+
+## Results presentation
+
+Make the results easy to understand.
+
+Use natural language.
+
+Avoid overwhelming players with:
+- Technical statistics.
+- Excessive percentages.
+- Large tables.
+- Multiple performance charts.
+- Unexplained scoring categories.
+- Dense paragraphs.
+- Redundant metrics.
+
+The existing investigative metrics may remain and be used internally or presented where appropriate, but they must not dominate the experience.
+
+If metrics such as accuracy, causal reasoning, autonomy, evidence quality, or efficiency are presented, explain their meaning in plain language and only when they are useful.
+
+The player should not feel that the game is grading them like a school examination.
+
+## Encourage replay
+
+When appropriate, make it interesting to replay a case.
+
+Possible improvements include:
+- Alternative decisions.
+- Different consequences.
+- Additional discoveries.
+- Better investigative outcomes.
+- A short reflection on what changes when different evidence is considered.
+
+Do not force the player to replay cases.
+
+Do not add a complex progression system just to incentivize repetition.
+
+---
+
+# 12. USE CHARACTERS AND THE GAME WORLD MORE EFFECTIVELY
+
+The game already has character and portrait systems.
+
+Review how characters currently appear, speak, react, and communicate.
+
+Where appropriate, make them feel more alive through:
+- Contextual reactions.
+- Small changes in expression.
+- Appropriate portrait states.
+- Short, natural dialogue.
+- Subtle animation.
+- Reactions to player progress.
+- Natural timing.
+- Occasional humor.
+
+Characters should not become static blocks of text.
+
+Do not overcomplicate character behavior.
+
+Do not generate random dialogue that contradicts the case.
+
+Do not make every character overly expressive or cartoonish.
+
+Use the existing character systems and assets as a foundation.
+
+Do not rebuild the entire art pipeline in this task. A more substantial art direction and character/environment reconstruction belongs to Prompt 07.
+
+However, implement meaningful improvements to character feedback and interaction if they are directly relevant to this experience rework.
+
+---
+
+# 13. REVIEW THE PHONE EXPERIENCE IN THE GAME WORLD
+
+The phone is an important system and must remain integrated with the broader game.
+
+Review how the phone is introduced and used.
+
+The player should understand:
+- How to open it.
+- How to navigate it.
+- How to interact with applications.
+- How to return to the previous context.
+- When the phone contains relevant information.
+- How it relates to investigation objectives.
+
+Ensure that phone-related interactions are intuitive.
+
+Avoid creating a separate tutorial that repeats the entire game tutorial.
+
+Use contextual instruction where needed.
+
+The phone should feel like an enjoyable part of the game rather than a cumbersome additional interface.
+
+Cases that use the phone must communicate clearly when phone interactions are relevant to the investigation.
+
+Do not unnecessarily force phone usage in every case.
+
+Do not break the phone subsystem, its contacts, tasks, data, or existing integrations.
+
+---
+
+# 14. REVIEW THE FREE ROAM EXPERIENCE WITHOUT PREMATURELY REBUILDING IT
+
+Free Roam is intended to be a space where the player can explore and use the game world without being restricted to a case.
+
+The player should feel that this mode is different from the case investigation flow.
+
+Review its usability and current functionality.
+
+Improve the experience where directly relevant to player clarity, navigation, and enjoyment.
+
+Ensure that the player can understand:
+- What they can do in Free Roam.
+- How to interact with the desktop.
+- How to access the phone.
+- How to navigate open applications.
+- How to return to the environment.
+- How to distinguish Free Roam activities from case-specific tasks.
+
+Do not turn Free Roam into another investigation checklist.
+
+Do not unnecessarily restrict player freedom.
+
+Do not create a large new environment or rebuild the entire physical workstation in this prompt. That is part of the next visual reconstruction stage.
+
+However, if the current Free Roam experience contains confusing navigation, broken interactions, unnecessary barriers, or poor feedback, fix them.
+
+---
+
+# 15. REVISIT THE GAME'S UI/UX CLUTTER
+
+The existing audit identified a number of interface problems.
+
+Review the gameplay interface critically.
+
+The game should not feel like a collection of generic SaaS components.
+
+Reduce unnecessary interface noise.
+
+Identify:
+- Repetitive labels.
+- Redundant buttons.
+- Excessive cards.
+- Unnecessary badges.
+- Too many borders.
+- Excessive explanatory text.
+- Duplicate instructions.
+- Overlapping elements.
+- Unnecessary modal dialogs.
+- Generic tool panels.
+- Excessive icon usage.
+- Repetitive status labels.
+- Unnecessary notifications.
+- Controls that do not clearly communicate their function.
+
+Remove or simplify elements when they do not contribute to the gameplay.
+
+Do not remove useful information merely because the interface is busy.
+
+Prioritize information hierarchy.
+
+The player should be able to quickly understand:
+1. Where they are.
+2. What they are doing.
+3. What matters right now.
+4. What actions are available.
+5. What happened after their action.
+
+## Avoid AI-generated UI patterns
+
+Do not use a generic interface pattern simply because it is easy to implement.
+
+Avoid relying excessively on:
+- Card grids.
+- Floating glass panels.
+- Glassmorphism.
+- Gradient backgrounds.
+- Generic rounded cards.
+- Large empty dashboards.
+- Generic icon grids.
+- Artificial neon outlines.
+- Repeated badge components.
+- Excessive tooltips.
+- Decorative metric panels.
+- Large empty space that serves no purpose.
+
+The game needs a coherent visual language.
+
+Some interface elements can remain functional and familiar, but their use should be deliberate.
+
+This task is not the full visual reconstruction, but the experience rework must not add more generic UI.
+
+---
+
+# 16. ACCESSIBILITY AND COMFORT
+
+Improve accessibility without compromising the game's identity.
+
+Review the following:
+
+- Text readability.
+- Font sizes.
+- Contrast.
+- Keyboard navigation.
+- Focus states.
+- Interactive element clarity.
+- Tooltip accessibility.
+- Screen reader labels where applicable.
+- Reduced motion.
+- Audio settings.
+- Volume controls.
+- Language switching.
+- Skip functionality.
+- Tutorial replay.
+- Hint accessibility.
+- Mobile usability.
+- Touch interaction.
+- Window controls.
+- Dialog navigation.
+
+## Reduced motion
+
+Respect reduced-motion preferences wherever practical.
+
+Avoid unnecessary animation when reduced motion is enabled.
+
+Do not make animation the only way to communicate important information.
+
+## Audio
+
+Respect existing sound settings.
+
+The opening must not play audio if the player has disabled sound.
+
+Gameplay audio feedback should be appropriate and not excessively loud, repetitive, or intrusive.
+
+Do not add new audio dependencies.
+
+Use the existing sound engine where possible.
+
+## Mobile
+
+The game is desktop-first, but the experience should remain usable on smaller screens.
+
+Review important onboarding, menu, tutorial, and case interactions on mobile-sized viewports.
+
+Do not attempt to redesign the entire application for mobile in this task.
+
+Focus on preventing major usability failures, clipping, inaccessible controls, or confusing layouts.
+
+---
+
+# 17. LANGUAGE CONSISTENCY — PT-BR AND EN
+
+The game already supports Portuguese and English.
+
+Preserve and improve this system.
+
+Every newly introduced UI element, objective, hint, tutorial step, intro, notification, dialogue, decision, and feedback must be localized.
+
+Review the relevant strings for this task.
+
+Ensure:
+- PT-BR is natural Brazilian Portuguese.
+- EN is natural English.
+- Text does not sound machine-translated.
+- Buttons are concise.
+- Objectives remain understandable.
+- The meaning is equivalent across both languages.
+- No missing translation keys.
+- No language mixing.
+- No hardcoded Portuguese in an English-only component.
+- No hardcoded English in a Portuguese-only component.
+
+Do not unnecessarily translate proper names, application identities, or game terms that are intended to remain unchanged.
+
+Test the language-switching behavior.
+
+---
+
+# 18. PRESERVE AND RESPECT EXISTING SYSTEMS
+
+The current project already contains substantial implementation work.
+
+Based on the previous technical audit, existing systems include, but may not be limited to:
+
+- React 19.
+- Vite.
+- TypeScript.
+- Tailwind CSS.
+- Zustand.
+- Motion.
+- Existing save persistence.
+- IndexedDB-based storage.
+- PT-BR and EN localization.
+- Case data modules for 12 cases.
+- A deterministic case engine.
+- A synchronized investigation notebook engine.
+- Shared phone subsystem.
+- Phone contacts and tasks.
+- Free Roam.
+- Investigation Workbench.
+- Desktop/window management.
+- Canvas-based pixel scenes.
+- Pixel portrait rendering.
+- Video player.
+- Web Audio procedural sound engine.
+- Achievements.
+- Notifications.
+- Reports.
+- Evidence states.
+- Existing game progression.
+
+The previous audit also identified:
+- A large Zustand store.
+- Duplicate desktop shell implementations.
+- High-frequency state updates.
+- Synchronous persistence concerns.
+- Some unused assets.
+- Generic digital app interfaces.
+- An office environment that does not persist through all gameplay modes.
+- Several opportunities for more substantial reconstruction.
+
+These are context, not permission to break existing functionality.
+
+## Preserve existing functionality
+
+Do not casually:
+- Replace Zustand.
+- Replace the case engine.
+- Replace the evidence engine.
+- Replace the notebook engine.
+- Remove the phone.
+- Remove existing case content.
+- Remove Free Roam.
+- Remove the Workbench.
+- Remove reports.
+- Remove achievements.
+- Remove persistence.
+- Replace localization.
+- Remove game progress.
+- Rewrite every component from scratch.
+- Introduce an entirely new architecture without justification.
+
+If a system must be modified, ensure its integration remains functional.
+
+Use the existing libraries and systems where possible.
+
+Avoid new dependencies unless there is a compelling technical reason.
+
+Do not introduce external services.
+
+Do not introduce runtime AI.
+
+Do not introduce a backend.
+
+Do not introduce real financial transactions, real credentials, or real external communications.
+
+---
+
+# 19. TECHNICAL IMPLEMENTATION EXPECTATIONS
+
+This prompt is primarily about game experience, but implementation quality is still important.
+
+Make changes in the actual source code.
+
+Use modular, maintainable code.
+
+Avoid:
+- Massive unnecessary components.
+- Duplicate state.
+- Fragile conditionals.
+- Hardcoded screen transitions.
+- Inconsistent language handling.
+- Excessive useEffect dependencies.
+- Unnecessary global state.
+- Direct mutation of shared state.
+- Repeated UI logic.
+- Uncontrolled animation lifecycle.
+- Memory leaks.
+- Broken event listeners.
+- Unnecessary timers.
+- Untracked audio instances.
+- Inconsistent save data.
+- State that can become permanently stuck.
+
+When adding new functionality:
+- Use the project's existing patterns where appropriate.
+- Keep components reasonably focused.
+- Keep logic separate from presentation when practical.
+- Reuse existing game systems.
+- Ensure transitions have a clear state lifecycle.
+- Ensure skip controls clean up animations and audio.
+- Ensure components unmount safely.
+- Ensure save and resume behavior remains consistent.
+- Ensure keyboard controls do not conflict with existing shortcuts.
+- Ensure interaction states are recoverable.
+
+Do not use the opportunity to perform a large unrelated architecture refactor.
+
+Do not spend this task reorganizing thousands of lines of code without delivering gameplay improvements.
+
+The next prompts will address broader reconstruction and optimization.
+
+---
+
+# 20. REQUIRED REVIEW OF THE 12 CASES
+
+Before changing case difficulty or presentation, inspect the actual content of all 12 cases.
+
+For each case, identify:
+
+- Its opening situation.
+- Its central question or problem.
+- Its simulated digital environment.
+- Its important evidence.
+- Its evidence dependencies.
+- Its expected investigation path.
+- Its final decision.
+- Its consequences.
+- Its difficulty.
+- Its current instruction clarity.
+- Its potential friction.
+
+Make improvements case by case, not blindly through global rules.
+
+Where possible, improve the experience through shared systems.
+
+If the same clarity issue affects multiple cases, fix the shared mechanic rather than applying inconsistent patches.
+
+However, avoid changing all cases to use identical objectives, interactions, hints, and decisions.
+
+Each case should preserve its own identity.
+
+## Case integrity
+
+Do not:
+- Remove a case.
+- Replace a case with a new case.
+- Change the fundamental narrative without necessity.
+- Delete evidence.
+- Invent evidence that changes the outcome.
+- Create contradictory evidence.
+- Make an innocent case fraudulent.
+- Make a fraudulent case innocent.
+- Change the intended conclusion without carefully evaluating the full case logic.
+
+The game should remain coherent.
+
+---
+
+# 21. IMPLEMENT A BETTER GAMEPLAY FLOW
+
+Review the entire player journey.
+
+The experience should have a coherent progression from launch to playing and finishing a case.
+
+Improve the flow where necessary.
+
+A possible conceptual flow is:
+
+**Launch → Original Intro → Title/Menu → Player Entry → Contextual Guidance → Exploration → Investigation → Decision → Outcome → Report → Continue Playing**
+
+This is not a mandatory screen structure.
+
+Use the existing screen system where appropriate.
+
+The important thing is that transitions feel natural and the player always understands what is happening.
+
+Avoid unnecessary loading screens.
+
+Avoid duplicate screens.
+
+Avoid confusing transitions.
+
+Avoid requiring the player to repeatedly confirm obvious actions.
+
+Avoid interrupting gameplay with long explanatory popups.
+
+Make the experience cohesive.
+
+---
+
+# 22. QUALITY BAR: THIS MUST FEEL LIKE A GAME
+
+This requirement is critical.
+
+Do not finish this task and claim success merely because:
+- The intro was removed.
+- A new intro was added.
+- Text was rewritten.
+- Colors changed.
+- Buttons were restyled.
+- A tutorial was added.
+- A hint button was added.
+- A few animations were added.
+
+Those changes alone are not sufficient.
+
+Evaluate the experience as an actual game.
+
+Ask yourself:
+
+- Would a person who has never seen this project understand how to start?
+- Would they understand the first objective?
+- Would they know what they can interact with?
+- Would they know how to inspect something?
+- Would they understand the notebook?
+- Would they know how to make a decision?
+- Would they understand the feedback?
+- Would they feel encouraged to continue after a mistake?
+- Would they find the game interesting?
+- Would they enjoy the opening?
+- Would the gameplay become repetitive?
+- Are there unnecessary reading-heavy moments?
+- Are there unnecessary mechanical steps?
+- Is the game more fun than before?
+- Does it have more personality?
+- Does it feel like an actual indie game instead of a web application?
+
+If any of these questions reveal a significant problem, fix it within the scope of this prompt.
+
+---
+
+# 23. TESTING AND VALIDATION
+
+After implementation, do not simply state that the task is complete.
+
+Actually verify the changes.
+
+Run the relevant existing project checks.
+
+At minimum, where supported:
+
+- Run the production build.
+- Run the existing test suite.
+- Check TypeScript errors.
+- Check for broken imports.
+- Check for missing translation keys.
+- Check for runtime errors.
+- Check the startup sequence.
+- Check the new intro.
+- Check the skip functionality.
+- Check PT-BR.
+- Check EN.
+- Check language switching.
+- Check new game.
+- Check continue/resume.
+- Check tutorial.
+- Check the first case.
+- Check case completion.
+- Check case report.
+- Check phone integration.
+- Check notebook.
+- Check evidence inspection.
+- Check evidence verification.
+- Check the decision flow.
+- Check persistence.
+- Check audio settings.
+- Check keyboard interaction.
+- Check a desktop viewport.
+- Check a smaller/mobile viewport.
+
+Test at least one complete case from beginning to end.
+
+Test the first-time player experience specifically.
+
+If possible, run the game and visually inspect the actual implementation rather than relying exclusively on source code.
+
+If there are existing bugs that prevent testing, investigate and fix them if they are within the scope of this task.
+
+Do not silently ignore failed tests.
+
+Do not report tests as passed if they were not executed.
+
+Do not claim visual verification if you did not visually inspect the running game.
+
+---
+
+# 24. DEFINITION OF DONE
+
+This task is considered complete only when the following conditions are met:
+
+### Game identity and opening
+- [ ] The Blackwatch Interactive intro has been completely removed.
+- [ ] No obsolete startup references remain.
+- [ ] The game has an original opening experience.
+- [ ] The opening feels like it belongs to Você Clicaria?.
+- [ ] The opening is not a generic company splash screen.
+- [ ] The opening has appropriate timing and progression.
+- [ ] The opening can be skipped.
+- [ ] Skip behavior works correctly.
+- [ ] The opening respects the game's audio settings.
+- [ ] The opening works in Portuguese.
+- [ ] The opening works in English.
+- [ ] The opening can be replayed through an appropriate mechanism where implemented.
+
+### Gameplay and usability
+- [ ] The first-time player experience is clearer.
+- [ ] The tutorial is improved.
+- [ ] The player understands the fundamental gameplay loop.
+- [ ] Objectives are specific and understandable.
+- [ ] Interaction cues are improved.
+- [ ] Inspectable objects are intuitive.
+- [ ] Evidence feedback is clearer.
+- [ ] Notebook usability is improved.
+- [ ] Decision options are understandable.
+- [ ] Case outcomes are clearer.
+- [ ] Players are not unnecessarily penalized for mistakes.
+- [ ] Progressive assistance is available where appropriate.
+- [ ] The game does not feel like a cybersecurity examination.
+
+### Enjoyment and personality
+- [ ] The game feels more playful and approachable.
+- [ ] The game has more personality.
+- [ ] The experience is more enjoyable.
+- [ ] Meaningful discoveries are more satisfying.
+- [ ] Feedback is appropriate.
+- [ ] Unnecessary repetition has been reduced.
+- [ ] The game remains interesting without overwhelming the player.
+- [ ] The rework did not create excessive popups, animations, or distractions.
+
+### Case integrity
+- [ ] All 12 cases remain present.
+- [ ] All case narratives remain coherent.
+- [ ] Evidence logic remains valid.
+- [ ] Existing investigation systems still work.
+- [ ] Case difficulty is reviewed.
+- [ ] Case-specific improvements are applied where needed.
+- [ ] PT-BR and EN remain consistent.
+
+### Technical quality
+- [ ] Changes are integrated into the real codebase.
+- [ ] No disconnected prototypes remain.
+- [ ] No broken screen transitions.
+- [ ] No duplicate intro behavior.
+- [ ] No obvious runtime errors.
+- [ ] No broken persistence.
+- [ ] No broken phone or notebook systems.
+- [ ] Build succeeds, or any failure is documented accurately.
+- [ ] Tests are executed and reported honestly.
+
+---
+
+# 25. FINAL REPORT
+
+When finished, provide a concise but specific implementation report.
+
+Include:
+
+## A. Opening Experience
+Describe the new opening, its sequence, interaction, localization, skip functionality, and where it is integrated.
+
+## B. Gameplay Experience
+Explain what changed in tutorial, objectives, onboarding, feedback, navigation, and overall gameplay clarity.
+
+## C. Case Improvements
+Summarize which cases received changes and the nature of those changes. Identify cases that were reviewed but did not need modification.
+
+## D. Assistance & Accessibility
+Explain hint improvements, reduced-motion support, keyboard interactions, language support, and other relevant accessibility improvements.
+
+## E. Enjoyment and Personality
+Describe meaningful improvements that make the game more engaging, playful, satisfying, and less tedious.
+
+## F. Files Modified
+List the important files that were modified, created, or removed and explain their roles.
+
+## G. Validation
+List exactly what was executed:
+- Build.
+- Tests.
+- Type checking.
+- Runtime testing.
+- Visual inspection.
+- Gameplay testing.
+
+Clearly distinguish completed checks from checks that could not be performed.
+
+## H. Remaining Issues
+List any important issues that remain, any limitations, any features intentionally deferred to Prompt 07 or Prompt 08, and any risks that should be addressed later.
+
+Do not exaggerate.
+
+Do not say everything is complete if something is incomplete.
+
+---
+
+# FINAL INSTRUCTION
+
+Take the initiative.
+
+Inspect the actual project, make the necessary decisions, and implement this rework comprehensively.
+
+Do not ask me to approve every individual design decision.
+
+Do not respond with another plan instead of implementing.
+
+Do not reduce the task to superficial UI changes.
+
+Do not spend the entire task writing documentation.
+
+Do not unnecessarily create a sequence of additional prompts or requests for approval.
+
+Use your development capability to make the game meaningfully better.
+
+The result should be a more original, understandable, enjoyable, polished, and genuinely playable version of **Você Clicaria?**, while preserving the project's existing systems, cases, progression, and technical foundation.
+
+**This is an implementation task. Start by inspecting the current codebase, then execute the work.**

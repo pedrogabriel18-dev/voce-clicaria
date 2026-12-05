@@ -1,0 +1,6 @@
+{
+  "name": "Você Clicaria?",
+  "description": "Jogo independente de investigação digital. Examine mensagens, e-mails, lojas simuladas e perfis sociais para descobrir o que é fraude, o que é legítimo e o que está escondido nos detalhes.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

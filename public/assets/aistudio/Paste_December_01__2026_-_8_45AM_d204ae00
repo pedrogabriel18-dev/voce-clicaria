@@ -1,0 +1,1763 @@
+# PROMPT 07 — COMPLETE VISUAL IDENTITY, WORLD RECONSTRUCTION & IMMERSIVE GAME PRESENTATION
+
+## PROJECT
+
+Você Clicaria? — Deep Visual Reconstruction, Art Direction, Game World, Workstation, Desktop, Applications, Animation, and Immersive Presentation
+
+## EXECUTION MODE — DIRECT IMPLEMENTATION
+
+This is a substantial implementation task.
+
+You must inspect the current project, understand the implementation resulting from previous work, and directly modify the actual source code.
+
+Do not respond with an audit, design proposal, roadmap, visual concept, mockup, or recommendation list.
+
+Implement the changes.
+
+This is Prompt 07 of the three-prompt final development initiative.
+
+### Prompt 06 — Game Experience, Identity & Gameplay Rework
+Responsible for the opening experience, game identity, onboarding, tutorial, gameplay clarity, enjoyment, case usability, assistance, feedback, and player experience.
+
+### Prompt 07 — Complete Visual Identity & Game World Reconstruction
+This task. Responsible for substantially improving the visual identity, visual architecture, game world, workstation, Free Roam, desktop, simulated digital applications, visual assets, interface differentiation, motion, atmosphere, and immersion.
+
+### Prompt 08 — Content, Systems, Optimization & Final QA
+Responsible for the final integration, content refinement, system interactions, events, remaining improvements, performance, bug fixing, optimization, and comprehensive validation.
+
+Do not unnecessarily repeat the work already completed in Prompt 06.
+
+Do not undo improvements to onboarding, language, case clarity, hints, accessibility, or gameplay usability.
+
+Use the actual current code as the source of truth. Previous audit findings are useful context, but inspect the code to determine what still exists and what has already changed.
+
+---
+
+# 1. THE CENTRAL OBJECTIVE
+
+The current game has substantial functionality, but its visual presentation has historically felt too much like a generic web application or an AI-generated interface.
+
+The problem is not simply color.
+
+The problem is the game's visual identity, spatial experience, composition, presentation, differentiation, and relationship between its systems.
+
+The game should stop feeling like:
+
+- A generic SaaS dashboard.
+- A collection of floating web windows.
+- A cybersecurity administration panel.
+- A generic AI-generated application.
+- A template-based UI with different content inserted into the same cards.
+- A collection of flat interfaces without an environment.
+- A collection of repetitive rounded rectangles.
+- A technical simulation without a recognizable personality.
+
+The objective is to reconstruct the game's presentation into a coherent, original, visually memorable indie-game experience.
+
+The game must feel designed.
+
+It must have a recognizable visual identity.
+
+It must have an environment.
+
+It must have visual variety.
+
+It must have depth.
+
+It must have a sense of place.
+
+It must be pleasant to interact with for extended periods.
+
+The visual experience should make players want to explore the game, even when they are not currently solving a case.
+
+## Do not interpret this as a cosmetic redesign
+
+A successful implementation must involve meaningful changes to the visual and interaction architecture where necessary.
+
+Changing the background color, adding shadows, adjusting border radii, replacing icons, or applying a new font is not enough.
+
+You must evaluate how the game's environment, physical space, desktop, windows, applications, case environments, and interactions are composed.
+
+If the current architecture prevents the game from having a cohesive visual identity, make the necessary architectural improvements.
+
+---
+
+# 2. ESTABLISH A DISTINCT ART DIRECTION
+
+Develop and implement a cohesive art direction for Você Clicaria?.
+
+Do not blindly copy a reference game, website, operating system, or existing product.
+
+The art direction should be original and appropriate to the game's identity.
+
+The game should feel like a contemporary indie game with a distinctive personality, combining digital environments, simulated technology, physical surroundings, and interactive presentation.
+
+## Desired characteristics
+
+The visual direction should be:
+
+- Original.
+- Memorable.
+- Contemporary.
+- Approachable.
+- Playful where appropriate.
+- Carefully composed.
+- Rich in detail without being cluttered.
+- Visually coherent.
+- Comfortable to look at.
+- Responsive to player interactions.
+- Suitable for a game focused on digital environments and investigation.
+- Distinct from generic dashboard design.
+
+The game may use a combination of visual styles when appropriate, such as:
+
+- Stylized pixel art.
+- Carefully designed 2D illustrations.
+- 2.5D environments.
+- Layered scenes.
+- Canvas-rendered environments.
+- Distinct application interface styles.
+- Procedural visual details.
+- Carefully curated image assets.
+- Physical objects combined with digital interfaces.
+- Stylized characters.
+- Custom visual effects.
+
+These are tools, not mandatory requirements for every screen.
+
+Use a cohesive design language rather than applying every visual technique simultaneously.
+
+## Develop visual personality
+
+The game should not feel excessively serious, dark, or intimidating.
+
+Avoid turning the entire game into:
+- A dark detective simulator.
+- A noir crime investigation.
+- A cyberpunk hacking game.
+- A neon-filled cyber-security experience.
+- A horror game.
+- A terminal-based hacking simulation.
+
+The game can include suspicious, tense, or serious situations, but its overall environment should remain comfortable, interesting, playful, and enjoyable.
+
+Use contrast in mood.
+
+A normal digital environment should look normal.
+
+A funny moment should be allowed to look funny.
+
+A suspicious situation should communicate suspicion through contextual design.
+
+A serious case can become more serious without making the entire game permanently dark.
+
+---
+
+# 3. DEVELOP A RECOGNIZABLE VISUAL LANGUAGE
+
+Create a coherent visual system for the game.
+
+Review the existing colors, typography, spacing, layouts, icons, backgrounds, interaction states, window treatments, application styles, visual effects, and assets.
+
+Determine what should remain, what should evolve, and what should be replaced.
+
+## Visual consistency
+
+The visual system must have consistent principles for:
+
+- Typography.
+- Hierarchy.
+- Color.
+- Spacing.
+- Contrast.
+- Layout.
+- Interactive states.
+- Motion.
+- Focus.
+- Window behavior.
+- Application identity.
+- Environment.
+- Transitions.
+- Information presentation.
+
+However, consistency must not mean that every screen looks identical.
+
+The game should have a coherent foundation while allowing each application and environment to have its own character.
+
+## Avoid excessive uniformity
+
+The current audit identified excessive use of shared generic UI patterns, particularly:
+
+- Tailwind card layouts.
+- Repeated rounded rectangles.
+- Uniform borders.
+- Generic tool panels.
+- Identical visual structures across simulated websites.
+- Repetitive icon usage.
+- Generic badge patterns.
+- Identical modal treatments.
+- Uniform content spacing.
+- Similar visual anatomy across different applications.
+
+Reduce these patterns substantially.
+
+Do not simply create a new universal card component and use it everywhere.
+
+Do not turn every application into a variation of the same template.
+
+Do not make every window look like a modern SaaS application.
+
+The game should contain visual variety, purposeful differences, and recognizable application identities.
+
+## Typography
+
+Review the typography throughout the game.
+
+Typography must contribute to the identity of the game.
+
+Avoid generic AI-generated typography hierarchies with oversized headings, tiny metadata, and unnecessary uppercase labels.
+
+Use typefaces already available in the project when appropriate.
+
+If a new font is genuinely necessary, use an existing bundled font or an appropriately optimized implementation.
+
+Do not create unnecessary font downloads.
+
+Do not add a large number of fonts.
+
+Develop a purposeful typography system for:
+
+- Game titles.
+- Menu labels.
+- Objectives.
+- Dialogue.
+- Messages.
+- Websites.
+- Applications.
+- Evidence.
+- Reports.
+- System labels.
+- Character dialogue.
+- Small interface details.
+
+Each application may use different typography where it makes sense.
+
+---
+
+# 4. RECONSTRUCT THE GAME ENVIRONMENT
+
+The game currently has an environment concept and an office scene, but the audit identified a major problem: the environment does not remain meaningfully present across all gameplay states.
+
+The physical environment is currently too disconnected from Free Roam, the Workbench, and active investigation.
+
+Reconstruct the environment architecture so the game feels like it exists in a coherent place.
+
+## Persistent environmental experience
+
+Develop an environment that can remain meaningfully present throughout gameplay.
+
+The player should not feel like the physical world disappears every time they open a case or use an application.
+
+The environment should provide continuity between:
+
+- The main menu, where appropriate.
+- Free Roam.
+- The workstation.
+- Desktop.
+- Phone.
+- Investigation.
+- Case applications.
+- Notebook.
+- Reports.
+- Transitions.
+
+Do not necessarily place every screen inside the same physical scene.
+
+Determine the appropriate relationship between the environment and each gameplay mode.
+
+The important thing is that transitions feel deliberate and the game world has a consistent identity.
+
+## Environmental composition
+
+Consider the physical and digital layers of the experience.
+
+Potential elements include:
+
+- Desk.
+- Monitor.
+- Monitor bezel.
+- Keyboard.
+- Mouse.
+- Phone.
+- Notebook.
+- Papers.
+- Lighting.
+- Ambient environmental movement.
+- Window or background scenery.
+- Small decorative objects.
+- Physical interaction points.
+- Environmental sound.
+- Subtle reflections.
+- Different states of the environment.
+
+Use the existing environment where possible, but do not be afraid to substantially improve or reconstruct it.
+
+Do not force every listed object into the scene.
+
+The environment must be compositionally balanced and serve the gameplay.
+
+Avoid overcrowding.
+
+Avoid random decorative objects that have no relationship to the environment.
+
+## Environmental personality
+
+The environment should feel like a lived-in game space rather than a wallpaper.
+
+It can contain details that make the player feel comfortable and curious.
+
+The environment should have subtle life.
+
+It may react to time, game state, interactions, or activities where appropriate.
+
+However, avoid adding unnecessary simulation complexity.
+
+The environment should enrich the experience without consuming the player's attention.
+
+---
+
+# 5. REBUILD THE FREE ROAM PRESENTATION
+
+Free Roam is one of the most important parts of the game.
+
+It should not feel like an empty wallpaper with windows placed on top.
+
+It should not be a generic desktop simulation.
+
+It should feel like a game space in which the player can interact with their environment and devices.
+
+## Free Roam goals
+
+Improve Free Roam substantially.
+
+It should provide:
+
+- A recognizable environment.
+- A sense of spatial composition.
+- A satisfying workstation.
+- Intuitive interaction.
+- A clear relationship between physical objects and digital applications.
+- Meaningful exploration.
+- A comfortable and uncluttered experience.
+- A visual identity distinct from the investigation interface.
+- A reason to spend time there.
+
+The player should feel that Free Roam is a space they can return to.
+
+## Spatial agency
+
+Where appropriate, allow players to interact with elements of the physical environment.
+
+Potential interactions may include:
+
+- Accessing the monitor.
+- Opening the phone.
+- Accessing the notebook.
+- Interacting with desk objects.
+- Switching views.
+- Using environmental controls.
+- Discovering small details.
+- Accessing available activities.
+- Returning to the workstation.
+
+These are examples.
+
+Use the project's existing functionality and decide what interactions actually improve the experience.
+
+Do not create a complicated room navigation system simply for the sake of adding movement.
+
+If a camera, room view, or spatial interaction is introduced, it must be intuitive, responsive, and useful.
+
+Avoid excessive movement mechanics that make basic gameplay slower.
+
+## Free Roam should feel different
+
+Free Roam is not the same thing as a case.
+
+It should not have the same permanent objective panels, case status badges, evidence checklist, and investigation controls.
+
+Make the visual and functional distinction clear.
+
+---
+
+# 6. RECONSTRUCT THE DESKTOP AND WORKSTATION ARCHITECTURE
+
+The audit identified two overlapping implementations:
+
+- PersonalDesktopScreen.tsx.
+- InvestigationWorkbench.tsx.
+
+Both contain duplicated desktop/window management concepts.
+
+Investigate the current code and determine whether this duplication remains after Prompt 06.
+
+If it remains, consolidate the desktop and workstation experience into a coherent reusable architecture.
+
+## Important architectural goals
+
+Where appropriate, create or improve a shared workstation shell that manages common desktop functionality.
+
+This may include:
+
+- Wallpaper and environment composition.
+- Desktop surfaces.
+- Dock or taskbar.
+- Application launcher.
+- Open windows.
+- Window stacking.
+- Window focus.
+- Window movement.
+- Window sizing.
+- Minimize and restore.
+- Application lifecycle.
+- Context menus.
+- Clock.
+- Notification area.
+- Desktop shortcuts.
+- Phone access.
+- Notebook access.
+- Interaction controls.
+- Keyboard shortcuts.
+
+Do not duplicate these systems across multiple desktop implementations.
+
+Do not create separate versions of the same desktop logic that diverge over time.
+
+## Preserve different modes
+
+The shared architecture should support the actual differences between:
+
+- Free Roam.
+- Active case investigation.
+- Workbench.
+- Case-specific simulated applications.
+- Other existing game modes.
+
+Reuse the shell where appropriate, but do not force every mode to be visually or behaviorally identical.
+
+The shared architecture should be flexible enough to support different mode configurations without accumulating excessive conditionals.
+
+## Window management
+
+Review window behavior.
+
+Improve:
+- Dragging.
+- Resizing.
+- Focus.
+- Stacking.
+- Bringing windows to front.
+- Opening.
+- Closing.
+- Minimizing.
+- Restoring.
+- Position persistence where appropriate.
+- Window boundaries.
+- Responsive behavior.
+- Touch interactions where applicable.
+
+Window interactions must feel smooth.
+
+Dragging must not cause unnecessary high-frequency React or Zustand state updates.
+
+Use appropriate techniques such as local motion values, pointer-driven positioning, refs, or other efficient implementations already compatible with the project.
+
+Do not commit window geometry to global state at every pointer movement if it causes performance problems.
+
+Persist or synchronize window state at sensible points.
+
+Ensure that windows cannot become permanently inaccessible outside the viewport.
+
+## Desktop interaction
+
+Desktop elements must feel intentional.
+
+Avoid excessive icon grids.
+
+Avoid generic application launchers that look like administrative dashboards.
+
+The dock, taskbar, launcher, shortcuts, and window controls should have their own visual identity.
+
+Ensure the player understands how to open and close applications.
+
+Do not clutter the desktop with unnecessary shortcuts.
+
+---
+
+# 7. RECONSTRUCT THE DIGITAL APPLICATION ECOSYSTEM
+
+The simulated digital applications are central to the game.
+
+They are currently too visually similar and rely too heavily on generic card-based interfaces.
+
+Reconstruct their presentation to make them more authentic, differentiated, and interesting to explore.
+
+The player should feel as though they are interacting with different digital services—not repeatedly opening the same template with a different name.
+
+## Application differentiation
+
+Each application should have its own visual personality.
+
+Depending on the actual existing applications, consider distinct design patterns for:
+
+- Messaging applications.
+- Email.
+- Online shopping.
+- Social media.
+- Video platforms.
+- Browsers.
+- Search engines.
+- Digital services.
+- Forums.
+- Notifications.
+- Account interfaces.
+- Phone applications.
+
+Do not use a single universal layout for all applications.
+
+Do not simply change the header color.
+
+Differentiate applications through actual layout, interaction, content hierarchy, typography, navigation, spacing, controls, and behavior.
+
+For example, a messaging app should not look like an e-commerce site with chat content inserted.
+
+An e-commerce interface should have its own product and purchase-oriented structure.
+
+A social platform should have a distinct feed and interaction model.
+
+A browser should feel like a browser rather than a large card containing a website title and description.
+
+A video platform should have a recognizable viewing experience.
+
+These are conceptual expectations, not instructions to copy existing commercial products.
+
+## Authenticity without copying
+
+Create fictional application identities.
+
+Do not copy the exact logos, branding, assets, or copyrighted interface designs of real services.
+
+Do not make the applications generic.
+
+Use original names, visual identities, and interfaces that are believable and recognizable by their functional category.
+
+The game may contain parody or familiar patterns, but it should maintain original implementation and identity.
+
+The visual presentation should make the applications feel like actual digital products used by ordinary people.
+
+## Functional interfaces
+
+The simulated applications must remain functional.
+
+Do not sacrifice gameplay functionality for visual fidelity.
+
+Maintain:
+- Existing navigation.
+- Existing content.
+- Evidence.
+- Interactions.
+- Decision systems.
+- Inspection.
+- Verification.
+- Case integration.
+- Phone integration.
+- Notebook synchronization.
+- Localization.
+
+If an application receives a major visual redesign, test its interaction paths.
+
+Do not create a beautiful static interface that cannot be used.
+
+---
+
+# 8. RECONSTRUCT THE BROWSER EXPERIENCE
+
+The browser is one of the most important parts of the game.
+
+It should feel like an actual browser environment with a believable visual identity.
+
+Review the current BrowserApp implementation and its simulated website rendering.
+
+The audit previously identified multiple branches that share similar card-based anatomy.
+
+Improve the browser architecture and presentation.
+
+## Browser experience
+
+The browser should have a recognizable structure, which may include:
+
+- Browser chrome.
+- Tabs where appropriate.
+- Address bar.
+- Navigation controls.
+- Page content.
+- Scroll behavior.
+- Site-specific layout.
+- Loading behavior where appropriate.
+- Contextual interactions.
+- Browser history where supported by the existing architecture.
+- Distinct website identities.
+
+Do not implement all of these blindly.
+
+Use a sensible subset based on the current game and the available functionality.
+
+## Websites must be differentiated
+
+The browser should be capable of displaying genuinely different simulated website types.
+
+Examples include:
+
+- Online stores.
+- Social platforms.
+- Forums.
+- Service websites.
+- News portals.
+- Landing pages.
+- Account pages.
+- Promotional pages.
+- Informational websites.
+- Legitimate websites.
+- Suspicious websites.
+- Websites containing ambiguous situations.
+
+Each website must have its own appropriate composition.
+
+Avoid the repetitive structure of:
+
+Header → three cards → warning box → footer.
+
+Use a wider variety of page structures.
+
+A store may use a product grid, product detail page, checkout-like simulation, seller profile, or promotional layout.
+
+A social platform may use a feed, profile, comments, reactions, and other appropriate elements.
+
+A service page may use forms, navigation, information hierarchy, and realistic content.
+
+A forum may use threads and replies.
+
+A news portal may use headlines, article layout, and editorial structure.
+
+The specific implementation must be based on the existing case content.
+
+Do not add irrelevant features.
+
+## Browser investigation mechanics
+
+The browser should support investigation naturally.
+
+Where appropriate, the player may interact with:
+
+- URLs.
+- Site information.
+- Page content.
+- Seller information.
+- Profiles.
+- Contact information.
+- Product information.
+- Navigation.
+- Links.
+- Contextual clues.
+- Browser details.
+
+If technical information such as domain inspection, metadata, certificates, or other technical verification exists in the game, present it in a way that is visually interesting and understandable.
+
+Do not make the player read a generic technical dashboard every time they inspect a site.
+
+Technical tools should be optional or contextual where appropriate.
+
+---
+
+# 9. RECONSTRUCT VISUAL INVESTIGATION TOOLS
+
+The game contains investigation and forensic tools.
+
+The audit identified opportunities to improve the presentation of tools such as technical inspectors, evidence review, and contextual analysis.
+
+Review the existing ToolsPanel.tsx and related systems.
+
+Improve their presentation and interaction.
+
+## Tools should feel like tools
+
+Do not present every tool as a generic card containing a heading, icon, paragraph, and dropdown.
+
+Create appropriate visual and functional representations for the actual tools.
+
+Depending on the existing tools, consider:
+
+- Visual relationship diagrams.
+- Timeline views.
+- Inspection overlays.
+- Domain information panels.
+- Connection details.
+- Source information.
+- Evidence comparison.
+- Data visualization.
+- Structured investigation views.
+- Interactive evidence linking.
+- Highlighting.
+- Contextual analysis.
+
+These are examples of possible approaches.
+
+Only implement tools that already exist or are directly relevant to current case systems.
+
+Do not create fake technical information.
+
+Do not fabricate tool results.
+
+Do not turn tools into decorative visualizations.
+
+Their data must correspond to the actual simulated investigation.
+
+## Evidence relationship visualization
+
+Where appropriate, improve how evidence can be understood in relation to other evidence.
+
+The player should be able to recognize meaningful connections.
+
+Potential improvements may include:
+- Comparing clues.
+- Connecting evidence.
+- Visualizing relationships.
+- Highlighting contradictions.
+- Displaying timelines.
+- Organizing evidence.
+- Presenting context.
+
+Do not create a complicated forensic board that requires extensive dragging and manual arrangement unless that interaction is genuinely useful.
+
+The notebook should remain accessible.
+
+The investigation should not become more difficult simply because the interface is visually elaborate.
+
+---
+
+# 10. IMPROVE THE PHONE VISUAL EXPERIENCE
+
+The phone is a shared system used in Free Roam and in cases.
+
+It should be treated as an important device within the game world.
+
+Review its visual presentation and integration.
+
+## Phone identity
+
+The phone should feel like a device rather than another generic application panel.
+
+Where appropriate, include:
+- Device frame.
+- Screen composition.
+- Lock screen.
+- Status bar.
+- Home screen.
+- Application icons.
+- Notifications.
+- App transitions.
+- Device-specific interaction.
+- Appropriate animations.
+
+Avoid an oversized generic phone UI that simply floats over a desktop.
+
+Ensure the device is comfortable to use.
+
+Do not make navigation unnecessarily complicated.
+
+## Applications
+
+The phone's applications should have distinct visual identities and appropriate interaction models.
+
+Messaging, contacts, notifications, social media, shopping, and other existing apps should not all look identical.
+
+Improve their visual presentation without breaking:
+- Phone tasks.
+- Contacts.
+- Messages.
+- Case data.
+- Existing integrations.
+- Evidence.
+- Localization.
+- Progression.
+
+The phone must remain functional.
+
+Do not remove or simplify the existing phone system to make the visual reconstruction easier.
+
+---
+
+# 11. REPLACE GENERIC ILLUSTRATIONS WITH A REAL ASSET STRATEGY
+
+The audit identified SimulatedIllustration.tsx, which currently provides several geometric SVG mockups, as well as unused or underused image assets.
+
+Review the actual assets and their current usage.
+
+Develop a coherent art asset strategy.
+
+## Assets must serve the game
+
+Do not rely excessively on:
+- Generic geometric SVG illustrations.
+- Placeholder shapes.
+- Random stock images.
+- AI-generated decorative images.
+- Generic icons pretending to be artwork.
+- Repeated abstract illustrations.
+- Decorative assets unrelated to gameplay.
+
+Use a combination of:
+- Original procedural illustrations.
+- Pixel art.
+- Custom SVG artwork.
+- Canvas-rendered scenes.
+- Carefully selected existing assets.
+- Optimized images.
+- Original visual elements.
+- Appropriate application-specific assets.
+
+The result should feel curated.
+
+## Pixel art
+
+The project already has pixel portrait and procedural scene systems.
+
+Evaluate whether pixel art should become a stronger component of the visual identity.
+
+If appropriate, use it in:
+- Character portraits.
+- Environmental objects.
+- Background scenes.
+- Small animations.
+- Illustrative moments.
+- Video content.
+- Game-world details.
+
+Do not apply pixel art to every single element.
+
+Avoid inconsistent pixel scales.
+
+Avoid mixing low-resolution pixel art with random high-resolution illustrations without a coherent compositional strategy.
+
+## Image optimization
+
+Review image assets.
+
+Remove unused assets only after verifying that they are genuinely unused.
+
+Optimize large images where appropriate.
+
+Use appropriate formats and dimensions.
+
+Avoid unnecessarily loading large images into every screen.
+
+Avoid loading assets that are not required for the current experience.
+
+Do not break asset paths or deployment.
+
+The existing project has several megabytes of images and some potentially unused assets. Investigate the actual current state and address meaningful asset inefficiencies.
+
+---
+
+# 12. MAKE CHARACTERS FEEL ALIVE
+
+Characters are important for the game's personality.
+
+The audit identified that character portraits have some state capabilities, including blinking and mouth states, but these are not fully used in all contexts.
+
+Review the character presentation system.
+
+Improve it where appropriate.
+
+Characters should feel more alive through:
+- Contextual expressions.
+- Appropriate reactions.
+- Small animation.
+- Natural dialogue timing.
+- State changes.
+- Idle behavior.
+- Subtle movement.
+- Reactions to player actions.
+
+## Character animation
+
+Use the existing pixel portrait system as a foundation.
+
+Do not introduce an entirely new character-rendering engine without a compelling reason.
+
+If animation is improved, ensure:
+- Animation is not distracting.
+- Expressions match dialogue.
+- Animation lifecycle is controlled.
+- No unnecessary React re-rendering occurs.
+- Reduced motion is respected.
+- Portraits remain visually consistent.
+- Character identity is preserved.
+
+## Character diversity
+
+If the existing character content and portraits allow it, maintain diversity in appearance, personality, age presentation, style, and communication.
+
+Do not introduce stereotypes.
+
+Do not make every character look or sound identical.
+
+Do not create excessive new characters in this prompt.
+
+Focus on improving the presentation of existing characters.
+
+---
+
+# 13. RECONSTRUCT TRANSITIONS AND ANIMATION
+
+The existing project uses Motion, but its use has historically been limited and repetitive.
+
+Improve motion design substantially.
+
+Animation should communicate:
+- Opening.
+- Closing.
+- Focus.
+- Movement.
+- Discovery.
+- Progression.
+- Transitions.
+- Interaction.
+- State change.
+- Environment.
+
+The game should feel responsive.
+
+## Animation principles
+
+Use:
+- Natural timing.
+- Appropriate easing.
+- Smooth motion.
+- Purposeful transitions.
+- Small environmental movement.
+- Appropriate feedback.
+- Visual hierarchy.
+- Consistent motion behavior.
+
+Avoid:
+- Excessive bouncing.
+- Constant movement.
+- Animating every component.
+- Unnecessary zooms.
+- Excessive blur.
+- Large transitions for small actions.
+- Repetitive generic fade-ins.
+- Animations that delay player interaction.
+- Motion that reduces readability.
+- Animations that cause performance problems.
+
+## Windows and application transitions
+
+Opening and closing applications should feel satisfying.
+
+The transition should reflect the application's role and the environment.
+
+Do not use the same generic animation for every action if it makes the game feel repetitive.
+
+However, consistency is still important.
+
+Create a coherent animation language.
+
+## Physical-digital transitions
+
+Where appropriate, connect the physical environment and digital experience.
+
+Examples include:
+- Moving toward the monitor.
+- Opening a phone.
+- Switching between desk and computer.
+- Focusing on a device.
+- Returning to the physical environment.
+
+Use these transitions sparingly and intelligently.
+
+Do not make the player wait through cinematic movement every time they open a window.
+
+The game should remain fast to play.
+
+---
+
+# 14. USE CANVAS AND EXISTING TECHNOLOGIES MORE EFFECTIVELY
+
+The project already contains Canvas 2D rendering.
+
+The audit identified that Canvas is used for some elements but is underutilized across the game.
+
+Review the existing Canvas architecture.
+
+Use Canvas where it provides meaningful benefits for:
+- Environment rendering.
+- Visual effects.
+- Procedural scenes.
+- Pixel art.
+- Interactive elements.
+- Background animation.
+- Particle systems.
+- Visual investigation tools.
+- Performance-sensitive rendering.
+
+Do not move all UI to Canvas.
+
+DOM-based UI remains appropriate for:
+- Text.
+- Forms.
+- Buttons.
+- Accessible navigation.
+- Application interfaces.
+- Dialogues.
+- Evidence content.
+- Interactive controls.
+
+Use the right technology for the right task.
+
+## Canvas quality
+
+If new Canvas rendering is implemented:
+- Ensure high-DPI support.
+- Handle resizing.
+- Avoid unnecessary redraws.
+- Avoid excessive particle counts.
+- Use deterministic behavior where needed.
+- Clean up resources.
+- Avoid memory leaks.
+- Maintain performance.
+- Support reduced motion.
+- Ensure important information is not rendered exclusively into an inaccessible canvas.
+
+Do not create a giant monolithic Canvas component.
+
+Keep rendering systems modular.
+
+## WebGL
+
+WebGL is not currently a core requirement.
+
+Do not introduce WebGL merely to make the game appear technically advanced.
+
+If an existing or newly implemented effect can be achieved with Canvas or CSS efficiently, prefer the simpler solution.
+
+Do not introduce heavy dependencies or complex shaders without a meaningful benefit.
+
+---
+
+# 15. IMPROVE AUDIO-VISUAL INTEGRATION
+
+The game has an existing procedural Web Audio sound engine.
+
+Review the sound engine and its integration with the game.
+
+Improve audio feedback where it contributes meaningfully to the visual experience.
+
+Potential improvements:
+- Environment ambience.
+- Device sounds.
+- Application opening and closing.
+- Notification sounds.
+- Discovery sounds.
+- Evidence confirmation.
+- Character reactions.
+- Transitions.
+- Different environments.
+- Appropriate stereo placement where supported.
+
+Do not create a constant stream of sounds.
+
+Do not make every interaction produce an audio cue.
+
+Avoid repetitive sounds.
+
+Avoid excessive ambient audio.
+
+Avoid harsh frequencies.
+
+Avoid making the game uncomfortable to play for extended periods.
+
+Audio must respect the player's settings.
+
+Use existing systems.
+
+Do not add external sound libraries.
+
+Do not create audio assets that cannot be controlled or disabled.
+
+The sound should contribute to the game's personality.
+
+---
+
+# 16. IMPROVE VISUAL VARIETY THROUGH GAMEPLAY CONTEXT
+
+The visual identity should not be static.
+
+The environment and applications should reflect the current situation.
+
+Where appropriate, visuals may respond to:
+- The current mode.
+- The current application.
+- The current case.
+- Player interaction.
+- Time or environmental state.
+- Progress.
+- Discovery.
+- Character activity.
+- Events.
+
+Do not introduce excessive dynamic behavior.
+
+Do not create visual effects merely because the game state changes.
+
+Use visual feedback where it helps communicate something or adds meaningful personality.
+
+## Contextual environments
+
+A case may have a different atmosphere or presentation depending on its narrative.
+
+The player may interact with different digital environments.
+
+These should feel appropriately differentiated without creating an entirely separate game engine for every case.
+
+Use reusable visual systems where appropriate.
+
+Use case-specific composition when it matters.
+
+Avoid one universal template for all cases.
+
+---
+
+# 17. REVISIT THE MENU AND TITLE PRESENTATION
+
+Prompt 06 may already have changed the opening, menu, and title experience.
+
+Review the actual implementation resulting from that work.
+
+Do not overwrite it blindly.
+
+Evaluate the visual quality of:
+- Title.
+- Main menu.
+- New game.
+- Continue.
+- Free Roam entry.
+- Case selection.
+- Settings.
+- Credits.
+- Tutorial access.
+- Opening replay.
+
+Improve these elements as part of the broader visual identity.
+
+The menu should feel like the entrance to a game.
+
+It should not look like an administrative portal.
+
+Avoid excessive menu cards.
+
+Avoid generic AI-generated hero layouts.
+
+Avoid unnecessarily large explanatory text.
+
+Avoid decorative elements that compete with the title.
+
+The title and menu should establish a recognizable identity.
+
+Preserve all functional menu actions.
+
+Ensure the new visual system remains consistent with the opening sequence from Prompt 06.
+
+---
+
+# 18. REDUCE VISUAL CLUTTER
+
+Conduct a thorough visual clutter review across the actual game.
+
+Look for:
+- Too many panels.
+- Too many windows.
+- Too many borders.
+- Too many badges.
+- Too many icons.
+- Too much text.
+- Excessive metadata.
+- Excessive status labels.
+- Repeated toolbars.
+- Unnecessary overlays.
+- Excessive shadows.
+- Excessive gradients.
+- Unnecessary blur.
+- Overlapping notifications.
+- Too many decorative elements.
+- Conflicting visual hierarchies.
+
+Remove unnecessary clutter.
+
+Do not confuse minimalism with empty screens.
+
+The game should be visually rich where appropriate and clean where necessary.
+
+Create purposeful compositions.
+
+Do not leave large empty spaces simply because the design uses minimalism.
+
+Do not overcrowd the game simply because it needs personality.
+
+---
+
+# 19. RESPONSIVE PRESENTATION
+
+The game is desktop-first.
+
+Do not compromise the desktop experience in favor of mobile.
+
+However, ensure the visual reconstruction works across supported screen sizes.
+
+Review:
+- Desktop.
+- Laptop.
+- Smaller desktop viewports.
+- Tablet.
+- Mobile.
+
+Important elements must not:
+- Become clipped.
+- Overlap.
+- Become inaccessible.
+- Require impossible dragging.
+- Become too small.
+- Become excessively tall.
+- Break navigation.
+- Hide controls.
+- Require hover on touch devices.
+- Prevent the player from accessing windows.
+- Make the phone unusable.
+
+Adapt layouts appropriately.
+
+Do not simply scale the desktop down to mobile.
+
+Where appropriate, reorganize the presentation.
+
+Keep mobile support practical and functional.
+
+---
+
+# 20. PERFORMANCE AND RENDERING QUALITY
+
+This task involves visual reconstruction, so performance must be considered.
+
+The audit identified potential performance concerns:
+
+- Large Zustand store.
+- High-frequency state updates.
+- Window dragging causing frequent state changes.
+- Office scene pointer movement triggering excessive renders.
+- Periodic world state updates.
+- Synchronous persistence.
+- Large image assets.
+- Duplicate desktop logic.
+- Multiple rendering systems.
+
+Review these problems in the context of the work you implement.
+
+Do not create new rendering bottlenecks.
+
+## Window dragging
+
+Avoid unnecessary React or Zustand updates at every pointer movement.
+
+Use local state, refs, Motion values, or other appropriate techniques.
+
+Synchronize final window geometry when necessary.
+
+Ensure drag interactions remain smooth.
+
+## Environment rendering
+
+Avoid unnecessary redraws.
+
+Do not render large numbers of particles continuously when the scene is inactive.
+
+Use sensible rendering lifecycle management.
+
+Pause or reduce activity when appropriate.
+
+## Asset loading
+
+Avoid unnecessary image loading.
+
+Optimize large assets.
+
+Use appropriate asset sizes.
+
+Prevent loading assets that are not needed.
+
+## Animation
+
+Avoid excessive simultaneous animation.
+
+Ensure animation loops are cleaned up.
+
+Ensure event listeners are removed.
+
+Ensure audio resources are properly managed.
+
+## Persistence
+
+Do not introduce new synchronous persistence bottlenecks.
+
+If visual state is persisted, use an appropriate strategy.
+
+Do not persist temporary animation state unnecessarily.
+
+---
+
+# 21. DO NOT BREAK THE EXISTING GAME
+
+The current game contains a large amount of functionality.
+
+Preserve it.
+
+The visual reconstruction must not destroy the underlying systems.
+
+Verify the integration of:
+
+- 12 existing cases.
+- Case engine.
+- Evidence engine.
+- Evidence verification.
+- Notebook.
+- Phone.
+- Phone contacts.
+- Phone tasks.
+- Free Roam.
+- Workbench.
+- Desktop windows.
+- Browser.
+- Simulated websites.
+- Social applications.
+- Shopping applications.
+- Video application.
+- Reports.
+- Achievements.
+- Notifications.
+- Tutorial.
+- Opening sequence.
+- Language switching.
+- PT-BR.
+- EN.
+- Save system.
+- Resume.
+- Progression.
+- Audio settings.
+- Accessibility.
+- Keyboard navigation.
+
+Do not remove functionality because it is difficult to adapt to the new visual architecture.
+
+Do not create visual-only fake interactions.
+
+Do not introduce dummy applications.
+
+Do not create nonfunctional buttons.
+
+Do not break existing case logic.
+
+Do not break localization.
+
+Do not break persistence.
+
+---
+
+# 22. ARCHITECTURAL QUALITY
+
+The previous audit identified duplicated desktop architecture.
+
+Inspect whether Prompt 06 or current project work already addressed this.
+
+If duplicated architecture remains and directly obstructs the visual reconstruction, consolidate it as part of this task.
+
+Avoid maintaining two independent implementations of the same workstation behavior.
+
+Create shared components and systems where they are genuinely useful.
+
+However, do not create an excessive component abstraction layer.
+
+Do not turn every small visual element into a configurable framework.
+
+Do not build a generic design system for the sake of building a design system.
+
+Do not overengineer.
+
+Prefer architecture that:
+- Makes the game easier to maintain.
+- Makes application differentiation possible.
+- Supports the visual identity.
+- Reduces duplication.
+- Improves performance.
+- Preserves existing behavior.
+- Makes future development easier.
+
+Use the current project's technology stack.
+
+Do not introduce new frameworks.
+
+Do not replace the entire project with a new application.
+
+Do not rewrite the game from scratch.
+
+---
+
+# 23. VISUAL INSPECTION IS MANDATORY
+
+This task cannot be considered complete through code inspection alone.
+
+If the environment supports running the game, start the application and visually inspect the actual result.
+
+Evaluate the visual reconstruction in context.
+
+Inspect the actual:
+- Opening.
+- Menu.
+- Free Roam.
+- Workstation.
+- Desktop.
+- Window interactions.
+- Browser.
+- Simulated websites.
+- Phone.
+- Notebook.
+- Investigation tools.
+- Character interactions.
+- Case environments.
+- Transitions.
+
+Look for:
+- Broken layouts.
+- Generic visual patterns.
+- Inconsistent spacing.
+- Poor composition.
+- Unintended clipping.
+- Overlapping windows.
+- Missing assets.
+- Broken animations.
+- Incorrect scaling.
+- Inconsistent typography.
+- Excessive clutter.
+- Performance issues.
+- Visual regressions.
+
+If the result still looks like a generic AI-generated application, continue improving it.
+
+Do not stop after the first successful build.
+
+The visual quality of the actual running game is the objective.
+
+---
+
+# 24. IMPLEMENTATION PRIORITIES
+
+Use the following priority order to guide your work.
+
+## PRIORITY 1 — Cohesive visual identity
+
+Create a recognizable visual language.
+
+Eliminate generic AI-generated UI patterns.
+
+Establish appropriate typography, color, composition, spacing, application identities, and visual hierarchy.
+
+## PRIORITY 2 — Persistent, coherent game world
+
+Reconstruct the relationship between the physical environment, workstation, Free Roam, desktop, phone, and active investigation.
+
+Make the environment feel like a coherent place.
+
+## PRIORITY 3 — Workstation and desktop reconstruction
+
+Improve and consolidate desktop/window architecture.
+
+Make window management smooth and reliable.
+
+Ensure the desktop feels like part of the game, not a generic web application.
+
+## PRIORITY 4 — Application differentiation
+
+Make digital applications visually distinct and functionally authentic.
+
+Reconstruct the browser and simulated websites.
+
+Reduce repeated layouts.
+
+## PRIORITY 5 — Visual assets and characters
+
+Replace generic illustrations where necessary.
+
+Improve asset strategy.
+
+Use existing pixel art and rendering systems more effectively.
+
+Improve character presentation.
+
+## PRIORITY 6 — Motion, audio, and atmosphere
+
+Improve animation, transitions, environmental life, and sound integration.
+
+Ensure all effects are purposeful and performant.
+
+## PRIORITY 7 — Responsive and technical quality
+
+Ensure the reconstruction is usable across supported screen sizes.
+
+Preserve functionality.
+
+Optimize rendering.
+
+Remove unnecessary assets and implementation duplication where appropriate.
+
+These priorities are not permission to stop after Priority 1.
+
+This is a comprehensive visual reconstruction task. Work through the priorities within the available development environment and implement as much of the coherent scope as possible.
+
+---
+
+# 25. IMPLEMENTATION CONSTRAINTS
+
+Do not:
+- Change the game's name.
+- Remove existing cases.
+- Invent new case outcomes.
+- Break the case engine.
+- Break evidence verification.
+- Break the notebook.
+- Break the phone.
+- Break the save system.
+- Break localization.
+- Remove gameplay features.
+- Replace the game with a new project.
+- Introduce backend infrastructure.
+- Introduce runtime AI.
+- Introduce external APIs.
+- Introduce unnecessary dependencies.
+- Copy commercial applications' exact designs.
+- Add placeholder artwork and call it complete.
+- Add generic dashboard cards and call it a visual overhaul.
+- Add unnecessary animations.
+- Add excessive decorative effects.
+- Build an enormous new environment that is impossible to maintain.
+- Create a large disconnected prototype.
+- Implement buttons that do nothing.
+- Leave dead code from replaced systems.
+- Report features that were not implemented.
+
+Use creative freedom within the existing project and the game's identity.
+
+Make decisions.
+
+Implement them.
+
+---
+
+# 26. DEFINITION OF DONE
+
+The work should be considered complete only when the following requirements have been addressed and validated where possible.
+
+## Art direction
+- [ ] The game has a substantially more recognizable visual identity.
+- [ ] The visual direction is cohesive.
+- [ ] The game does not look like a generic SaaS dashboard.
+- [ ] The game does not rely on generic AI-generated UI patterns.
+- [ ] Typography is coherent.
+- [ ] Visual hierarchy is improved.
+- [ ] Application identities are differentiated.
+- [ ] Visual clutter is reduced.
+- [ ] The game's personality is recognizable.
+
+## Environment
+- [ ] The game world has a coherent environmental presentation.
+- [ ] The environment is appropriately integrated into gameplay.
+- [ ] Free Roam is substantially improved.
+- [ ] The workstation is more immersive.
+- [ ] The physical and digital layers feel connected.
+- [ ] Environmental details are purposeful.
+- [ ] The environment is not simply a wallpaper.
+
+## Desktop
+- [ ] Desktop architecture is reviewed.
+- [ ] Duplicate implementations are consolidated where necessary.
+- [ ] Window interactions are smooth.
+- [ ] Window management is reliable.
+- [ ] Windows remain accessible.
+- [ ] The desktop feels like part of the game.
+- [ ] Window management does not create obvious performance problems.
+
+## Applications
+- [ ] Applications have distinct visual identities.
+- [ ] Browser presentation is improved.
+- [ ] Websites have varied layouts.
+- [ ] Digital environments feel believable.
+- [ ] Applications remain functional.
+- [ ] Case interactions remain intact.
+- [ ] The visual design supports investigation.
+
+## Phone
+- [ ] The phone feels like a device.
+- [ ] Phone presentation is improved.
+- [ ] Phone applications are differentiated.
+- [ ] Existing phone systems remain functional.
+- [ ] Case integrations remain intact.
+
+## Assets and characters
+- [ ] Generic illustrations are reviewed and replaced where appropriate.
+- [ ] Existing assets are used intentionally.
+- [ ] Asset optimization is addressed.
+- [ ] Pixel art is used consistently where applicable.
+- [ ] Characters have improved presentation.
+- [ ] Character animation remains appropriate.
+
+## Motion and audio
+- [ ] Transitions are improved.
+- [ ] Motion is purposeful.
+- [ ] Interactions are satisfying.
+- [ ] Animation is not excessive.
+- [ ] Audio integration is improved where appropriate.
+- [ ] Sound settings remain functional.
+- [ ] Reduced-motion behavior is respected.
+
+## Responsive behavior
+- [ ] Desktop is visually and functionally stable.
+- [ ] Laptop-sized viewports are supported.
+- [ ] Smaller viewports are reviewed.
+- [ ] Mobile is usable.
+- [ ] No major clipping or inaccessible controls.
+
+## Integration
+- [ ] Existing game systems remain functional.
+- [ ] All 12 cases remain.
+- [ ] The opening from Prompt 06 remains intact.
+- [ ] PT-BR and EN remain supported.
+- [ ] Saves and progression remain functional.
+- [ ] No disconnected prototypes remain.
+
+---
+
+# 27. VALIDATION
+
+Execute appropriate checks.
+
+At minimum, where available:
+
+- Production build.
+- TypeScript validation.
+- Existing test suite.
+- Runtime testing.
+- Visual inspection.
+- Desktop testing.
+- Mobile viewport testing.
+- Opening sequence.
+- Main menu.
+- Free Roam.
+- Workstation.
+- Desktop/window management.
+- Browser.
+- At least two different simulated application types.
+- Phone.
+- Notebook.
+- Case investigation.
+- Evidence inspection.
+- Evidence verification.
+- Case completion.
+- Report.
+- Save and resume.
+- PT-BR.
+- EN.
+
+Test the actual application.
+
+Do not report visual inspection if the game was not run.
+
+Do not report tests as successful if they were not executed.
+
+If some requirements cannot be verified, explicitly state why.
+
+Fix the bugs caused by your changes before concluding.
+
+---
+
+# 28. FINAL REPORT
+
+Provide a factual implementation report containing:
+
+### 1. Art Direction
+Describe the new visual identity and the design decisions made.
+
+### 2. Environment and Free Roam
+Explain the environment reconstruction, persistence, interaction, and improvements to Free Roam.
+
+### 3. Workstation and Desktop
+Describe the desktop/window architecture, window management, integration, and performance improvements.
+
+### 4. Digital Applications
+List the applications that received significant visual or functional improvements and explain their new identities.
+
+### 5. Browser and Simulated Websites
+Describe the browser reconstruction and how websites are now differentiated.
+
+### 6. Phone
+Explain improvements to the phone and its applications.
+
+### 7. Assets and Characters
+Describe the new asset strategy, replaced illustrations, optimized assets, and character improvements.
+
+### 8. Motion and Audio
+Describe the new animation, transition, environmental, and sound behavior.
+
+### 9. Files Changed
+List the important modified, created, and removed files.
+
+### 10. Validation
+Report exactly what was tested and what passed or failed.
+
+### 11. Remaining Issues
+List any unfinished items, limitations, regressions, or work intentionally deferred to Prompt 08.
+
+Be honest and specific.
+
+---
+
+# FINAL CREATIVE DIRECTIVE
+
+You have significant creative freedom.
+
+Do not let the existing generic appearance dictate what the game must look like.
+
+Use the existing technology, assets, architecture, and systems as a foundation—not as a creative limitation.
+
+Think like an indie game designer, visual artist, frontend engineer, interaction designer, technical artist, and game developer working together.
+
+The result must be more than a prettier interface.
+
+It must feel like a different level of game design and presentation.
+
+Make Você Clicaria? feel like a world players want to enter, explore, interact with, and return to.
+
+Inspect the actual project.
+
+Make the necessary decisions.
+
+Implement the reconstruction directly.
+
+**Do not stop at an analysis. Build the actual experience.**

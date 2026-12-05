@@ -1,0 +1,1022 @@
+# VOCÊ CLICARÁ? — COMPREHENSIVE VISUAL AUDIT, ART DIRECTION & CREATIVE GAME ANALYSIS
+
+## IMPORTANT: ANALYSIS ONLY — DO NOT MODIFY THE PROJECT
+
+I want you to perform a comprehensive, honest, deeply analytical audit of the CURRENT version of my game, **Você Clicaria?**
+
+The project has already evolved considerably. It contains an existing game environment, interface, applications, gameplay systems, characters, narrative elements, visual assets, settings, and other features.
+
+I do not want to restart the project.
+
+I do not want you to implement anything during this task.
+
+Do not modify, create, delete, rename, refactor, or overwrite any files.
+
+Do not begin redesigning the game.
+
+Your current task is to inspect the existing project, understand what has already been built, evaluate it critically, identify its strengths and weaknesses, and produce a detailed report that will be used to plan a final visual and artistic overhaul.
+
+I will use your report together with an external design review to determine the final direction and prepare a separate implementation prompt.
+
+---
+
+# 1. UNDERSTAND THE CURRENT PROJECT FIRST
+
+Before offering recommendations, investigate the actual project.
+
+Inspect:
+
+- Project structure
+- Main application entry points
+- Main menu
+- Desktop environment
+- Game environment
+- Browser
+- All existing applications
+- Application icons
+- Character system
+- Character portraits
+- Wallpapers
+- Backgrounds
+- Existing pixel-art assets
+- Video platform
+- Video content and thumbnails
+- Case/investigation system
+- Case interfaces
+- Dialogues
+- Notifications
+- Animations
+- Audio systems
+- Settings
+- Localization
+- Player profile
+- Developer profile
+- Save and progression systems
+- Achievements
+- Free exploration
+- Random or timed events
+- Navigation
+- Responsive behavior
+- Existing accessibility implementations
+- Current design system
+- Typography and fonts
+- CSS structure
+- Component architecture
+- Asset management
+
+Use the actual source code, components, assets, and running application whenever possible.
+
+If preview functionality is available, inspect the actual game visually. Do not base your assessment exclusively on source code.
+
+Determine what is already functional, what is partially functional, what is merely visual, and what is missing.
+
+Do not claim to have tested, opened, inspected, or verified anything you did not actually inspect.
+
+---
+
+# 2. THE CENTRAL OBJECTIVE: ELIMINATE THE GENERIC AI-GENERATED LOOK
+
+The project has reached a point where it is functional and enjoyable, but certain parts still look like a typical AI-generated application or Google AI Studio prototype.
+
+This is the most important problem to solve.
+
+I want this game to look like a deliberately designed, original, professionally art-directed indie game.
+
+It must stop looking like a collection of generic components assembled by an AI.
+
+Analyze the project specifically for:
+
+- Generic AI-style layouts
+- Generic application templates
+- Repetitive card layouts
+- Unnecessary rounded containers
+- Overuse of borders
+- Excessive shadows
+- Generic icons
+- Inconsistent icon styles
+- Emoji used as substitutes for actual interface icons
+- Default fonts
+- Fonts that were supposed to change but were not changed
+- Typography that looks artificial, generic, or poorly selected
+- Inconsistent spacing
+- Poor hierarchy
+- Excessive empty space
+- Overcrowded areas
+- Unnecessary visual elements
+- Inconsistent component sizes
+- Repetitive visual patterns
+- Excessive glow
+- Unnecessary neon
+- Gradients used without a clear purpose
+- Animations that feel generic or mechanical
+- Transitions that lack personality
+- Characters that look like generic AI illustrations
+- Stick figures or generic vector characters
+- Assets that lack a consistent artistic identity
+- Interfaces that look like dashboards rather than actual applications
+- Environments that lack atmosphere
+- Areas that look unfinished
+- Any visual element that makes the game feel like a template rather than a real game
+
+Be specific.
+
+Identify actual areas, screens, components, or implementation choices that contribute to these problems.
+
+Do not simply state "improve UI/UX."
+
+Explain what is wrong, why it looks generic, and what would make it distinctive.
+
+---
+
+# 3. DEVELOP A REAL ART DIRECTION
+
+Do not simply suggest random aesthetic improvements.
+
+Develop a coherent visual identity that can guide the entire game.
+
+Evaluate and recommend:
+
+- Overall visual identity
+- Art direction
+- Visual mood
+- Color palette
+- Contrast
+- Typography
+- Font pairings
+- UI design language
+- Desktop environment design
+- Window design
+- Application design
+- Character art
+- Pixel art usage
+- Backgrounds
+- Wallpapers
+- Animation language
+- Lighting
+- Motion
+- Sound integration
+- Visual storytelling
+
+The game's main interface may retain its predominantly monochromatic identity if it continues to be the strongest direction.
+
+However, color should be used deliberately where it improves the fictional applications, websites, content, characters, visual storytelling, feedback, and atmosphere.
+
+Do not automatically preserve every existing visual decision.
+
+Evaluate everything critically.
+
+I want the visual language to be recognizable as Você Clicaria? without relying on generic futuristic hacker aesthetics.
+
+Avoid making the game look like:
+
+- A generic cybersecurity dashboard
+- A terminal simulator
+- A hacker-themed SaaS product
+- A generic web application
+- A collection of AI-generated cards
+- A cheap retro game
+- An excessively neon cyberpunk interface
+- A random mixture of styles
+
+The result should have its own identity.
+
+---
+
+# 4. TYPOGRAPHY — INVESTIGATE THIS IN PARTICULAR
+
+Typography is one of the things I specifically want improved.
+
+Some fonts have not been changed as intended, and the project still has typography that contributes to the AI-generated appearance.
+
+Audit the actual font implementation.
+
+Identify:
+
+- Current fonts
+- Font files available in the project
+- Font loading methods
+- Font usage by component
+- Fonts that are being inherited unintentionally
+- Fonts that have not been applied correctly
+- Typography inconsistencies
+- Text hierarchy problems
+- Poorly sized text
+- Unnecessary uppercase
+- Excessive letter spacing
+- Text that looks artificial
+- Text that lacks a clear visual identity
+
+Recommend a complete typography system.
+
+Consider different font roles for:
+
+- Game titles
+- Main menu
+- Desktop UI
+- Window titles
+- Browser
+- Websites
+- Social media
+- Messaging
+- Video platform
+- Case narratives
+- Dialogues
+- Notifications
+- Small metadata
+- Technical information
+- Buttons
+- Settings
+- Character names
+
+Do not choose fonts simply because they are popular or look futuristic.
+
+Typography should feel like it belongs to a real game and its fictional operating environment.
+
+Explain exactly how the current font situation should be corrected.
+
+If you recommend new fonts, identify specific font families and explain why they fit. Prefer fonts with appropriate licensing, good language coverage, reliable loading, and reasonable performance.
+
+Determine whether the project should use one cohesive font system or different typography within fictional applications.
+
+Do not leave this section generic.
+
+---
+
+# 5. THE GAME ENVIRONMENT — MAKE IT FEEL LIKE A REAL PLACE
+
+The game is not simply an interface.
+
+The player should feel that they are inhabiting a fictional environment and interacting with a computer that exists within that environment.
+
+Analyze the existing main menu, desktop, room/environment, computer, and gameplay context.
+
+Consider:
+
+- Environmental storytelling
+- Room composition
+- Lighting
+- Shadows
+- Monitor glow
+- Depth
+- Perspective
+- Ambient movement
+- Weather
+- Time of day
+- Desktop atmosphere
+- Background details
+- Object placement
+- Interactive objects
+- Idle animations
+- Environmental sound
+- Transitions between the environment and computer
+- The visual relationship between the physical world and the simulated computer
+
+Evaluate whether the current environment could be significantly improved.
+
+Consider whether a stronger 2D, 2.5D, pixel-art, illustrated, or mixed-media approach would be more appropriate.
+
+Do not automatically recommend 3D.
+
+The objective is to achieve a distinctive, polished, immersive environment that is feasible to implement in this existing project.
+
+Identify opportunities for environmental interaction and visual storytelling that are genuinely worthwhile rather than decorative additions.
+
+---
+
+# 6. PIXEL ART — DETERMINE WHERE IT BELONGS
+
+Pixel art is an important possible artistic direction for this project.
+
+However, I do not want the entire game to be pixelated indiscriminately.
+
+Analyze where pixel art would create the strongest artistic identity and where it would make the experience worse.
+
+Evaluate separately:
+
+- Character portraits
+- Character avatars
+- NPCs
+- Video thumbnails
+- Video content
+- Animated scenes
+- Wallpapers
+- Backgrounds
+- Environmental details
+- Icons
+- Application interfaces
+- Desktop environment
+- Case illustrations
+- Narrative scenes
+- Easter eggs
+- Promotional artwork
+
+Determine whether the game would benefit from a hybrid art direction.
+
+For example:
+
+- Modern, polished computer interfaces
+- Authentic application icons
+- Pixel-art character portraits
+- Pixel-art video thumbnails and selected video content
+- Pixel-art environments and illustrations
+- Modern typography
+- Carefully animated interfaces
+
+But do not assume that this example is the final answer.
+
+Evaluate alternatives and explain the best visual combination.
+
+The pixel-art style should be intentional, cohesive, high quality, and consistent.
+
+Avoid generic, inconsistent, poorly proportioned, or AI-looking pixel art.
+
+---
+
+# 7. APPLICATION ICONS — MAKE A DESIGN DECISION
+
+I want you to critically evaluate the computer's application icon system.
+
+Should desktop icons be:
+
+- Pixel art?
+- Modern vector icons?
+- Original branded application icons?
+- A mixture?
+
+Consider the actual desktop environment, visual consistency, readability, usability, artistic identity, and the fact that the game simulates a modern computer.
+
+I suspect that making every application icon pixel art may not be the best choice.
+
+Evaluate that assumption.
+
+Recommend a cohesive icon system.
+
+Analyze the current icons and identify whether they look:
+
+- Generic
+- Inconsistent
+- Emoji-based
+- AI-generated
+- Unprofessional
+- Too similar to one another
+- Poorly scaled
+- Unrecognizable
+- Inappropriate for the fictional operating system
+
+Determine whether we should use a consistent icon design system, original icons, custom SVG artwork, or another approach.
+
+The goal is not merely to have attractive icons.
+
+The icons must help make the computer feel like a real operating system.
+
+---
+
+# 8. MAKE THE DESKTOP FEEL LIKE A REAL COMPUTER
+
+Evaluate the existing simulated desktop.
+
+I want the player to feel like they are interacting with a computer, not navigating a game menu that imitates a computer.
+
+Analyze:
+
+- Desktop composition
+- Wallpaper
+- Application icons
+- Dock/taskbar
+- Window management
+- Window dragging
+- Window resizing
+- Focus
+- Minimize and maximize
+- Window stacking
+- Notifications
+- System clock
+- Settings
+- File explorer
+- Cursor behavior
+- Context menus
+- Desktop interactions
+- Idle state
+- Transition behavior
+- Responsiveness
+
+Determine what is currently convincing and what is not.
+
+Identify opportunities to improve the authenticity and personality of the desktop without turning the project into a complete operating-system simulator.
+
+Recommend which features are essential, which are optional, and which would be unnecessary scope.
+
+---
+
+# 9. BROWSER AND FICTIONAL INTERNET
+
+Inspect the existing browser in detail.
+
+The browser should feel like a real graphical browser.
+
+Evaluate:
+
+- Tabs
+- Address bar
+- Search
+- Navigation
+- Back
+- Forward
+- Refresh
+- Home
+- Bookmarks
+- History
+- Loading states
+- Website navigation
+- Website layouts
+- Search results
+- Website identity
+- Typography
+- Images
+- Responsiveness
+- Window behavior
+
+Identify any remaining elements that look like terminals, command prompts, generic interfaces, or placeholders.
+
+The fictional internet should feel like a living ecosystem.
+
+Websites should not all look like variations of the same template.
+
+Recommend how to give websites distinctive layouts, typography, colors, navigation, content structure, and personality.
+
+---
+
+# 10. EXPAND THE FICTIONAL INTERNET — NEW APPLICATIONS AND SOCIAL NETWORKS
+
+Analyze the current application ecosystem.
+
+Determine what applications already exist, what roles they serve, and what gaps exist.
+
+I want the possibility of expanding the game with original parody applications inspired by real internet platforms.
+
+Potential inspirations include:
+
+- Reddit
+- X / Twitter
+- Twitch
+- Snapchat
+- Instagram
+- YouTube
+- Discord
+- WhatsApp
+- Gmail
+- Online marketplaces
+- Streaming services
+- Forums
+- News websites
+- Online communities
+- Dating platforms
+- Gaming communities
+- Content creator platforms
+
+Do not merely make a list of applications.
+
+For each proposed application, evaluate:
+
+1. Whether it adds meaningful gameplay.
+2. Whether it creates new investigation possibilities.
+3. Whether it supports unique narrative situations.
+4. Whether it can be reused across multiple cases.
+5. Whether it feels distinct from existing applications.
+6. Whether it is worth the implementation effort.
+
+Propose ORIGINAL fictional brands and names.
+
+Do not copy official logos, brand identities, exact layouts, copyrighted assets, or proprietary interfaces.
+
+The applications should be recognizable through their concepts without being direct clones.
+
+Avoid adding applications simply to increase the number of icons on the desktop.
+
+Prioritize quality, depth, reuse, and gameplay value.
+
+---
+
+# 11. CULTURAL CONTEXT — BRAZIL AND THE UNITED STATES
+
+The game is Brazilian and should retain its Brazilian identity.
+
+However, I want its fictional internet and case universe to include broader cultural contexts, including the United States.
+
+Evaluate opportunities to create cases, applications, websites, characters, videos, and events involving:
+
+## Brazilian internet culture
+
+- PIX-like fictional payment systems
+- Brazilian ecommerce
+- Online delivery
+- Social networks
+- Influencers
+- Memes
+- Gaming
+- Online communities
+- Digital services
+- Everyday internet usage
+- Brazilian communication patterns
+- Familiar fraud scenarios
+
+## American internet culture
+
+- Snapchat-like platforms
+- American online stores
+- Gaming and streaming communities
+- American content creators
+- College/campus contexts
+- Subscription services
+- Social media
+- American internet culture
+- International digital commerce
+- Cross-border interactions
+
+The game should not artificially force every case into a Brazilian setting.
+
+It should be able to explore different countries, cultures, platforms, characters, and contexts naturally.
+
+Recommend how to incorporate cultural variety without making the game feel fragmented or disconnected.
+
+---
+
+# 12. NEW CASES — GAMEPLAY FIRST, NOT JUST EDUCATIONAL CONTENT
+
+Inspect the existing cases and identify what makes each one unique.
+
+I want future cases to feel like actual game scenarios, not repetitive exercises.
+
+Explore possibilities involving:
+
+- Social media
+- Forums
+- Livestreams
+- Private messages
+- Ephemeral messages
+- Online stores
+- Email
+- Gaming communities
+- Content creators
+- Marketplace listings
+- Digital services
+- Fake identities
+- Realistic situations
+- Legitimate transactions
+- Ambiguous situations
+- Multi-application investigations
+- Unexpected twists
+- Characters with ongoing stories
+- Cross-case connections
+
+Potential Snapchat-inspired cases should be considered, especially situations involving temporary content, unfamiliar contacts, impersonation, disappearing messages, and social context.
+
+Potential Reddit-inspired cases could involve community discussions, advice, reputation, posts, links, comments, and conflicting claims.
+
+Potential X-inspired cases could involve viral posts, trends, fake accounts, misinformation, public claims, and external links.
+
+Potential Twitch-inspired cases could involve streamers, chats, donations, giveaways, sponsors, impersonation, or community interactions.
+
+These are examples, not mandatory case scripts.
+
+Evaluate which ideas are genuinely interesting, feasible, and appropriate.
+
+Cases must not all have the same structure, duration, difficulty, or solution.
+
+Some cases may involve fraud.
+
+Some may involve legitimate activity.
+
+Some may be ambiguous.
+
+Some may involve multiple clues across different applications.
+
+Some may focus on character or narrative.
+
+Some may reward curiosity rather than simply reaching a conclusion.
+
+Recommend a case expansion strategy, but do not implement it.
+
+---
+
+# 13. CHARACTER ART AND CONSISTENCY
+
+Inspect the existing characters and character-art pipeline.
+
+Determine:
+
+- How character portraits are created
+- How portraits are stored
+- Whether character identities are consistent
+- Whether the same character looks different across applications
+- Whether avatars are reused correctly
+- Whether character images have appropriate dimensions
+- Whether cropping and scaling are correct
+- Whether the characters have distinctive identities
+- Whether the visual style is consistent
+
+Recommend a scalable character-art system.
+
+Characters should have recognizable identities, consistent portraits, distinct personalities, and appropriate visual representation.
+
+Character design should not use appearance to imply that someone is dishonest, suspicious, trustworthy, intelligent, or dangerous.
+
+Character art should feel authored and intentional rather than randomly generated.
+
+---
+
+# 14. VIDEOS, CONTENT, AND ANIMATION
+
+Inspect the video platform and all media-related systems.
+
+Evaluate whether it feels like a real content platform rather than a collection of placeholder cards.
+
+Consider:
+
+- Home feed
+- Video thumbnails
+- Channels
+- Creator profiles
+- Titles
+- Descriptions
+- Comments
+- Search
+- Related content
+- Viewing page
+- Player controls
+- Playback
+- Visual sequences
+- Animated scenes
+- Content variety
+- Pixel art
+- Motion graphics
+- Sound
+- Loading behavior
+
+Determine whether the current content is sufficiently diverse.
+
+Identify opportunities to introduce original content such as:
+
+- Gaming videos
+- Tech demonstrations
+- Comedy
+- Vlogs
+- News
+- Tutorials
+- Music-related content
+- Fictional creators
+- Short animations
+- Pixel-art scenes
+- Videos that connect to cases
+- Videos that exist purely for world-building
+
+Analyze the animation quality across the entire game.
+
+Distinguish between:
+
+- Meaningful animation
+- Decorative animation
+- Unnecessary animation
+- Poorly timed transitions
+- Repetitive movement
+- Motion that distracts from gameplay
+
+Recommend a coherent motion-design system.
+
+Animations should feel intentional, smooth, restrained where appropriate, and expressive where the game benefits from them.
+
+---
+
+# 15. SOUND AND ATMOSPHERE
+
+Inspect the current sound implementation.
+
+Evaluate:
+
+- Ambient sound
+- Music
+- UI sounds
+- Notifications
+- Application sounds
+- Character sounds
+- Video sounds
+- Transitions
+- Sound variation
+- Volume controls
+- Mute behavior
+- Audio lifecycle
+- Performance
+- Accessibility
+
+Determine how sound could improve immersion and give the game personality.
+
+Consider original simulated dialogue sounds, ambient environments, application-specific sounds, and subtle interactive feedback.
+
+Do not copy proprietary audio from other games.
+
+Sound should not become repetitive, annoying, or intrusive.
+
+---
+
+# 16. WALLPAPERS AND PERSONALIZATION
+
+Inspect the existing wallpaper and personalization systems.
+
+Evaluate:
+
+- Wallpaper quality
+- Wallpaper variety
+- Composition
+- Pixel art
+- Aspect ratio
+- Cropping
+- Preview
+- Selection
+- Persistence
+- Custom wallpaper support
+- Visual coherence with the desktop
+
+Determine whether wallpaper customization should become a more polished feature.
+
+The player should be able to personalize their environment without compromising the overall artistic direction.
+
+---
+
+# 17. REVIEW EVERY MAJOR SCREEN AND APPLICATION
+
+Create an explicit visual audit of the major parts of the game.
+
+Do not limit the review to the main menu.
+
+Evaluate individually:
+
+- Main menu
+- Introductory sequences
+- Loading screens
+- Physical environment
+- Computer desktop
+- Browser
+- Messaging
+- Email
+- Video platform
+- Social network
+- News
+- Ecommerce
+- File explorer
+- Settings
+- Player profile
+- Developer profile
+- Case selection
+- Active investigation
+- Clue inspection
+- Decisions
+- Feedback
+- Notifications
+- Achievements
+- Wallpapers
+- Dialogues
+- Character presentation
+- Free exploration
+- Timed events
+- End-of-case screens
+
+For each area, identify:
+
+- Current quality
+- What works
+- What does not work
+- What feels generic
+- What looks unfinished
+- What should be preserved
+- What should be redesigned
+- What could be added
+- Priority
+
+Be critical but realistic.
+
+---
+
+# 18. CREATIVE FREEDOM
+
+I want you to exercise genuine creative freedom.
+
+Do not treat the existing implementation as a rigid design constraint.
+
+Do not limit yourself to the improvements explicitly mentioned in this prompt.
+
+If you identify an idea that would significantly improve the game's visual identity, immersion, artistic quality, atmosphere, usability, storytelling, or entertainment value, include it in your report.
+
+You may propose:
+
+- Entirely new art direction
+- New visual metaphors
+- Unique transitions
+- New environmental interactions
+- Better menu composition
+- Original character presentation
+- Better narrative integration
+- Unexpected details
+- Easter eggs
+- Hidden interactions
+- More immersive desktop experiences
+- New applications
+- New fictional websites
+- New cultural contexts
+- More interesting case structures
+- Better audio experiences
+- Innovative use of existing systems
+
+However, creativity must be accompanied by judgment.
+
+Explain which ideas are genuinely valuable and which are merely attractive but unnecessary.
+
+Think like an experienced indie-game creative director, art director, UI/UX designer, game designer, motion designer, and software engineer working together.
+
+Do not default to generic AI suggestions.
+
+---
+
+# 19. TECHNICAL FEASIBILITY
+
+The project already exists and must remain maintainable.
+
+When evaluating your ideas, consider:
+
+- Existing architecture
+- React
+- TypeScript
+- Vite
+- Existing dependencies
+- Performance
+- Asset sizes
+- Browser compatibility
+- Memory
+- Animation performance
+- Audio resource lifecycle
+- Accessibility
+- Reduced-motion
+- Responsive behavior
+- Local storage
+- Save compatibility
+- Build reliability
+- Deployment
+
+Do not recommend unnecessarily expensive, complicated, or technically excessive solutions.
+
+Do not assume that the project needs a new framework, a backend, a database, or a complete rewrite.
+
+Prefer improvements that can be implemented within the existing architecture.
+
+Identify technically risky ideas separately from practical, high-value improvements.
+
+---
+
+# 20. PRIORITIZE THE FINDINGS
+
+Organize your recommendations into distinct priority levels.
+
+## Priority A — Critical visual problems
+
+Things that currently make the game look generic, unfinished, inconsistent, or AI-generated and should be addressed first.
+
+## Priority B — Major artistic improvements
+
+Changes that significantly improve the game's identity, visual quality, immersion, or professional appearance.
+
+## Priority C — High-value content and experience expansions
+
+Applications, websites, cases, environments, character improvements, animations, and content that meaningfully enrich the game.
+
+## Priority D — Optional creative additions
+
+Ideas that are interesting but should not distract from the main visual overhaul.
+
+For each recommendation, explain:
+
+- The problem or opportunity
+- The recommended solution
+- Why it matters
+- Expected impact
+- Estimated complexity
+- Dependencies
+- Potential risks
+
+Use a realistic complexity scale:
+
+- Low
+- Medium
+- High
+- Very high
+
+---
+
+# 21. FINAL REPORT STRUCTURE
+
+Your response must be comprehensive and organized using the following structure:
+
+## A. Project understanding
+Describe the game you actually inspected, its current architecture, systems, identity, and overall experience.
+
+## B. Current visual assessment
+Evaluate the current visual quality objectively.
+
+## C. AI-generated aesthetic problems
+Identify concrete issues that make the game resemble an AI-generated application or prototype.
+
+## D. Typography audit
+Describe current font implementation, problems, and proposed typography direction.
+
+## E. Art direction proposal
+Present your recommended cohesive visual identity for the entire game.
+
+## F. Pixel art strategy
+Explain where pixel art should be used, where it should not, and how a hybrid art direction should work.
+
+## G. Icon strategy
+Recommend the best icon system for the desktop and fictional applications.
+
+## H. Environment and desktop redesign
+Propose improvements to the physical environment, computer desktop, atmosphere, interaction, and immersion.
+
+## I. Browser and fictional internet
+Evaluate the browser and propose a stronger fictional internet experience.
+
+## J. Application ecosystem
+Inventory existing applications and recommend additions or improvements, including fictional brands inspired by familiar services.
+
+## K. Social network expansion
+Explore Reddit-like, X-like, Twitch-like, Snapchat-like, and other possibilities, with original identities and gameplay value.
+
+## L. Cultural expansion
+Evaluate how to incorporate Brazilian and American internet culture naturally.
+
+## M. Case expansion
+Propose diverse, original case ideas and explain how to avoid repetitive gameplay.
+
+## N. Character and visual asset system
+Evaluate the existing system and propose a consistent, scalable artistic approach.
+
+## O. Video and media experience
+Evaluate the content platform, media, thumbnails, video presentation, animation, and audio.
+
+## P. Animation and motion design
+Propose a coherent animation language and explain which animations should be preserved, improved, removed, or introduced.
+
+## Q. Sound and atmosphere
+Evaluate the current sound system and recommend improvements.
+
+## R. Wallpaper and personalization
+Evaluate desktop customization and recommend improvements.
+
+## S. Screen-by-screen audit
+Provide a detailed review of all major screens and applications.
+
+## T. Creative opportunities
+Present original ideas that were not explicitly mentioned in this prompt but could substantially improve the game.
+
+## U. Technical feasibility
+Evaluate implementation complexity, performance, architecture, risks, and maintainability.
+
+## V. Prioritized improvement roadmap
+Create an organized roadmap of the visual overhaul and experience improvements, ordered by impact and sensible dependencies.
+
+## W. Final creative vision
+Describe what the finished version of Você Clicará? should look and feel like.
+
+This final section should be a clear and compelling description of the target experience.
+
+---
+
+# 22. IMPORTANT FINAL INSTRUCTIONS
+
+This is an analysis task only.
+
+DO NOT IMPLEMENT ANYTHING.
+
+DO NOT MODIFY THE CODE.
+
+DO NOT CREATE OR DELETE FILES.
+
+DO NOT REWRITE THE GAME.
+
+DO NOT START A REDESIGN.
+
+DO NOT GENERATE AN IMPLEMENTATION.
+
+Do not give me a superficial response.
+
+Do not merely summarize this prompt.
+
+Investigate the actual current project and produce a detailed, specific, critical, honest, technically informed, and creatively ambitious report.
+
+The report must be based on the actual project.
+
+If you cannot inspect certain areas, explicitly identify those limitations.
+
+I want to use your analysis as the foundation for a separate final implementation prompt.
+
+Think deeply. Be critical. Be original. Be ambitious.
+
+The goal is not to make Você Clicará? look like a better AI-generated project.
+
+The goal is to make it look and feel like a genuinely original, carefully art-directed, immersive indie game that has its own identity.

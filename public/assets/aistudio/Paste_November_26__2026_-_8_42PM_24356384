@@ -1,0 +1,1778 @@
+# VOCÊ CLICARIA?
+## MASTER VISUAL & EXPERIENCE REFINEMENT
+### ARTISTIC OVERHAUL · PIXEL ART CHARACTERS · AUTHENTIC DESKTOP · CUSTOMIZATION · AUDIO AMBIENCE · PORTUGUESE & ENGLISH
+
+---
+
+# 0. CRITICAL EXECUTION INSTRUCTIONS
+
+You are working on the existing **Você Clicaria?** game project.
+
+This project has already gone through several development iterations. Previous work has introduced player identity, free-roam computer access, fictional digital applications, a video-sharing platform, a developer profile, a Pix support feature, session events, narrative improvements, and other systems.
+
+This task is a new refinement and expansion of the existing project.
+
+**Do not restart the project. Do not create a new game. Do not discard previous work.**
+
+Your responsibility is to improve the actual quality of the game, especially its visual identity, art direction, fictional computer environment, characters, media content, audio atmosphere, personalization, and internationalization.
+
+The current game has areas that still feel like generic AI-generated web interfaces. Some character representations look like stick figures or generic vector illustrations. Some applications do not feel like authentic computer software. The browser may feel like a black terminal rather than a browser. Some visual components lack a distinct identity, and parts of the game may not feel sufficiently alive.
+
+These problems must be addressed through real implementation.
+
+## Execution requirements
+
+1. Inspect the current codebase and game.
+2. Run the existing project.
+3. Identify the visual and experiential weaknesses.
+4. Identify existing reusable systems.
+5. Preserve all functional gameplay.
+6. Plan the refactoring internally.
+7. Directly implement the changes.
+8. Generate, create, or integrate assets where possible.
+9. Improve the actual visual output.
+10. Implement the requested features.
+11. Test the interactions.
+12. Run the production build.
+13. Correct errors and regressions.
+
+Do not return only an analysis.
+
+Do not return only a design proposal.
+
+Do not create mockups disconnected from the real game.
+
+Do not ask the developer to implement the features manually.
+
+Use your available capabilities to modify, preview, generate, test, and refine the actual project.
+
+You have substantial creative autonomy.
+
+The goal is to deliver a significantly more polished and memorable game.
+
+---
+
+# 1. THE CORE PROBLEM — THE GAME MUST STOP LOOKING AI-GENERATED
+
+The game must no longer have the visual characteristics of a generic AI-generated frontend.
+
+Avoid the visual patterns frequently associated with AI-generated interfaces:
+
+- Generic vector characters.
+- Stick-figure characters.
+- Abstract human silhouettes used as substitutes for actual character design.
+- Repetitive rounded cards.
+- Generic black terminal interfaces used for every application.
+- Excessive glowing effects.
+- Random neon colors.
+- Unnecessary gradients.
+- Futuristic fonts without a purpose.
+- Repetitive layouts.
+- Generic icon sets used without a visual system.
+- Placeholder illustrations.
+- Empty application screens.
+- Fake interactions.
+- Generic dashboards.
+- Excessive visual noise.
+- Inconsistent spacing.
+- Unnatural content.
+- Interfaces that all look like they came from the same template.
+
+The game needs art direction.
+
+Every environment should have a reason for looking the way it looks.
+
+Every application should have an identity.
+
+Every character should feel like an individual.
+
+Every animation should serve the experience.
+
+Every visual asset should be selected or created intentionally.
+
+---
+
+# 2. ESTABLISH A COHESIVE ART DIRECTION
+
+Perform a comprehensive visual audit.
+
+Determine how the current game's:
+
+- Main menu.
+- Desktop.
+- Browser.
+- Applications.
+- Video platform.
+- Characters.
+- Videos.
+- Thumbnails.
+- Investigation scenes.
+- Case interfaces.
+- Dialogues.
+- Notifications.
+- Developer profile.
+- Backgrounds.
+- Wallpapers.
+- Icons.
+- Loading screens.
+
+currently look and behave.
+
+Establish a cohesive visual direction that works across the entire game.
+
+The visual language should be mature, sophisticated, memorable, and consistent.
+
+The main game UI should continue to favor:
+
+- Black.
+- White.
+- Gray.
+- Monochrome.
+- Subtle lighting.
+- Controlled contrast.
+- Purposeful color.
+
+Fictional applications may have their own color palettes, branding, typography, and design language.
+
+The game should combine the visual atmosphere of an indie game with the familiarity of real digital environments.
+
+The goal is not to make every screen monochromatic.
+
+The goal is to make the overall game coherent.
+
+---
+
+# 3. PIXEL ART — ESTABLISH A REAL CHARACTER ART SYSTEM
+
+This is a major priority.
+
+Replace generic stick figures, generic vector characters, placeholder avatars, and artificial-looking character illustrations with a coherent original pixel-art character system wherever character representation is appropriate.
+
+Pixel art should become an intentional art direction for the game world.
+
+Do not simply add pixel art randomly.
+
+Create a consistent visual language.
+
+## 3.1 Character portrait system
+
+Create original pixel-art portraits for fictional characters.
+
+Characters may appear in:
+
+- Messaging applications.
+- E-mail.
+- Social media.
+- Video channels.
+- Comments.
+- Customer support.
+- Investigation cases.
+- Contacts.
+- Notifications.
+- Profiles.
+- Websites.
+- Story scenes.
+- Other applications.
+
+Each character should have an individual portrait.
+
+Portraits must communicate personality and identity.
+
+Avoid generic silhouettes and stick figures.
+
+## 3.2 Character diversity
+
+Create a diverse collection of original fictional characters.
+
+Include meaningful variation in:
+
+- Gender presentation.
+- Age range, where appropriate.
+- Skin tones.
+- Hair.
+- Hairstyle.
+- Facial structure.
+- Clothing.
+- Accessories.
+- Personality.
+- Occupation.
+- Visual style.
+- Cultural background when appropriate to the fictional world.
+
+Examples of characters may include:
+
+- Black characters.
+- White characters.
+- Asian characters.
+- Mixed-race characters.
+- Characters with different skin tones.
+- Different genders.
+- Different ages.
+- Different styles.
+- Different clothing.
+- Different occupations.
+
+Do not create diversity as a superficial checklist.
+
+Characters should feel naturally varied and individually designed.
+
+Do not use stereotypes.
+
+Do not assume personality, occupation, intelligence, morality, criminality, trustworthiness, or behavior based on race, gender, or appearance.
+
+A character's appearance must not automatically indicate whether they are trustworthy.
+
+The game must not use racial or gender stereotypes to communicate fraud or danger.
+
+## 3.3 Character consistency
+
+The same character must look like the same person throughout the game.
+
+If a character appears in:
+
+- A messaging app.
+- A video channel.
+- A social profile.
+- A case.
+- A comment.
+- A news article.
+
+their portrait should remain consistent.
+
+Create a reusable character identity system.
+
+Characters should have stable IDs and associated visual assets.
+
+Avoid generating a new random portrait every time the same character appears.
+
+## 3.4 Portrait composition
+
+Character portraits should be suitable for their context.
+
+Use appropriate:
+
+- Crop.
+- Framing.
+- Background.
+- Lighting.
+- Pixel density.
+- Resolution.
+- Palette.
+- Facial expression.
+
+Use square portraits for avatars.
+
+Use larger portrait compositions when characters appear in narrative scenes.
+
+Use small-scale icons only when the context genuinely requires them.
+
+Do not distort images.
+
+Do not stretch sprites.
+
+Do not upscale low-resolution assets carelessly.
+
+## 3.5 Pixel-art quality
+
+Pixel art must have deliberate construction.
+
+Use:
+
+- Consistent pixel density.
+- Clean silhouettes.
+- Controlled palettes.
+- Appropriate shading.
+- Distinct facial features.
+- Carefully chosen color contrast.
+- Proper sprite proportions.
+- Consistent scale.
+- Intentional highlights and shadows.
+
+Avoid:
+
+- Random pixel filters.
+- Blurred pixel art.
+- Inconsistent pixel sizes.
+- Extremely low-resolution images that become unreadable.
+- Excessive detail at small sizes.
+- Inconsistent styles between portraits.
+
+The game should look like it uses a coherent original pixel-art asset collection.
+
+---
+
+# 4. PIXEL ART AS A WORLD-WIDE VISUAL LANGUAGE
+
+Do not restrict pixel art to profile photos.
+
+Use it in appropriate areas of the game.
+
+Potential applications:
+
+- Character portraits.
+- Video thumbnails.
+- Channel artwork.
+- Small animated scenes.
+- Fictional locations.
+- Background illustrations.
+- Desktop wallpapers.
+- Game-world illustrations.
+- Ambient animations.
+- Narrative scenes.
+- Loading-screen elements.
+- Small environmental objects.
+- Easter eggs.
+
+Pixel art can become a recognizable visual signature of Você Clicaria?.
+
+However, do not force it into every interface.
+
+Use pixel art for visual content, characters, illustrations, and selected game scenes.
+
+Use conventional modern UI design for the operating system, browser, applications, and functional controls when that is more appropriate.
+
+The contrast between modern digital interfaces and pixel-art content can create an interesting identity.
+
+---
+
+# 5. VIDEO PLATFORM — MAKE IT FEEL LIKE A REAL DIGITAL MEDIA EXPERIENCE
+
+The fictional video platform previously introduced must be significantly improved.
+
+It should not feel like a list of static cards with fake thumbnails.
+
+It should feel like a digital media platform inside the game.
+
+## 5.1 Video thumbnails
+
+Create original and varied thumbnails.
+
+Thumbnails may include:
+
+- Pixel-art scenes.
+- Pixel-art characters.
+- Game scenes.
+- Fictional locations.
+- Technology.
+- Gaming.
+- Entertainment.
+- News.
+- Tutorials.
+- Music.
+- Personal vlogs.
+- Commentary.
+
+Each thumbnail must visually match the video.
+
+Do not use the same thumbnail template for everything.
+
+Avoid generic AI-generated text on thumbnails.
+
+Avoid malformed lettering.
+
+Prefer image-based compositions that do not require excessive text.
+
+Create distinct visual content.
+
+## 5.2 Pixel-art videos
+
+Some fictional videos should be presented through pixel-art scenes.
+
+Examples:
+
+- A creator sitting in front of a computer.
+- A character exploring a city.
+- A fictional gameplay sequence.
+- A technology demonstration.
+- A short animation.
+- A humorous scene.
+- A conversation between characters.
+- A fictional news segment.
+
+Use pixel art as a way to create an actual visual experience, not merely an image displayed inside a player.
+
+## 5.3 Video playback
+
+Create an engaging video-viewing experience.
+
+When the player opens a video, the interface should transition into a viewing layout.
+
+Depending on the content, the player may see:
+
+- An animated pixel-art scene.
+- A short looping animation.
+- A sequence of scenes.
+- A static image with subtle motion.
+- Motion graphics.
+- A local video.
+- A simulated visual presentation.
+
+Use appropriate controls.
+
+Do not pretend a static image is a video.
+
+If the content is animated, ensure the animation is actually running.
+
+If the content is static, present it honestly and enhance the viewing experience through appropriate motion or audio, without fake playback controls.
+
+## 5.4 Video content variety
+
+Create videos that are distinct in content and tone.
+
+Examples:
+
+- A fictional gamer.
+- A technology enthusiast.
+- A music creator.
+- A local news commentator.
+- A tutorial creator.
+- A humorous channel.
+- A personal vlog.
+- A product review.
+- A fictional city exploration.
+- A gameplay clip.
+- A discussion about a recent world event.
+
+Avoid repetitive titles.
+
+Avoid every video being about fraud.
+
+Most videos should exist for entertainment and world-building.
+
+Only a minority should contain investigation-related information.
+
+---
+
+# 6. SIMULATED DIALOGUE AUDIO — A WORLD THAT SOUNDS ALIVE
+
+Implement a subtle audio system for appropriate fictional video content and interactions.
+
+The goal is to create the impression that characters are talking, communicating, interacting, or participating in digital content.
+
+The developer specifically wants the kind of playful, unintelligible character chatter associated with simulation games such as The Sims, where the sound conveys conversation without actual comprehensible speech.
+
+However, do not copy The Sims' proprietary sounds, voices, language, or signature audio.
+
+Create an original audio identity for Você Clicaria?.
+
+## 6.1 Audio concept
+
+Create original simulated dialogue audio using techniques such as:
+
+- Procedural sound synthesis.
+- Short chiptune-like syllables.
+- Pitch variations.
+- Rhythmic vocal-like sounds.
+- Synthesized pseudo-speech.
+- Soft electronic chatter.
+- Small tonal variations.
+- Short expressive sound sequences.
+
+The sound should imply that a character is speaking without actually producing intelligible language.
+
+It should not sound like:
+
+- A harsh notification beep.
+- A random sequence of electronic noise.
+- A repetitive alarm.
+- A computer error.
+- A robotic text-to-speech voice.
+- Actual incomprehensible AI voice generation.
+
+## 6.2 Character dialogue ambience
+
+Create different audio patterns for different situations.
+
+For example:
+
+- Casual conversation.
+- Excitement.
+- Confusion.
+- Surprise.
+- Humor.
+- Serious discussion.
+- Short responses.
+- Longer conversational sequences.
+
+Variation should be subtle and contextually appropriate.
+
+Do not create an elaborate voice identity for every character unless it adds meaningful value.
+
+Use a small, well-designed collection of audio patterns with appropriate variations.
+
+## 6.3 Video ambience
+
+Videos may contain:
+
+- Soft background music.
+- Ambient sound.
+- Short simulated dialogue.
+- Chiptune-style chatter.
+- Environmental audio.
+- Sound effects.
+
+Audio should match the content.
+
+Examples:
+
+A gaming video may have:
+
+- Game ambience.
+- Small sound effects.
+- Simulated creator chatter.
+
+A vlog may have:
+
+- Ambient environment.
+- Subtle pseudo-dialogue.
+- Scene transitions.
+
+A tutorial may have:
+
+- Quiet background ambience.
+- Occasional interaction sounds.
+
+A music-related video may have original short musical or rhythmic material, but do not reproduce copyrighted songs.
+
+## 6.4 Procedural audio
+
+If procedural audio is used:
+
+- Use Web Audio API appropriately.
+- Respect autoplay restrictions.
+- Start audio only after user interaction.
+- Provide mute controls.
+- Provide volume controls.
+- Avoid creating excessive audio nodes.
+- Avoid leaking AudioContext resources.
+- Reuse audio resources where appropriate.
+- Stop audio when the application is closed.
+- Avoid simultaneous sounds that become chaotic.
+- Respect reduced audio preferences.
+- Respect existing game audio settings.
+
+Use an audio architecture that supports future expansion.
+
+Do not create audio logic directly inside every video component.
+
+## 6.5 Audio settings
+
+Provide controls for:
+
+- Video audio.
+- Dialogue ambience.
+- Ambient sound.
+- Sound effects.
+- Music.
+
+Use appropriate defaults.
+
+The player should be able to mute or reduce audio.
+
+Audio should never become a mandatory component of gameplay.
+
+---
+
+# 7. THE BROWSER — MAKE IT FEEL LIKE A REAL BROWSER
+
+This is another major priority.
+
+The current browser can feel like a black terminal or command-line interface.
+
+This must change.
+
+The browser is not a terminal.
+
+The browser should feel like a recognizable graphical web browser running inside the game's fictional operating system.
+
+## 7.1 Browser identity
+
+Create an original browser identity.
+
+Use an appropriate:
+
+- Browser name.
+- Logo.
+- Window layout.
+- Tab bar.
+- Navigation bar.
+- Address field.
+- Search behavior.
+- Bookmarks.
+- History.
+- Loading behavior.
+- Website rendering area.
+
+The browser should feel like a modern desktop application.
+
+Do not use a black screen with text as the default browser.
+
+Do not use terminal styling for ordinary website navigation.
+
+Do not make the player type commands to open websites.
+
+## 7.2 Browser layout
+
+Create a realistic browser structure.
+
+Potential elements:
+
+- Tabs.
+- New-tab button.
+- Back.
+- Forward.
+- Refresh.
+- Home.
+- Address/search bar.
+- Bookmark control.
+- Browser menu.
+- Window controls.
+- Loading indicator.
+- Website viewport.
+- Optional sidebar if appropriate.
+
+Use realistic proportions.
+
+The website viewport should occupy most of the window.
+
+The browser chrome should not consume excessive space.
+
+## 7.3 Browser behavior
+
+Implement real internal navigation.
+
+The browser should support:
+
+- Opening fictional websites.
+- Navigating between internal pages.
+- Back navigation.
+- Forward navigation.
+- Refresh.
+- Tabs.
+- Search.
+- History.
+- Bookmarks.
+- Address bar input.
+- Local search results.
+
+The browser must operate entirely within the game's fictional internet.
+
+## 7.4 Address bar
+
+The address bar must be functional.
+
+The player should be able to enter:
+
+- Fictional domain names.
+- Internal paths.
+- Search terms.
+
+Use a deterministic local resolver.
+
+If a domain exists, open the corresponding website.
+
+If the player enters a search term, use the game's fictional search system.
+
+If a domain does not exist, display an appropriate fictional browser error page.
+
+Do not expose real external websites by default.
+
+Do not make the browser perform real internet requests.
+
+## 7.5 Search engine
+
+Create an original fictional search engine if one is not already present.
+
+It should contain:
+
+- Search field.
+- Search results.
+- Relevant titles.
+- Snippets.
+- Domains.
+- Categories.
+- Optional suggestions.
+
+Search should query a local content index.
+
+Search results should reflect actual fictional content available in the game.
+
+Do not create meaningless random results.
+
+## 7.6 Website authenticity
+
+Websites should render as websites.
+
+Examples include:
+
+- News sites.
+- Forums.
+- Shops.
+- Video platforms.
+- Social networks.
+- Company websites.
+- Blogs.
+- Services.
+
+Do not display everything inside a terminal.
+
+Do not make every website a generic card grid.
+
+Each website should have its own layout.
+
+The browser should be one of the most important components of the game's immersion.
+
+---
+
+# 8. DESKTOP ICONS — CREATE ORIGINAL APPLICATION ICONS
+
+Replace generic placeholder icons with a consistent collection of designed application icons.
+
+This includes:
+
+- Browser.
+- Video platform.
+- Messaging.
+- E-mail.
+- Social network.
+- News.
+- File explorer.
+- Notes.
+- Settings.
+- Game-related applications.
+- Other applications already present.
+
+## 8.1 Icon design
+
+Create original icons.
+
+Use:
+
+- Consistent proportions.
+- Clear silhouettes.
+- Appropriate visual hierarchy.
+- Distinct application identities.
+- A coherent icon grid.
+- Carefully chosen colors.
+- High-quality shapes.
+- Appropriate pixel art or vector style depending on context.
+
+The main operating system may use a consistent icon style.
+
+Fictional applications may have their own brand colors.
+
+Avoid generic emoji as the primary application icon system.
+
+Avoid random icon styles from different libraries.
+
+Avoid icons that all look identical.
+
+## 8.2 Browser icon
+
+Create a distinctive browser icon.
+
+It should look like a real application icon rather than a generic globe or terminal symbol.
+
+Use the browser's identity.
+
+## 8.3 Messaging application
+
+Create an original messaging application icon.
+
+It may be conceptually familiar to players who use WhatsApp, but it must have original branding.
+
+Do not copy WhatsApp's exact logo.
+
+The messaging application should have:
+
+- A recognizable silhouette.
+- Consistent color.
+- Proper icon sizing.
+- A distinct identity.
+
+## 8.4 Icon system
+
+Implement icons in a consistent way.
+
+Use appropriate formats:
+
+- SVG.
+- CSS.
+- Raster image.
+- Pixel art.
+
+Avoid mixing incompatible styles unnecessarily.
+
+Ensure icons look good at:
+
+- Desktop size.
+- Dock size.
+- Window title size.
+- Small notification size.
+
+Do not use huge icon libraries for a few simple application icons unless the project already uses them.
+
+---
+
+# 9. DESKTOP WALLPAPER CUSTOMIZATION
+
+Implement a functional wallpaper customization system.
+
+The player should be able to change the desktop wallpaper.
+
+This should be an actual visual customization feature, not a decorative setting.
+
+## 9.1 Wallpaper gallery
+
+Create a collection of predefined wallpapers.
+
+The collection should have distinct visual styles.
+
+Potential categories:
+
+- Monochrome.
+- Pixel art.
+- City.
+- Night.
+- Minimal.
+- Abstract.
+- Technology.
+- Ambient.
+- Atmospheric.
+- Game-world art.
+
+Create original assets where possible.
+
+The wallpapers should be high-quality and appropriate for desktop proportions.
+
+Avoid repetitive wallpapers.
+
+Avoid excessive visual clutter.
+
+## 9.2 Wallpaper selection
+
+Implement a wallpaper gallery.
+
+The player should be able to:
+
+- Browse wallpapers.
+- Preview wallpapers.
+- Select a wallpaper.
+- Apply it.
+- Return to the desktop.
+- Change it later.
+
+The wallpaper should update immediately.
+
+The selected wallpaper should persist across sessions.
+
+## 9.3 Wallpaper rendering
+
+Use proper background behavior.
+
+Support:
+
+- Cover.
+- Contain when appropriate.
+- Center.
+- Crop.
+- Appropriate aspect ratio.
+- Optional overlay for readability.
+
+Avoid stretching.
+
+Avoid distorting pixel art.
+
+Pixel-art wallpapers should preserve their intended pixel structure.
+
+## 9.4 Optional custom wallpaper
+
+If feasible and compatible with the existing architecture, allow the player to upload a custom wallpaper.
+
+Implement:
+
+- File validation.
+- Preview.
+- Apply.
+- Replace.
+- Remove.
+- Local persistence.
+
+Use an appropriate storage mechanism for larger files.
+
+Custom wallpaper must not compromise performance or storage.
+
+If custom wallpapers are not practical in the current implementation, prioritize a polished predefined gallery and architect the system so custom wallpapers can be added later.
+
+## 9.5 Wallpaper collection
+
+Create a meaningful initial collection.
+
+Possible examples:
+
+- Minimal black.
+- Monochrome city.
+- Rainy city.
+- Night skyline.
+- Pixel-art city.
+- Retro computer.
+- Abstract monochrome.
+- Quiet room.
+- Digital landscape.
+- Original Você Clicaria? artwork.
+
+Use actual visual assets, not just gradients with labels.
+
+---
+
+# 10. DESKTOP CUSTOMIZATION — MORE THAN A WALLPAPER
+
+Improve the player's desktop personalization experience.
+
+Where appropriate, allow:
+
+- Wallpaper selection.
+- Wallpaper display mode.
+- Icon size.
+- Dock appearance.
+- Light/dark theme if compatible with the game.
+- Desktop organization.
+- Optional notification visibility.
+
+Do not overbuild a complete operating system.
+
+Prioritize changes that visibly improve the player experience.
+
+Settings should be functional.
+
+Changes should persist.
+
+The desktop should remain readable regardless of wallpaper.
+
+Use appropriate contrast overlays or text shadows only when needed.
+
+---
+
+# 11. PIXEL-ART VIDEO CONTENT — A SMALL LIVING WORLD
+
+Create a small collection of pixel-art video scenes.
+
+These scenes should be designed as actual content, not random animated backgrounds.
+
+Examples:
+
+## Gaming channel
+
+A character sits at a computer.
+
+The monitor displays a game.
+
+The character occasionally reacts.
+
+A small animation may show:
+
+- Head movement.
+- Body movement.
+- Computer activity.
+- Lighting changes.
+- Gameplay motion.
+
+## City vlog
+
+A character walks through a fictional city.
+
+Use:
+
+- Background scenery.
+- Small animated objects.
+- Lighting.
+- Environmental motion.
+
+## Technology channel
+
+A creator presents a fictional device.
+
+Use:
+
+- Pixel-art device.
+- Screen animations.
+- Demonstration scenes.
+
+## Comedy video
+
+A short visual gag.
+
+Use:
+
+- Character movement.
+- Timing.
+- Sound.
+- A clear comedic payoff.
+
+## News segment
+
+A fictional presenter or scene.
+
+Use:
+
+- News graphics.
+- Pixel-art backgrounds.
+- Appropriate ambient sound.
+
+Do not attempt to create dozens of complex animations.
+
+Start with a small number of high-quality, reusable visual scenes.
+
+---
+
+# 12. ANIMATION — MAKE THE DIGITAL WORLD FEEL ACTIVE
+
+Add subtle animation across the game where it improves the experience.
+
+Examples:
+
+- Characters blinking.
+- Small character movements.
+- Ambient lights.
+- Computer screens.
+- Cursor feedback.
+- Notifications.
+- Video scenes.
+- Pixel-art environments.
+- Desktop transitions.
+- Application opening.
+- Window movement.
+- Loading.
+- Background motion.
+- Video thumbnails.
+- Channel artwork.
+
+Animations should be appropriate to their context.
+
+Do not animate everything.
+
+Avoid:
+
+- Excessive bouncing.
+- Random movement.
+- Constant blinking.
+- Distracting loops.
+- Unnecessary motion.
+- Motion that reduces readability.
+- Animation that interferes with controls.
+
+Use reduced-motion settings.
+
+Use sprite animations when appropriate.
+
+Use CSS animation when appropriate.
+
+Use canvas when appropriate.
+
+Use actual video when appropriate.
+
+Choose the simplest implementation that produces the best result.
+
+---
+
+# 13. PORTUGUESE AND ENGLISH — COMPLETE GAME LOCALIZATION
+
+Implement a complete bilingual localization system.
+
+The game must support:
+
+- Portuguese.
+- English.
+
+Portuguese should be the default language for new players in Brazil, unless the existing game already has a language-selection flow.
+
+The player must be able to choose their preferred language.
+
+The language setting must persist.
+
+## 13.1 Language selection
+
+Create a language selector in the game's settings.
+
+Options:
+
+- Português (Brasil).
+- English.
+
+Use clear labels.
+
+The player should be able to change the language at any time.
+
+Changing the language should update the interface immediately where possible.
+
+It should not require restarting the game unless the architecture genuinely requires it.
+
+## 13.2 Localization architecture
+
+Implement a real localization system.
+
+Do not create two completely separate games.
+
+Do not scatter language checks throughout components.
+
+Use a central translation architecture.
+
+For example, if appropriate to the existing stack:
+
+- Translation dictionaries.
+- Locale keys.
+- Typed translation functions.
+- Language context.
+- Language state.
+- Persistence.
+- Fallback rules.
+
+Use stable translation keys.
+
+Avoid hardcoding UI text.
+
+## 13.3 Translate the entire game
+
+All user-facing text must be localized.
+
+This includes:
+
+- Main menu.
+- Start.
+- Continue.
+- Settings.
+- Credits.
+- How to Play.
+- Player profile.
+- Identity setup.
+- Desktop.
+- Application launcher.
+- Browser.
+- Address bar.
+- Search.
+- Search results.
+- Websites.
+- Video platform.
+- Video titles.
+- Video descriptions.
+- Comments.
+- Channels.
+- Social network.
+- Messaging.
+- E-mail.
+- News.
+- Cases.
+- Briefings.
+- Objectives.
+- Clues.
+- Evidence.
+- Decisions.
+- Feedback.
+- Consequences.
+- Notifications.
+- Event messages.
+- Achievements.
+- Loading screens.
+- Tutorials.
+- Dialogues.
+- Developer profile.
+- Biography.
+- Education.
+- Certifications.
+- Support section.
+- Pix instructions.
+- Error messages.
+- Empty states.
+- Confirmation messages.
+- Accessibility labels.
+- Tooltips.
+- Keyboard instructions.
+
+Do not leave Portuguese text inside the English experience.
+
+Do not leave English text inside the Portuguese experience except for appropriate proper nouns, brand names, code, or deliberately untranslated terms.
+
+## 13.4 Content localization
+
+Fictional content must also be localized.
+
+Translate:
+
+- Videos.
+- Titles.
+- Descriptions.
+- Comments.
+- Messages.
+- News.
+- Articles.
+- Social posts.
+- Website content.
+- Dialogues.
+- Case narratives.
+- Instructions.
+
+Do not simply translate application buttons and leave all content in the original language.
+
+The world should feel natural in both languages.
+
+## 13.5 Natural translation
+
+English should be natural English.
+
+Portuguese should be natural Brazilian Portuguese.
+
+Do not use literal translations that sound robotic.
+
+Avoid generic AI phrasing.
+
+Preserve tone, humor, personality, and meaning.
+
+Character dialogue should sound different depending on the character.
+
+## 13.6 Localization and content architecture
+
+Separate content from UI components.
+
+Use structured content with localized fields or a localization system.
+
+Maintain stable IDs for:
+
+- Cases.
+- Characters.
+- Videos.
+- Channels.
+- Websites.
+- Events.
+- Applications.
+
+Do not duplicate entire components for Portuguese and English.
+
+## 13.7 Language persistence
+
+The selected language must persist across:
+
+- Reload.
+- Navigation.
+- Game sessions.
+- Menu.
+- Desktop.
+- Applications.
+- Cases.
+
+Do not reset the language when starting a new case.
+
+## 13.8 Language testing
+
+Verify that both languages work.
+
+Check for:
+
+- Missing translations.
+- Overflow.
+- Layout problems.
+- Long text.
+- Incorrect line breaks.
+- Character encoding.
+- Incorrect translated titles.
+- Inconsistent terminology.
+- Language switching while an application is open.
+- Persistence after reload.
+
+---
+
+# 14. GAME ENVIRONMENT — IMPROVE THE ENTIRE EXPERIENCE
+
+The new features should not exist as isolated additions.
+
+Perform an overall quality pass.
+
+Inspect the game as a player.
+
+Ask:
+
+- Does the menu feel like a game?
+- Does the computer feel believable?
+- Does the browser look like a browser?
+- Do the applications have different identities?
+- Are the icons polished?
+- Do the characters feel like real individuals?
+- Does pixel art have a consistent style?
+- Are videos interesting?
+- Does audio improve the atmosphere?
+- Does the desktop feel personal?
+- Does the world feel alive?
+- Is there something to discover?
+- Is navigation natural?
+- Is the UI readable?
+- Is there too much empty space?
+- Is there too much clutter?
+- Are the transitions polished?
+- Do applications feel like actual software?
+- Does the game feel distinct from a generic AI-generated web application?
+
+Improve weaknesses you discover.
+
+Do not limit your changes to the explicit list if other visual improvements are clearly needed.
+
+However, preserve the existing game identity and functional systems.
+
+---
+
+# 15. APPLICATION AUTHENTICITY
+
+Every application should feel like a real product in the fictional world.
+
+## Browser
+
+Should feel like a real graphical browser.
+
+## Messaging
+
+Should feel like a modern messaging application.
+
+## Video platform
+
+Should feel like a media-sharing product.
+
+## Social network
+
+Should feel like a recognizable social application.
+
+## E-mail
+
+Should feel like a real mail client.
+
+## News
+
+Should feel like a real news site.
+
+## File explorer
+
+Should feel like a functional file explorer.
+
+## Settings
+
+Should feel like a system configuration application.
+
+Do not reuse the same generic interface for all applications.
+
+Each should have a different layout, visual identity, and interaction model.
+
+---
+
+# 16. ORIGINAL ICONS AND BRAND IDENTITY
+
+Create or refine original icons for all game applications.
+
+The icons should have consistent dimensions and visual quality.
+
+Use an appropriate combination of:
+
+- SVG.
+- Vector shapes.
+- CSS.
+- Pixel art.
+- Raster assets.
+
+Do not use random emojis as the main icon system.
+
+Do not create copied logos of real applications.
+
+The player should be able to identify applications by their original fictional branding.
+
+Ensure icons work in:
+
+- Desktop.
+- Dock.
+- Launcher.
+- Notifications.
+- Application headers.
+- Small-size contexts.
+
+---
+
+# 17. ASSET GENERATION AND MANAGEMENT
+
+Use your available asset-generation capabilities where they can meaningfully improve the game.
+
+Create original assets for:
+
+- Character portraits.
+- Pixel-art scenes.
+- Video thumbnails.
+- Channel banners.
+- Wallpapers.
+- Application icons.
+- Backgrounds.
+- Small environmental details.
+
+## Asset quality requirements
+
+Assets must:
+
+- Be original.
+- Be visually coherent.
+- Be consistent with the game's art direction.
+- Have appropriate resolution.
+- Have correct aspect ratios.
+- Be optimized for their usage.
+- Be stored locally.
+- Be organized.
+- Be referenced correctly.
+
+Do not use placeholder images for final implementations when actual assets can be created.
+
+Do not use unrelated stock images.
+
+Do not use copyrighted game screenshots or copied assets.
+
+Do not use AI-generated text inside images for functional UI content.
+
+All UI text should be rendered by the application.
+
+## Asset organization
+
+Organize assets into appropriate folders.
+
+For example:
+
+- `assets/characters`
+- `assets/videos`
+- `assets/wallpapers`
+- `assets/icons`
+- `assets/environments`
+- `assets/ui`
+
+Adapt to the existing project structure rather than imposing a new structure unnecessarily.
+
+---
+
+# 18. PLAYER EXPERIENCE AND DISCOVERY
+
+Do not explain every feature at once.
+
+Use natural discovery.
+
+Examples:
+
+- The player discovers wallpapers through desktop settings.
+- The player notices new videos.
+- The player encounters a character portrait.
+- The player hears subtle simulated dialogue.
+- The player discovers a new application.
+- The player notices a notification.
+- The player finds an unusual website.
+- The player changes language.
+- The player explores an environment.
+
+The world should reward curiosity.
+
+Do not force the player to explore every application.
+
+Do not create excessive tutorials.
+
+Do not interrupt investigations unnecessarily.
+
+---
+
+# 19. PERFORMANCE AND TECHNICAL QUALITY
+
+Maintain the existing project architecture.
+
+Use the existing stack unless a change is clearly justified.
+
+Keep the game performant.
+
+Consider:
+
+- Sprite loading.
+- Asset sizes.
+- Animation loops.
+- Audio resources.
+- QR resources.
+- Desktop windows.
+- Localization.
+- Event scheduling.
+- Browser navigation.
+- Persistence.
+- Memory.
+- Rendering.
+
+Avoid:
+
+- Unnecessary dependencies.
+- Excessive state updates.
+- Continuous timers.
+- Large assets without optimization.
+- Unbounded event generation.
+- Repeated asset loading.
+- Memory leaks.
+- Audio node leaks.
+- Broken persistence.
+- Hardcoded text.
+
+Use modular, maintainable code.
+
+---
+
+# 20. PRESERVE EXISTING FUNCTIONALITY
+
+The game already contains work from previous development iterations.
+
+Preserve:
+
+- Main menu.
+- Start and continue.
+- Cases.
+- Investigations.
+- Browser interactions.
+- Evidence.
+- Decisions.
+- Narrative.
+- Player profile.
+- Free-roam.
+- Video platform.
+- Developer profile.
+- Pix support.
+- Events.
+- Achievements.
+- Settings.
+- Save system.
+- Audio.
+- Existing progression.
+
+Do not remove features to simplify the overhaul.
+
+If you improve a feature, preserve its functionality.
+
+If you refactor a component, ensure all its existing interactions continue working.
+
+Maintain save compatibility.
+
+---
+
+# 21. TESTING
+
+After implementation, test the actual game.
+
+## Pixel-art characters
+
+- Character portraits appear.
+- Portraits are consistent.
+- Characters are distinct.
+- Portraits are not distorted.
+- Diversity is represented naturally.
+- No stick-figure placeholders remain in appropriate character contexts.
+- No portrait is incorrectly reused for unrelated characters.
+
+## Video platform
+
+- Home feed.
+- Thumbnails.
+- Channels.
+- Video viewing.
+- Animations.
+- Audio.
+- Comments.
+- Search.
+- Related videos.
+- Navigation.
+
+## Browser
+
+- Browser opens.
+- Tabs work.
+- Address bar works.
+- Search works.
+- Internal navigation works.
+- Back/forward works.
+- Refresh works.
+- Bookmarks work.
+- History works.
+- Websites render correctly.
+- Unknown domains show appropriate errors.
+- It no longer resembles a command-line terminal.
+
+## Wallpapers
+
+- Gallery opens.
+- Preview works.
+- Wallpaper selection works.
+- Wallpaper changes immediately.
+- Wallpaper persists.
+- Wallpapers render without distortion.
+- Pixel-art wallpapers preserve their intended appearance.
+
+## Icons
+
+- Applications have appropriate icons.
+- Icons are visually coherent.
+- Icons render correctly at different sizes.
+- No generic placeholder icons remain where custom icons are expected.
+
+## Audio
+
+- Audio plays only when appropriate.
+- Audio settings work.
+- Mute works.
+- Volume works.
+- Audio does not become repetitive or intrusive.
+- Audio resources are cleaned up.
+
+## Localization
+
+- Portuguese works.
+- English works.
+- Language switch works.
+- Language persists.
+- UI text is translated.
+- Content is translated.
+- No missing translation keys.
+- No text overflow.
+
+## Existing game
+
+- Existing cases still work.
+- Existing progression remains.
+- Save data is preserved.
+- Settings still work.
+- No regression.
+
+---
+
+# 22. FINAL ACCEPTANCE CRITERIA
+
+This expansion is complete only when the following objectives have been achieved.
+
+### Art direction
+
+- The game has a coherent visual identity.
+- The interface no longer feels generic AI-generated.
+- Typography is polished.
+- Applications have unique identities.
+- The desktop feels authentic.
+- The browser feels like a graphical browser.
+
+### Pixel art
+
+- Characters have original pixel-art portraits.
+- Characters are diverse.
+- Characters remain visually consistent.
+- Pixel art is high quality.
+- Pixel art appears in appropriate content.
+- No generic stick-figure characters remain where proper character art is required.
+
+### Digital world
+
+- Videos have varied content.
+- Thumbnails are meaningful.
+- Video scenes have animation where appropriate.
+- Audio enhances the experience.
+- Fictional applications feel alive.
+- The world has ambient activity.
+
+### Personalization
+
+- Wallpapers can be changed.
+- Wallpaper selection works.
+- Wallpapers persist.
+- Icons are polished.
+- Desktop settings work.
+
+### Localization
+
+- Portuguese and English are available.
+- The player can select a language.
+- The entire game is localized.
+- Language settings persist.
+- Both languages are tested.
+
+### Quality
+
+- No major broken interactions.
+- No unnecessary placeholders.
+- No fake functionality.
+- No major runtime errors.
+- Build succeeds.
+- Existing features remain intact.
+
+---
+
+# 23. EXECUTE THE EXPANSION
+
+Begin by inspecting and running the existing game.
+
+Identify its current visual state.
+
+Determine which parts require substantial improvement.
+
+Then directly implement the entire expansion.
+
+Use your full available capabilities for:
+
+- Code editing.
+- Asset generation.
+- Pixel-art creation.
+- Audio generation or procedural sound design.
+- UI refinement.
+- Animation.
+- Localization.
+- Testing.
+- Debugging.
+- Build verification.
+
+Use creative autonomy.
+
+Make decisions.
+
+Do not stop after analysis.
+
+Do not stop after writing an implementation plan.
+
+Do not ask for approval between phases.
+
+Do not replace the project.
+
+Do not remove existing gameplay.
+
+Implement the features and refine them.
+
+---
+
+# FINAL CREATIVE GOAL
+
+The player should feel like they are using an actual fictional computer inside an original game world.
+
+The desktop should be recognizable and customizable.
+
+The browser should feel like a real browser.
+
+The applications should have distinct personalities.
+
+The characters should look like actual characters, not generic stick figures.
+
+Pixel art should give the game a recognizable artistic identity.
+
+Videos should feel like content created by people who exist in the world.
+
+Audio should create subtle impressions of activity, conversation, and life.
+
+Wallpapers should allow the player to personalize their environment.
+
+Portuguese and English should both feel like complete, natural versions of the game.
+
+The entire experience should feel more polished, intentional, immersive, and fun.
+
+**Do not merely add features. Improve the game itself.**
+
+Inspect the current project.
+
+Implement the expansion.
+
+Run it.
+
+Test it.
+
+Refine it.
+
+Deliver the best coherent version you can.

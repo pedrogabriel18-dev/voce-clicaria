@@ -1,0 +1,1171 @@
+
+
+# PROMPT 08 — ULTIMATE VISUAL OVERHAUL, ART DIRECTION & PRESENTATION REFINEMENT
+
+You are now performing the second and most ambitious visual improvement phase of **Você Clicaria?**
+
+This is not a minor styling pass.
+
+This is not a simple CSS cleanup.
+
+This is not a request to add more cards, more gradients, more shadows, more icons, more borders, or more animations.
+
+Your task is to critically examine the ACTUAL current state of the game after the previous implementation phases, identify what still feels generic, visually weak, artificial, repetitive, unfinished, inconsistent, or reminiscent of AI-generated application interfaces, and then substantially improve it through direct implementation.
+
+The game already has significant functionality, systems, cases, interactions, simulated applications, characters, environments, and gameplay mechanics.
+
+The objective now is to make the visual presentation worthy of that underlying experience.
+
+---
+
+# 1. THE CENTRAL OBJECTIVE
+
+Transform the existing game from an application that looks like an AI-generated prototype into a visually distinctive, polished, believable, memorable, and enjoyable indie game.
+
+The visual experience must communicate:
+
+- Personality.
+- Quality.
+- Originality.
+- Playfulness.
+- Immersion.
+- Coherence.
+- Visual clarity.
+- A recognizable identity.
+- A sense that the world was intentionally designed rather than assembled from generic interface components.
+
+The player should feel that they are playing a game, not navigating a collection of administrative dashboards.
+
+The visual design should have character.
+
+It should feel carefully art-directed.
+
+It should contain details that players notice naturally while interacting with the world, rather than relying on decorative elements that serve no purpose.
+
+## Important
+
+Do not blindly preserve visual decisions simply because they were implemented during the previous prompt.
+
+If something still looks bad, redesign it.
+
+If something feels generic, replace it.
+
+If an element looks artificial, improve it.
+
+If a screen is visually weak, reconsider its composition.
+
+If multiple screens feel identical, differentiate them.
+
+If a layout is unnecessarily complicated, simplify it.
+
+If an environment lacks personality, give it personality.
+
+If the game looks like a software dashboard instead of a game, correct that.
+
+The previous visual work is a foundation, not a final answer.
+
+---
+
+# 2. FIRST: INSPECT THE ACTUAL CURRENT IMPLEMENTATION
+
+Before modifying anything, examine the actual current source code and runtime.
+
+Do not assume that previous audit findings are still accurate.
+
+Do not assume that Prompt 07 implemented every planned feature successfully.
+
+Inspect the current state directly.
+
+Identify:
+
+- Which previous visual improvements were actually implemented.
+- Which were only partially implemented.
+- Which screens still look generic.
+- Which visual components are reused excessively.
+- Which layouts lack a clear identity.
+- Which areas contain placeholder artwork.
+- Which elements have poor proportions.
+- Which interactions lack meaningful visual feedback.
+- Which screens have excessive whitespace or excessive density.
+- Which areas are visually disconnected from the rest of the game.
+- Which elements look like generated template UI.
+- Which components appear unfinished or low quality.
+- Which areas are visually inconsistent with the game’s identity.
+- Which assets, illustrations, characters, backgrounds, or environments should be improved.
+
+Make your own visual assessment.
+
+Do not simply provide a list of findings.
+
+Use those findings to determine what you will actually change.
+
+---
+
+# 3. ESTABLISH A STRONGER AND MORE DISTINCTIVE ART DIRECTION
+
+Reevaluate the game's overall art direction.
+
+The game should be playful, approachable, engaging, and polished.
+
+It must NOT become:
+
+- Generic cyberpunk.
+- A dark hacker simulator.
+- A detective noir cliché.
+- A sterile SaaS dashboard.
+- A generic educational application.
+- A corporate cybersecurity training platform.
+- A collection of futuristic glowing interfaces.
+- A generic pixel-art template.
+- A game filled with unnecessary decorative noise.
+
+Avoid relying on predictable visual clichés such as:
+
+- Excessive neon.
+- Glowing borders everywhere.
+- Repeated gradients.
+- Random floating particles.
+- Generic hacker symbols.
+- Excessive terminal screens.
+- Artificial futuristic UI.
+- Repeated rounded cards.
+- Repetitive iconography.
+- Identical application layouts.
+- Generic illustrations that could belong to any other game.
+
+The game needs its own visual vocabulary.
+
+Develop a coherent design language covering:
+
+- Typography.
+- Color.
+- Contrast.
+- Texture.
+- Shape language.
+- Layout.
+- Visual hierarchy.
+- Character design.
+- Environmental art.
+- Interface design.
+- Animation.
+- Interaction feedback.
+- Screen transitions.
+- Backgrounds.
+- Props.
+- Decorative details.
+
+Use visual restraint when appropriate.
+
+Not every screen needs to be colorful.
+
+Not every element needs to be animated.
+
+Not every interface needs to have the same composition.
+
+Not every important object needs an icon.
+
+Create visual variety while maintaining a recognizable overall identity.
+
+---
+
+# 4. IMPROVE COMPOSITION — NOT JUST STYLING
+
+Examine the composition of every important screen.
+
+Ask:
+
+- Is the content positioned well?
+- Is the screen using its available space effectively?
+- Is the focal point clear?
+- Are the proportions believable?
+- Are the elements visually balanced?
+- Is the hierarchy obvious without excessive labels?
+- Is the composition interesting?
+- Is the screen comfortable to look at?
+- Is there too much empty space?
+- Is there too much information competing for attention?
+- Does everything appear trapped inside boxes?
+- Does the layout resemble an ordinary web application?
+- Could the composition be redesigned to feel more like an actual game?
+
+Correct these problems.
+
+Do not use the same layout formula for every screen.
+
+Do not automatically place every element inside a centered panel.
+
+Do not automatically create three-column layouts.
+
+Do not automatically turn every object into a card.
+
+Do not apply the same header, toolbar, sidebar, and content arrangement to every application.
+
+Allow different screens to have different compositional structures when appropriate.
+
+The visual design must be intentional.
+
+---
+
+# 5. CONDUCT A SCREEN-BY-SCREEN VISUAL RECONSTRUCTION
+
+Examine and improve every major visual surface of the game.
+
+Do not focus exclusively on the main menu.
+
+## 5.1 Main menu and title screen
+
+Improve the title screen so it immediately establishes the game's personality.
+
+The main menu must feel like the opening of a real game.
+
+Evaluate:
+
+- Composition.
+- Typography.
+- Logo/title treatment.
+- Background.
+- Main character presence, if appropriate.
+- Menu positioning.
+- Visual focus.
+- Motion.
+- Transition into the game.
+- Background details.
+- Button design.
+- Visual identity.
+
+Avoid generic title screens consisting of a centered title, a dark gradient background, and a stack of generic buttons.
+
+Create an interesting visual presentation that feels specifically associated with Você Clicaria?
+
+The title screen should be visually memorable without becoming excessively complicated.
+
+---
+
+## 5.2 The game environment and Free Roam
+
+The environment must feel like a place that exists.
+
+It should not simply be a static background behind windows.
+
+Examine the current environment and improve its:
+
+- Spatial composition.
+- Depth.
+- Lighting.
+- Environmental storytelling.
+- Objects.
+- Desk.
+- Computer.
+- Monitor.
+- Keyboard.
+- Mouse.
+- Phone.
+- Personal objects.
+- Background.
+- Room details.
+- Interaction points.
+- Visual transitions between activities.
+
+Objects should appear to belong to the environment.
+
+Avoid the appearance of an assortment of unrelated SVG shapes.
+
+Use a consistent art style and proportions.
+
+Where the player can interact with something, the visual presentation should make that interaction feel natural and understandable.
+
+Where appropriate, introduce subtle environmental animation and variation.
+
+Do not create visual clutter merely to make the environment look detailed.
+
+The environment should feel lived-in, but it must remain comfortable to navigate.
+
+---
+
+## 5.3 Computer desktop and workstation
+
+The computer environment is one of the game's most important visual components.
+
+It should feel like an actual personal computer environment, adapted for gameplay.
+
+Reexamine:
+
+- Desktop layout.
+- Taskbar.
+- Window management.
+- Desktop background.
+- App launching.
+- Open windows.
+- Window focus.
+- Window stacking.
+- Window resizing.
+- Navigation.
+- Transitions.
+- System notifications.
+- Application states.
+
+Improve the authenticity and visual coherence of the simulated operating system.
+
+However, do not simply imitate an existing operating system pixel by pixel.
+
+Create an original interface that feels familiar enough to be intuitive, but belongs to this game.
+
+The desktop should not look like a generic admin panel.
+
+It should feel like a personal computer that belongs to the protagonist.
+
+Introduce appropriate visual details, personality, and environmental consistency.
+
+Improve the relationship between the desktop and the rest of the game environment.
+
+The desktop, room, phone, and game world should feel connected rather than like independent websites.
+
+---
+
+## 5.4 Browser and simulated websites
+
+This area requires particular attention.
+
+The simulated browser and websites must stop feeling like generic mockups.
+
+Examine the websites and their simulated interfaces individually.
+
+Improve:
+
+- Browser chrome.
+- Address bar.
+- Tabs.
+- Navigation.
+- Page layouts.
+- Website identities.
+- Typography.
+- Images.
+- Content density.
+- Branding.
+- Product presentation.
+- Messages.
+- Notifications.
+- Buttons.
+- Interactive elements.
+- Scrolling.
+- Visual feedback.
+
+Different websites should have distinct personalities.
+
+A marketplace should not look like a messaging application.
+
+A social platform should not look like a corporate dashboard.
+
+A webmail interface should not look like a generic collection of cards.
+
+A suspicious website should not be suspicious simply because it has a red background and warning icons.
+
+A legitimate website should not be visually boring merely because it is safe.
+
+Create convincing visual variation.
+
+Use believable layouts and content.
+
+Use images and assets where they genuinely improve authenticity.
+
+Avoid placeholder graphics, generic geometric illustrations, repeated product thumbnails, and obviously artificial page structures.
+
+The websites should feel like believable digital environments.
+
+---
+
+## 5.5 Phone
+
+The phone is an important gameplay system, not an accessory.
+
+Improve its visual and interaction design.
+
+Examine:
+
+- Device proportions.
+- Screen layout.
+- Home screen.
+- App icons.
+- Navigation.
+- Messages.
+- Contacts.
+- Notifications.
+- Phone calls.
+- Application screens.
+- App-specific layouts.
+- Interaction feedback.
+- Animations.
+- Device transitions.
+
+The phone should feel tactile and enjoyable to use.
+
+It should have a recognizable personality.
+
+Do not make every phone application a variation of the same card layout.
+
+Messages should feel like messages.
+
+Contacts should feel like contacts.
+
+Shopping should feel like shopping.
+
+Social content should feel like social content.
+
+Notifications should feel like notifications.
+
+Make the simulated applications visually convincing while maintaining the game's original identity.
+
+Ensure that the phone is visually integrated into the game environment when appropriate.
+
+---
+
+## 5.6 Cases and investigation interfaces
+
+Reexamine the visual presentation of all existing cases.
+
+The investigation experience should be visually engaging without overwhelming the player.
+
+Inspect:
+
+- Case briefing.
+- Scenario introduction.
+- Simulated applications.
+- Evidence.
+- Evidence inspection.
+- Interactions.
+- Decision moments.
+- Consequences.
+- Feedback.
+- Case completion.
+- Report presentation.
+
+Improve the visual storytelling of each case.
+
+The cases should not all feel like variations of one template.
+
+Preserve their narratives and underlying evidence logic, but improve their presentation where necessary.
+
+Create distinct visual contexts.
+
+A case involving messaging should have a convincing messaging environment.
+
+A case involving a website should have a believable website.
+
+A case involving shopping should feel like a shopping experience.
+
+A case involving social media should feel like a social platform.
+
+Avoid adding arbitrary visual decorations to make a case appear more complicated.
+
+Visual design should support understanding.
+
+Players should be able to identify what is happening, where they are, what they can interact with, and what information matters.
+
+---
+
+## 5.7 Notebook and investigation tools
+
+Examine the notebook, evidence system, investigation tools, and related interfaces.
+
+They must feel like part of the game's world.
+
+Improve:
+
+- Information organization.
+- Visual hierarchy.
+- Evidence representation.
+- Evidence states.
+- Relationships between evidence.
+- Inspection feedback.
+- Selected states.
+- Progress.
+- Navigation.
+- Tool presentation.
+
+Avoid turning investigation tools into generic data dashboards.
+
+Create appropriate visual representations for the information they contain.
+
+The notebook should help players understand what they have discovered without feeling like a spreadsheet.
+
+---
+
+## 5.8 Reports and case results
+
+The report screen should feel like a meaningful conclusion to the investigation.
+
+Reexamine its composition and presentation.
+
+Improve:
+
+- Case conclusion.
+- Player decision.
+- Evidence summary.
+- Explanation.
+- Consequences.
+- Performance feedback.
+- Visual progression.
+- Rewards, if applicable.
+- Replay experience.
+
+Avoid generic score cards and repetitive statistic tiles.
+
+Make the results feel connected to the specific case and the player's actions.
+
+Do not turn the experience into an academic grading screen.
+
+---
+
+## 5.9 Dialogs, settings, menus, and secondary interfaces
+
+Inspect every secondary screen and overlay.
+
+Examples include:
+
+- Settings.
+- Pause.
+- Tutorials.
+- Help.
+- Confirmation dialogs.
+- Achievements.
+- Notifications.
+- Inventory or personal information.
+- Credits.
+- Navigation.
+- Loading screens.
+- Case selection.
+- Progression screens.
+
+Improve their presentation.
+
+Avoid making every overlay look like a generic modal with a title, close button, and several rounded cards.
+
+Use different compositions when appropriate.
+
+Keep them visually consistent with the game.
+
+Ensure that these interfaces are polished, readable, intuitive, and not unnecessarily intrusive.
+
+---
+
+# 6. ELIMINATE THE GENERIC AI-GENERATED UI FEEL
+
+This is one of the most important requirements of this prompt.
+
+Critically inspect the entire game for recognizable patterns of generic AI-generated interface design.
+
+Examples include:
+
+- Excessive rounded rectangles.
+- Repeated card grids.
+- Identical spacing across unrelated screens.
+- Generic dashboard layouts.
+- Unnecessary section headings.
+- Too many small labels.
+- Excessive icon usage.
+- Decorative icons without meaning.
+- Repeated status badges.
+- Unnecessary separators.
+- Too many containers.
+- Excessive shadows.
+- Repeated background gradients.
+- Unnecessary glow.
+- Artificially symmetrical layouts.
+- Generic placeholder art.
+- Empty screens filled with decorative elements.
+- Interfaces that look like templates.
+- Screens that use the same composition regardless of their content.
+
+Replace these patterns with more deliberate design.
+
+Do not merely reduce border radius.
+
+Do not simply remove some cards.
+
+Do not merely change the color palette.
+
+Do not merely replace icons.
+
+Redesign the actual structure where necessary.
+
+Use the appropriate visual language for the information being presented.
+
+A game interface should have visual character and purpose.
+
+---
+
+# 7. IMPROVE ARTWORK, ASSETS, AND VISUAL CONTENT
+
+Examine the game's current visual assets.
+
+Identify the assets that contribute to the generic appearance.
+
+Prioritize meaningful improvements to:
+
+- Backgrounds.
+- Environmental scenes.
+- Character portraits.
+- Contact avatars.
+- Objects.
+- Website imagery.
+- Product imagery.
+- App artwork.
+- Illustrations.
+- Pixel-art assets.
+- Interactive objects.
+- Visual transitions.
+
+Do not accept placeholder assets merely because they technically work.
+
+Avoid using simplistic geometrical shapes as substitutes for meaningful artwork when a better solution is feasible.
+
+Avoid using the same artwork repeatedly across unrelated screens.
+
+Create visual consistency without making every asset identical.
+
+## Asset creation and implementation
+
+Use the technologies and assets already available creatively.
+
+Possible approaches include:
+
+- Carefully composed pixel art.
+- Canvas-based scenes.
+- SVG artwork.
+- Custom CSS illustration when appropriate.
+- Original textures.
+- Sprite-based elements.
+- Carefully selected image assets.
+- Procedurally generated artwork.
+- Subtle environmental effects.
+
+Choose the approach based on what actually produces the best result.
+
+Do not introduce unnecessary heavyweight rendering technologies.
+
+Do not generate excessive assets that increase loading time or memory usage without meaningful visual improvement.
+
+Asset quality, consistency, and optimization matter.
+
+---
+
+# 8. CHARACTERS AND VISUAL PERSONALITY
+
+Examine the protagonist, contacts, avatars, and characters throughout the game.
+
+Improve their visual quality and integration into the experience.
+
+Characters should feel like individuals, not generic placeholders.
+
+Where the game already supports portraits or pixel-art characters, improve their presentation and use.
+
+Evaluate:
+
+- Portrait quality.
+- Character variety.
+- Proportions.
+- Color distribution.
+- Expression.
+- Personality.
+- Context.
+- Placement.
+- Animation.
+- Interaction.
+
+Use meaningful character details where appropriate.
+
+Do not introduce unnecessary characters.
+
+Do not create random visual diversity without contextual purpose.
+
+Avoid overly simplistic figures, repetitive faces, and generic AI-style character designs.
+
+The protagonist should feel connected to the game's world and should have a recognizable visual identity.
+
+Character animation should be subtle and intentional.
+
+Avoid constant movement.
+
+---
+
+# 9. MOTION, ANIMATION, AND VISUAL FEEDBACK
+
+The game should feel alive, but animation must not become distracting.
+
+Examine all existing transitions and interaction feedback.
+
+Improve where appropriate:
+
+- Screen transitions.
+- Scene changes.
+- Window opening and closing.
+- App launching.
+- Phone navigation.
+- Character movement.
+- Character reactions.
+- Object interaction.
+- Evidence inspection.
+- Selection.
+- Hover states.
+- Notifications.
+- Dialog appearance.
+- Case progression.
+- Success and failure feedback.
+
+Use animation to communicate state and reinforce the game's personality.
+
+Do not animate everything.
+
+Do not add random bouncing, floating, pulsing, or scaling effects.
+
+Avoid overusing Motion animations.
+
+Prefer a few high-quality, coherent animations over dozens of superficial effects.
+
+Ensure that animations are:
+
+- Smooth.
+- Purposeful.
+- Consistent.
+- Appropriately timed.
+- Responsive.
+- Comfortable.
+
+Respect reduced-motion settings.
+
+Maintain acceptable performance.
+
+---
+
+# 10. TYPOGRAPHY AND TEXT PRESENTATION
+
+Typography should contribute significantly to the game's identity.
+
+Examine the current typography across all screens.
+
+Improve:
+
+- Font pairing.
+- Font hierarchy.
+- Headings.
+- Body text.
+- Labels.
+- Messages.
+- Buttons.
+- Metadata.
+- Numbers.
+- Reports.
+- Website content.
+- Simulated application text.
+
+Avoid excessive font sizes.
+
+Avoid too many font styles.
+
+Avoid using uppercase text for everything.
+
+Avoid excessive tiny metadata.
+
+Avoid the generic combination of oversized headings and small gray labels repeated throughout the entire game.
+
+Use typography appropriate to each environment.
+
+For example, the game's interface, simulated browser, phone, social media, and messaging applications should not necessarily share identical typographic behavior.
+
+Maintain readability and localization support.
+
+---
+
+# 11. COLOR AND VISUAL CONTRAST
+
+Reevaluate the color system.
+
+Color must have purpose.
+
+Use color to communicate:
+
+- Interaction.
+- Context.
+- Application identity.
+- State.
+- Importance.
+- Feedback.
+- Mood.
+
+Avoid:
+
+- Excessive saturation.
+- Neon overload.
+- Too many accent colors.
+- Gradients everywhere.
+- Color used solely as decoration.
+- Unnecessary colored borders.
+- Artificial glowing elements.
+
+Different environments may have their own color identity while remaining part of the same game.
+
+Ensure sufficient contrast.
+
+Do not compromise readability for aesthetics.
+
+---
+
+# 12. VISUAL SIMPLICITY AND COMFORT
+
+The game must be visually comfortable.
+
+Players should not feel overwhelmed.
+
+Reduce unnecessary visual noise.
+
+Do not fill every available area.
+
+Do not introduce excessive information.
+
+Do not make the game feel like a technical cybersecurity tool.
+
+The target is an approachable, entertaining experience.
+
+A player should be able to casually explore the game and understand the visual environment without constantly reading instructions.
+
+Improve the balance between:
+
+- Content.
+- Interaction.
+- Exploration.
+- Visual storytelling.
+- Whitespace.
+- Detail.
+
+Simplify when simplification improves the experience.
+
+Add detail when detail improves the experience.
+
+Do not treat complexity as a measure of quality.
+
+---
+
+# 13. VISUAL DIFFERENTIATION BETWEEN ENVIRONMENTS
+
+The game contains multiple digital and physical environments.
+
+These must not all feel like the same interface wearing different colors.
+
+Develop meaningful differences in:
+
+- Layout.
+- Interaction.
+- Content structure.
+- Visual hierarchy.
+- Typography.
+- Navigation.
+- Artwork.
+- Feedback.
+- Composition.
+
+At the same time, maintain the overall game identity.
+
+The player should intuitively understand that they have entered a different application or environment, without feeling as though they have left the game entirely.
+
+This balance is critical.
+
+---
+
+# 14. RESPONSIVE VISUAL QUALITY
+
+The primary experience is desktop-oriented.
+
+Desktop must receive the highest visual priority.
+
+However, mobile must remain usable and visually coherent.
+
+Examine responsive behavior throughout the game.
+
+Correct:
+
+- Overflow.
+- Broken proportions.
+- Uncomfortable layouts.
+- Tiny text.
+- Inaccessible controls.
+- Poor navigation.
+- Overlapping content.
+- Broken scenes.
+- Excessive horizontal scrolling.
+- Inconsistent window behavior.
+
+Do not simply shrink the desktop interface to fit mobile.
+
+Adapt layouts where appropriate.
+
+Preserve the experience's personality and visual quality across screen sizes.
+
+---
+
+# 15. USE EXISTING TECHNOLOGY CREATIVELY
+
+The current project already has technologies capable of producing a much stronger result.
+
+Examine the actual available architecture and use it appropriately.
+
+Examples include:
+
+- Canvas 2D.
+- SVG.
+- CSS.
+- Motion.
+- Existing audio systems.
+- Pixel artwork.
+- Procedural environments.
+- Existing interaction systems.
+- Existing rendering utilities.
+- Existing character components.
+
+Do not unnecessarily introduce new dependencies.
+
+Do not rebuild functional systems without a compelling reason.
+
+Do not create a new architecture simply to implement visual changes.
+
+Do not replace working functionality with visual mockups.
+
+Maintain clean code and reuse components where reuse is genuinely beneficial.
+
+However, do not force every screen into the same component architecture just to maximize reuse.
+
+Visual differentiation is more important than artificial uniformity.
+
+---
+
+# 16. PERFORMANCE AND QUALITY CONSTRAINTS
+
+Visual improvement must not make the game slower or less stable.
+
+Maintain:
+
+- Smooth interactions.
+- Reasonable rendering performance.
+- Efficient animation.
+- Controlled state updates.
+- Appropriate asset loading.
+- Minimal unnecessary rerendering.
+- Efficient Canvas rendering.
+- Sensible memory usage.
+- Stable persistence.
+- Existing gameplay logic.
+
+Avoid:
+
+- Unnecessary dependencies.
+- Excessive asset sizes.
+- Unnecessary effects.
+- Expensive continuous animation.
+- Excessive event listeners.
+- Duplicated rendering systems.
+- Uncontrolled state updates.
+- Unnecessary abstraction.
+
+Do not sacrifice functional stability for visual spectacle.
+
+---
+
+# 17. PRESERVE THE GAME AND ITS CONTENT
+
+This task is primarily a visual reconstruction and quality improvement.
+
+Preserve:
+
+- The game's name.
+- The existing game structure.
+- The 12 existing cases.
+- Case narratives.
+- Evidence logic.
+- Case progression.
+- Investigation systems.
+- Notebook.
+- Phone.
+- Desktop.
+- Free Roam.
+- Workbench.
+- Reports.
+- Achievements.
+- Persistence.
+- Existing player data.
+- Localization.
+- Existing functional interactions.
+
+Do not remove existing features to make the visual redesign easier.
+
+Do not simplify cases into static screens.
+
+Do not replace functional gameplay with mock interfaces.
+
+Do not change evidence logic or case outcomes unless correcting a confirmed existing bug and doing so is necessary.
+
+If a visual redesign requires adjusting the interface structure, preserve the underlying functional contracts.
+
+---
+
+# 18. ITERATIVE VISUAL CRITIQUE — DO NOT STOP AFTER THE FIRST IMPLEMENTATION
+
+This requirement is mandatory.
+
+Do not implement a redesign and immediately declare the task complete.
+
+Perform an iterative process.
+
+### Pass 1 — Inspect
+
+Review the current visual implementation and identify the most significant remaining visual weaknesses.
+
+### Pass 2 — Prioritize
+
+Identify the areas with the greatest impact on perceived quality.
+
+Do not waste time on tiny details while major screens remain generic.
+
+### Pass 3 — Implement
+
+Make meaningful visual improvements to the highest-impact areas.
+
+### Pass 4 — Run
+
+Launch the actual game.
+
+Inspect the actual rendered experience.
+
+Do not rely exclusively on reading source code.
+
+### Pass 5 — Critique
+
+Look at the result critically.
+
+Ask yourself:
+
+- Does it still look like AI-generated UI?
+- Does it still resemble a generic web application?
+- Does it still have repetitive compositions?
+- Are the environments convincing?
+- Are the applications visually distinct?
+- Does the game have personality?
+- Are the visuals polished?
+- Is the hierarchy clear?
+- Are the screens comfortable?
+- Does anything look cheap, artificial, unfinished, or inconsistent?
+- Are there major areas that remain visually weak?
+
+### Pass 6 — Refine
+
+Address the remaining significant weaknesses.
+
+Repeat this process where necessary.
+
+Do not stop because the application compiles.
+
+Do not stop because a page looks acceptable in isolation.
+
+Do not stop because the color palette is consistent.
+
+The result must be evaluated as an actual game experience.
+
+---
+
+# 19. VISUAL ACCEPTANCE CRITERIA
+
+The task is not complete until the following conditions are reasonably satisfied:
+
+- The game has a recognizable and consistent visual identity.
+- The visual identity does not feel like a generic AI-generated template.
+- The game does not look like a SaaS dashboard.
+- The environments have personality.
+- The main menu feels like an actual game opening.
+- The workstation is believable and visually coherent.
+- The browser and websites are distinct and convincing.
+- The phone is visually engaging and functional.
+- The cases have differentiated presentation.
+- The investigation tools are readable and integrated.
+- Reports feel like game conclusions.
+- Characters and assets are used intentionally.
+- Artwork is not dominated by generic placeholder graphics.
+- Interactions have clear visual feedback.
+- Animations are purposeful and polished.
+- Typography is consistent but not monotonous.
+- Color is used meaningfully.
+- Visual hierarchy is clear.
+- Screen compositions are varied.
+- The game is comfortable and approachable.
+- Desktop experience is polished.
+- Mobile experience remains usable.
+- Visual improvements do not compromise existing functionality.
+
+---
+
+# 20. FINAL EXECUTION REQUIREMENTS
+
+Implement the improvements directly in the current project.
+
+Do not provide only recommendations.
+
+Do not provide a design proposal without implementation.
+
+Do not create a separate demo.
+
+Do not create an isolated redesign disconnected from the actual game.
+
+Modify the real application.
+
+Inspect relevant files before modifying them.
+
+Maintain the existing architecture where practical.
+
+Make necessary implementation decisions independently.
+
+Do not interrupt the task with unnecessary questions.
+
+Do not stop halfway to ask permission to continue.
+
+Do not merely report that the project is too large.
+
+Prioritize the areas with the highest visual impact and complete the entire visual pass within the available environment.
+
+At the end:
+
+1. Run the application.
+2. Run the relevant tests.
+3. Check for compilation and runtime errors.
+4. Visually inspect the actual rendered game.
+5. Correct major visual inconsistencies.
+6. Verify that key existing interactions remain functional.
+7. Check the desktop experience.
+8. Check responsive behavior.
+9. Confirm that the previous systems and game content remain intact.
+
+Provide a concise but accurate final report containing:
+
+- What was visually redesigned.
+- Which major screens were improved.
+- What assets or rendering techniques were improved or introduced.
+- What generic visual patterns were removed or replaced.
+- What functional interactions were verified.
+- Tests performed.
+- Remaining limitations.
+- Anything that could not be completed.
+
+Do not claim that something was visually verified if you did not actually inspect the rendered result.
+
+---
+
+# FINAL DIRECTIVE
+
+Do not settle for a technically correct but visually mediocre result.
+
+The previous phases established the foundation.
+
+This phase must elevate the presentation.
+
+Make the game feel original, playful, polished, immersive, coherent, and enjoyable to look at.
+
+**Be critical of your own implementation. Be willing to redesign weak areas. Do not make superficial changes and call them a visual overhaul.**
+
+Your job is to substantially improve the actual game, not to describe how it could be improved.
+

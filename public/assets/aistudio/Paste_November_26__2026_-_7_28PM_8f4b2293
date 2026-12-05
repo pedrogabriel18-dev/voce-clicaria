@@ -1,0 +1,1466 @@
+# VOCÊ CLICARIA?
+## GAME REDESIGN & IMMERSIVE EXPERIENCE OVERHAUL
+### Direção Definitiva de Game Design · Visual · Narrativa · Gameplay · Desktop Experience
+
+---
+
+# 1. CONTEXTO E ORDEM DE EXECUÇÃO
+
+Você está trabalhando no projeto **Você Clicaria?**, um jogo independente de investigação digital, desenvolvido pelo seu criador.
+
+O projeto já possui uma primeira implementação gerada com auxílio de IA. Entretanto, o resultado atual apresenta uma aparência excessivamente infantil, com estética de aplicação web, elementos genéricos e pouca sensação de estar diante de um videogame de verdade.
+
+Sua missão agora é realizar um **overhaul profundo do projeto**, revisando a experiência atual e transformando-a em um jogo de investigação digital original, sofisticado, imersivo, narrativo e realmente divertido de jogar.
+
+Esta tarefa não é uma simples mudança de cores, atualização de CSS ou troca de cartões.
+
+É uma reavaliação de:
+
+- Game design.
+- Direção artística.
+- Interface.
+- Experiência do jogador.
+- Ritmo.
+- Menu.
+- Fluxo de entrada.
+- Loading screens.
+- Narrativa.
+- Protagonista.
+- Gameplay.
+- Aplicativos simulados.
+- Animações.
+- Áudio.
+- Ambientação.
+- Sistemas de investigação.
+- Sensação de estar jogando.
+
+## INSTRUÇÃO CRÍTICA
+
+Antes de implementar qualquer alteração:
+
+1. Analise o projeto existente.
+2. Entenda sua arquitetura.
+3. Execute e observe a experiência atual, se o ambiente permitir.
+4. Identifique elementos que fazem o projeto parecer uma aplicação, protótipo ou interface infantil.
+5. Identifique funcionalidades que já funcionam e devem ser preservadas.
+6. Identifique funcionalidades incompletas, artificiais ou sem propósito.
+7. Desenvolva uma nova direção criativa coerente.
+8. Implemente as mudanças diretamente no projeto.
+
+Não entregue apenas uma análise.
+
+Não entregue apenas uma proposta de redesign.
+
+Não espere que o usuário aprove cada decisão trivial.
+
+Você tem autonomia criativa e técnica para realizar este trabalho.
+
+---
+
+# 2. IDENTIDADE DO JOGO
+
+**Nome:** Você Clicaria?
+
+**Subtítulo:** Uma experiência interativa de investigação digital.
+
+O jogo aborda situações contemporâneas do ambiente digital, incluindo fraudes, engenharia social, manipulação, falsidade de identidade, oportunidades suspeitas, compras, mensagens, redes sociais, serviços e comunicações legítimas.
+
+O jogador assume o papel de um investigador digital.
+
+Sua missão não é simplesmente responder a perguntas. É investigar situações, compreender contextos, analisar informações, identificar sinais, verificar fontes, conectar evidências e decidir o que realmente está acontecendo.
+
+O jogo deve permitir situações fraudulentas, legítimas, ambíguas e inesperadas.
+
+O jogador não deve presumir que tudo é golpe.
+
+O conceito central é:
+
+**Observe. Investigue. Verifique. Decida.**
+
+A identidade do jogo deve transmitir mistério, inteligência, curiosidade, tensão moderada, tecnologia e personalidade.
+
+---
+
+# 3. TRANSFORMAR A APLICAÇÃO EM UM JOGO DE VERDADE
+
+O problema da implementação atual é que ela parece uma aplicação temática, e não um videogame.
+
+Corrija isso em nível estrutural.
+
+O projeto precisa ter:
+
+- Menu principal de jogo.
+- Introdução.
+- Início de campanha.
+- Continuação de jogo, quando houver save.
+- Seleção de casos integrada ao universo.
+- Configurações.
+- Como jogar.
+- Créditos.
+- Transições.
+- Loading screens.
+- Animações.
+- Feedback audiovisual.
+- Progressão.
+- Sistema de conclusão.
+- Pausa durante gameplay.
+- Retorno ao menu.
+- Reinício de caso.
+- Estados de jogo bem definidos.
+
+A interface não deve apresentar tudo de uma vez.
+
+A experiência deverá possuir ritmo, sequência, pausas, transições e momentos narrativos.
+
+O jogador deve sentir que está entrando em um jogo, iniciando uma experiência, assumindo o controle de um personagem e entrando em uma investigação.
+
+---
+
+# 4. DIREÇÃO ARTÍSTICA DEFINITIVA
+
+## 4.1 Paleta principal
+
+A identidade predominante deve ser composta por:
+
+- Preto.
+- Branco.
+- Cinza.
+- Variações de tons neutros.
+- Contraste.
+- Texturas discretas.
+
+A paleta principal do jogo NÃO deverá ser colorida.
+
+Cores adicionais poderão existir de maneira muito controlada em elementos narrativos, alertas ou ambientes simulados, mas não deverão dominar a identidade do jogo.
+
+A predominância monocromática é uma diretriz central.
+
+## 4.2 Sensação visual
+
+A interface deve transmitir:
+
+- Maturidade.
+- Sofisticação.
+- Investigação.
+- Atmosfera.
+- Tecnologia.
+- Mistério.
+- Tensão.
+- Realismo estilizado.
+- Personalidade.
+
+Não deve transmitir:
+
+- Infantilidade.
+- Interface escolar.
+- Template de dashboard.
+- Aplicativo SaaS.
+- Landing page.
+- Projeto de hackathon genérico.
+- Interface de apresentação acadêmica.
+- Excesso de cards.
+- Excesso de arredondamentos.
+- Visual de brinquedo.
+
+## 4.3 Referências visuais
+
+Utilize as seguintes referências para inspiração, sem copiar assets, personagens, interfaces ou elementos proprietários.
+
+### Watch Dogs 1
+
+Utilizar como inspiração:
+
+- Atmosfera tecnológica.
+- Investigação.
+- Sensação de vigilância.
+- Sistemas digitais.
+- Ambientes urbanos.
+- Interação com dispositivos.
+- Identidade visual.
+- Tensão.
+- Cinematografia.
+- Sensação de mundo conectado.
+
+### GTA IV e GTA V
+
+Utilizar como inspiração:
+
+- Personalidade.
+- Narrativa.
+- Websites fictícios.
+- Browser dentro do universo do jogo.
+- Paródias de serviços digitais.
+- Interfaces que parecem existir no mundo.
+- Humor.
+- Satirização de comportamento digital.
+- Textos e anúncios com personalidade.
+
+### Criminal Case
+
+Utilizar como inspiração:
+
+- Ritmo de investigação.
+- Descoberta de elementos.
+- Progressão.
+- Sensação de resolver um mistério.
+- Recompensa por exploração.
+
+Não copiar sua interface ou estrutura literal.
+
+### Darkwood e jogos de atmosfera
+
+Utilizar como inspiração:
+
+- Composição.
+- Iluminação.
+- Ambiência.
+- Sensação de tensão.
+- Uso intencional do espaço.
+- Contraste.
+- Silhuetas.
+- Atmosfera visual.
+
+Não transformar Você Clicaria? em um jogo de terror.
+
+## 4.4 Criar uma identidade visual própria
+
+Combine essas referências de maneira original.
+
+O resultado não deverá parecer uma cópia de Watch Dogs, GTA ou Criminal Case.
+
+Desenvolva uma identidade única para Você Clicaria?.
+
+---
+
+# 5. TIPOGRAFIA
+
+A tipografia deve ser uma parte importante da identidade.
+
+Utilize uma combinação de fontes, em vez de aplicar a mesma fonte em todas as telas.
+
+Explore três categorias:
+
+## Fonte de identidade
+
+Utilizada para:
+
+- Logo.
+- Título do jogo.
+- Menu.
+- Títulos de capítulos.
+- Apresentação de casos.
+
+Pode possuir uma personalidade mais forte, condensada, técnica, editorial ou cinematográfica.
+
+## Fonte de interface
+
+Utilizada para:
+
+- Menus.
+- Textos.
+- Botões.
+- Configurações.
+- Briefings.
+- Interface geral.
+
+Deve possuir excelente legibilidade.
+
+## Fonte técnica
+
+Utilizada pontualmente para:
+
+- Logs.
+- Informações técnicas.
+- Endereços.
+- IDs.
+- Dados.
+- Metadados.
+- Terminal.
+- Detalhes de investigação.
+
+Pode ser monoespaçada.
+
+Não utilizar fontes excessivamente futuristas, ilegíveis ou decorativas.
+
+Criar uma hierarquia tipográfica clara.
+
+Utilizar fontes locais ou dependências confiáveis e compatíveis com o deploy, evitando depender de fontes remotas durante a execução.
+
+---
+
+# 6. MENU PRINCIPAL — UMA VERDADEIRA TELA DE JOGO
+
+A primeira tela deverá ser uma tela de menu de videogame.
+
+Não deverá ser uma landing page.
+
+Não deverá apresentar uma dashboard.
+
+Não deverá abrir diretamente a central de casos.
+
+## Composição visual
+
+Criar uma composição cinematográfica.
+
+O nome Você Clicaria? deve possuir destaque e identidade.
+
+O menu deve ser integrado ao cenário e não parecer um formulário.
+
+Considere uma composição com:
+
+- Logo ou título.
+- Ambiente de fundo.
+- Personagem.
+- Computador.
+- Iluminação.
+- Movimento sutil.
+- Elementos ambientais.
+- Profundidade.
+- Ruído visual controlado.
+- Animações.
+- Menu organizado.
+
+## Menu obrigatório
+
+Implementar as seguintes opções:
+
+### INICIAR JOGO
+
+Iniciar uma nova experiência/campanha.
+
+Se houver uma campanha em andamento, oferecer uma opção de continuar, ou tratar a escolha de novo jogo de maneira segura, sem apagar o save silenciosamente.
+
+### CONTINUAR
+
+Exibir quando existir progresso válido.
+
+Retornar ao último ponto seguro de progresso.
+
+### CASOS
+
+Acessar os casos ou capítulos disponíveis, conforme a progressão.
+
+Não permitir acessar conteúdo bloqueado indevidamente.
+
+### COMO JOGAR
+
+Abrir uma seção que explique os controles e as mecânicas, de maneira visual, integrada à identidade do jogo.
+
+### OPÇÕES
+
+Abrir configurações funcionais.
+
+### CRÉDITOS
+
+Apresentar os créditos de maneira elegante, podendo utilizar uma composição animada, sequência de textos, layout cinematográfico ou outra solução adequada.
+
+### SAIR
+
+Em ambiente web, não presumir que seja possível fechar o navegador.
+
+Implementar uma opção contextual adequada, como retornar à tela inicial, sair da sessão atual ou apresentar uma mensagem apropriada quando o fechamento do navegador não for permitido.
+
+## Comportamento do menu
+
+- Navegação por mouse.
+- Navegação por teclado.
+- Feedback de seleção.
+- Hover.
+- Focus.
+- Animações.
+- Transições.
+- Sons opcionais.
+- Estados ativos.
+- Sem botões falsos.
+
+O menu deverá parecer parte de um jogo publicado, e não uma tela de gerenciamento.
+
+---
+
+# 7. CENÁRIO DO MENU
+
+Crie um cenário visual marcante.
+
+A proposta inicial é um ambiente de trabalho de investigação digital.
+
+O cenário pode mostrar:
+
+- Um escritório.
+- Uma mesa.
+- Um computador.
+- Um monitor.
+- Um personagem.
+- Um teclado.
+- Documentos.
+- Uma janela.
+- Uma iluminação de ambiente.
+- Uma cidade ou cenário externo, se fizer sentido.
+- Objetos relacionados à investigação.
+
+Não precisa exibir todos os elementos.
+
+A composição deverá ser equilibrada e cuidadosamente construída.
+
+## Movimento
+
+O cenário não deverá ser completamente estático.
+
+Implementar movimento ambiental sutil, como:
+
+- Iluminação pulsando discretamente.
+- Monitor com brilho.
+- Cursor ou elementos digitais.
+- Partículas leves, se apropriadas.
+- Movimento de câmera.
+- Parallax.
+- Elementos animados em segundo plano.
+- Pequenos movimentos do personagem.
+- Mudanças de iluminação.
+- Animação de telas.
+
+Evitar animações excessivas.
+
+A tela deve continuar legível.
+
+---
+
+# 8. INTRODUÇÃO CINEMATOGRÁFICA E PROTAGONISTA
+
+O jogo deve possuir um protagonista.
+
+Não deixar o jogador simplesmente surgir em uma interface sem contexto.
+
+Criar um personagem original, com identidade, personalidade, motivação e uma história plausível.
+
+O protagonista deve possuir:
+
+- Nome.
+- Aparência.
+- Personalidade.
+- Ocupação.
+- Motivação.
+- Contexto.
+- História anterior.
+- Relação com a investigação digital.
+- Uma razão convincente para investigar casos.
+
+A história deverá ser relativamente enxuta, mas suficientemente interessante para criar vínculo.
+
+Não criar uma narrativa excessivamente clichê sobre um hacker salvando o mundo.
+
+Não transformar o protagonista em um super-herói.
+
+O personagem deve ser alguém plausível, capaz de investigar, observar e raciocinar.
+
+## Proposta narrativa inicial
+
+Explore uma narrativa em que o protagonista trabalha com investigação e verificação de incidentes digitais, recebendo casos de diferentes pessoas e situações.
+
+Os casos iniciais podem parecer independentes.
+
+Conforme o jogador avança, pequenos detalhes narrativos, personagens recorrentes, mensagens, coincidências ou elementos encontrados em casos diferentes poderão sugerir uma conexão maior.
+
+Não revelar tudo imediatamente.
+
+Não criar uma conspiração gigantesca sem necessidade.
+
+A narrativa pode evoluir gradualmente, através de pequenas descobertas, sem obrigar o jogador a interromper a investigação para assistir longas cutscenes.
+
+A narrativa deverá complementar o gameplay.
+
+## Introdução
+
+Quando o jogador seleciona INICIAR JOGO:
+
+1. Realizar uma transição do menu.
+2. Apresentar uma introdução narrativa curta.
+3. Apresentar o protagonista e o contexto.
+4. Mostrar o ambiente.
+5. Conduzir o jogador até o computador.
+6. Iniciar a experiência investigativa.
+
+A introdução pode utilizar:
+
+- Sequência ilustrada.
+- Cinematic.
+- Texto narrativo.
+- Animações.
+- Áudio.
+- Movimento de câmera.
+- Transição de cenário.
+- Efeitos.
+
+Não transformar a introdução em uma longa sequência de texto.
+
+O jogador deverá poder pular ou acelerar a introdução.
+
+---
+
+# 9. LOADING SCREEN — SEQUÊNCIA DE INICIALIZAÇÃO
+
+Implementar uma tela de loading que possua personalidade.
+
+O loading não deve ser simplesmente:
+
+"Carregando..." + barra de progresso.
+
+## Conceito de loading
+
+Quando o jogador inicia o jogo ou entra em um caso, criar uma sequência visual relacionada à inicialização do computador ou à preparação da investigação.
+
+Exemplo conceitual:
+
+1. A tela escurece.
+2. Surge o ambiente.
+3. O personagem se aproxima da mesa ou se movimenta, se houver asset adequado.
+4. O computador está desligado ou em standby.
+5. O personagem liga o computador.
+6. O monitor ilumina o ambiente.
+7. Surge a inicialização do sistema fictício.
+8. Elementos do sistema aparecem.
+9. O jogo termina de carregar.
+10. A transição conduz o jogador à experiência.
+
+Essa é uma referência criativa, não uma exigência de animação literal se a solução visual disponível for diferente e superior.
+
+## Recursos visuais possíveis
+
+Utilizar o máximo de recursos apropriados:
+
+- Ilustração original.
+- Sequência de imagens.
+- Sprite animation.
+- Parallax.
+- Canvas.
+- CSS animation.
+- Motion graphics.
+- Efeitos de luz.
+- Screen flicker discreto.
+- Glitch controlado.
+- Partículas.
+- Transição de monitor.
+- Boot sequence.
+- Typing animation.
+- Loading progress.
+- Ambient animation.
+
+Se a geração de imagens estiver disponível, crie assets próprios para a sequência.
+
+Se houver possibilidade de criar uma sequência de frames ou sprite sheet, avalie sua utilização.
+
+Se for viável criar uma animação 2D ou 2.5D original, faça isso.
+
+## Áudio
+
+Adicionar, se apropriado:
+
+- Clique do botão.
+- Som de computador ligando.
+- Teclado.
+- Ventoinha.
+- Monitor.
+- Beeps discretos.
+- Sons de sistema.
+- Transição.
+
+Os sons deverão ser opcionais, controlados por configuração e respeitar as restrições de autoplay do navegador.
+
+## Tempo
+
+O loading deverá ser curto e agradável.
+
+Não criar uma espera artificial excessiva.
+
+Utilizar progresso real de carregamento quando disponível.
+
+Caso seja necessário um pequeno tempo de apresentação, manter a duração razoável e permitir skip quando apropriado.
+
+---
+
+# 10. POSSIBILIDADES DE 2D, 2.5D E 3D
+
+Não limite o projeto a componentes React e cards estáticos.
+
+Avalie de maneira realista as possibilidades de criar uma experiência visual mais rica dentro do navegador.
+
+## 2D
+
+Possibilidades:
+
+- Sprites.
+- Personagens.
+- Animações.
+- Cenários.
+- Objetos.
+- Efeitos.
+- Canvas.
+- Sequências de imagens.
+- Animações de ambiente.
+- Interações com objetos.
+
+## 2.5D
+
+Explore possibilidades como:
+
+- Parallax.
+- Camadas de cenário.
+- Perspectiva.
+- Iluminação.
+- Profundidade simulada.
+- Movimento de câmera.
+- Objetos em diferentes planos.
+- Elementos ambientais.
+- Animações de personagem.
+- Composições cinematográficas.
+
+O 2.5D é uma opção particularmente interessante para o menu, introdução, loading e momentos narrativos.
+
+## 3D
+
+Avalie a utilização de 3D somente quando trouxer benefício real.
+
+Possibilidades:
+
+- Cenário de escritório.
+- Mesa.
+- Computador.
+- Câmera.
+- Personagem.
+- Objetos.
+- Iluminação.
+- Movimento.
+
+Se utilizar Three.js ou outra solução 3D:
+
+- Não carregar uma engine pesada sem necessidade.
+- Controlar o desempenho.
+- Evitar cenas excessivamente complexas.
+- Garantir compatibilidade com computadores comuns.
+- Garantir fallback quando necessário.
+- Não comprometer o gameplay.
+- Considerar o peso final do build.
+
+## Decisão técnica
+
+Não escolher 3D simplesmente para impressionar.
+
+Escolher a técnica que produz a melhor experiência com o melhor equilíbrio entre:
+
+- Qualidade.
+- Performance.
+- Implementação.
+- Manutenção.
+- Compatibilidade.
+- Tempo.
+
+Uma composição 2.5D muito bem executada é preferível a um cenário 3D mal implementado.
+
+---
+
+# 11. A EXPERIÊNCIA DE GAMEPLAY — AMBIENTE DE COMPUTADOR
+
+Após a introdução, o jogador deverá entrar em uma experiência que realmente pareça estar utilizando um ambiente de investigação digital.
+
+A central não deverá parecer um dashboard.
+
+Ela deverá parecer um computador dentro do universo do jogo.
+
+Considere:
+
+- Monitor.
+- Área de trabalho.
+- Barra de sistema.
+- Aplicativos.
+- Browser.
+- Mensagens.
+- Arquivos.
+- Ferramentas.
+- Notificações.
+- Painéis.
+- Janelas.
+- Atalhos.
+- Indicadores.
+- Sistema fictício.
+
+O layout poderá ser inspirado conceitualmente na utilização de computadores em jogos, mas deve ser original.
+
+## Interação com janelas
+
+Implementar, quando apropriado:
+
+- Abrir aplicativos.
+- Fechar aplicativos.
+- Minimizar.
+- Maximizar.
+- Mover janelas.
+- Alternar entre janelas.
+- Abrir abas.
+- Navegar internamente.
+- Consultar informações.
+- Retornar ao ambiente.
+
+Não implementar todas essas funções se elas não fizerem sentido.
+
+Priorizar interações que enriqueçam a investigação.
+
+O jogador deve sentir que está operando um computador.
+
+---
+
+# 12. BROWSER E INTERNET FICTÍCIA
+
+Uma das características mais importantes do jogo será sua internet fictícia.
+
+Criar um navegador integrado ao ambiente.
+
+O navegador deverá possuir identidade própria, inspirada na experiência de navegadores reais e nos websites fictícios vistos em jogos como GTA IV e GTA V.
+
+Não copiar literalmente layouts, logos, marcas ou conteúdos.
+
+## Navegador
+
+Pode possuir:
+
+- Barra de endereço.
+- Abas.
+- Navegação interna.
+- Histórico.
+- Botão voltar.
+- Botão avançar.
+- Atualizar.
+- Favoritos.
+- Resultados de pesquisa fictícios.
+- Websites.
+- Páginas interativas.
+- Elementos investigáveis.
+
+## Websites fictícios
+
+Criar websites originais com personalidade.
+
+Exemplos:
+
+- E-commerce.
+- Rede social.
+- Fórum.
+- Serviço de entregas.
+- Empresa.
+- Página de suporte.
+- Site de notícias.
+- Portal de oportunidades.
+- Serviços fictícios.
+- Páginas de personagens.
+
+Os websites devem parecer websites reais, e não apenas cards dentro do jogo.
+
+Criar páginas com:
+
+- Tipografia.
+- Layout.
+- Header.
+- Navigation.
+- Conteúdo.
+- Footer.
+- Elementos interativos.
+- Identidade visual própria.
+- Diferentes estruturas.
+
+## Pesquisa fictícia
+
+Se implementada, a busca deverá utilizar dados locais do universo do jogo.
+
+O jogador pode encontrar:
+
+- Empresas.
+- Perfis.
+- Websites.
+- Informações.
+- Publicações.
+- Contextos.
+- Resultados relacionados.
+
+Não acessar a internet real.
+
+Não criar resultados aleatórios.
+
+Os resultados devem ser consistentes com os dados narrativos.
+
+---
+
+# 13. APLICATIVOS SIMULADOS
+
+Os aplicativos devem parecer produtos digitais reais dentro do universo do jogo.
+
+Criar interfaces distintas para:
+
+- Mensagens.
+- E-mail.
+- Comércio eletrônico.
+- Redes sociais.
+- Browser.
+- Serviços digitais.
+- Documentos.
+- Sistemas de consulta.
+- Ferramentas.
+
+Cada aplicativo deverá possuir:
+
+- Identidade visual.
+- Layout.
+- Tipografia.
+- Comportamento.
+- Navegação.
+- Interações.
+- Conteúdo contextual.
+
+Não utilizar a mesma estrutura de card para todos os aplicativos.
+
+Não aplicar uma identidade monocromática indiscriminadamente dentro dos aplicativos simulados.
+
+A central do jogo é monocromática.
+
+Os ambientes simulados poderão utilizar cores próprias, com moderação e coerência.
+
+---
+
+# 14. CASOS — INVESTIGAÇÕES NARRATIVAS
+
+O jogo deverá possuir casos com personalidade, contexto e interações.
+
+Não criar apenas uma mensagem suspeita e cinco pistas.
+
+Cada caso deverá possuir:
+
+- Briefing.
+- Contexto.
+- Personagens.
+- Objetivo.
+- Aplicativos.
+- Informações.
+- Interações.
+- Pistas.
+- Evidências.
+- Ferramentas.
+- Possíveis conclusões.
+- Consequências.
+- Feedback.
+- Pequenos detalhes narrativos.
+- Recompensas.
+
+Os casos deverão possuir ritmos diferentes.
+
+Alguns podem ser rápidos.
+
+Alguns podem exigir cruzamento de informações.
+
+Alguns podem ser mais narrativos.
+
+Alguns podem possuir elementos de humor.
+
+Alguns podem ser ambíguos.
+
+Alguns podem exigir cautela.
+
+Não tornar todas as investigações iguais.
+
+## Casos iniciais sugeridos
+
+Reaproveite e melhore o conceito dos casos já existentes quando forem úteis:
+
+- Oferta Imperdível.
+- Entrega Pendente.
+- O Perfil Perfeito.
+- Vaga dos Sonhos.
+- Compra Confirmada.
+
+Não é obrigatório manter exatamente esses títulos.
+
+Não é obrigatório manter a estrutura anterior.
+
+Crie a melhor experiência possível com base no conceito do jogo.
+
+---
+
+# 15. MECÂNICAS DE INVESTIGAÇÃO
+
+Implementar gameplay real.
+
+Possíveis mecânicas:
+
+## Inspeção
+
+O jogador examina elementos.
+
+Informações adicionais podem surgir.
+
+## Comparação
+
+O jogador compara informações entre diferentes fontes.
+
+## Pesquisa
+
+O jogador utiliza aplicativos e ferramentas para encontrar contexto.
+
+## Verificação
+
+O jogador valida informações.
+
+## Coleta
+
+O jogador registra evidências.
+
+## Conexões
+
+O jogador relaciona informações.
+
+## Descobertas
+
+O jogador pode encontrar informações opcionais.
+
+## Decisão
+
+O jogador conclui a investigação.
+
+## Consequências
+
+O resultado da decisão influencia o relatório e a progressão.
+
+As mecânicas devem ser implementadas de maneira contextual.
+
+Não transformar tudo em botões "Analisar".
+
+Não criar ações repetitivas sem significado.
+
+---
+
+# 16. PERSONAGEM E NARRATIVA
+
+Criar um protagonista original.
+
+Desenvolver sua identidade com profundidade suficiente para que ele não pareça apenas um avatar decorativo.
+
+A história deve incluir:
+
+- Introdução.
+- Motivação.
+- Contexto profissional ou pessoal.
+- Relação com o mundo digital.
+- Razão para investigar.
+- Personagens secundários.
+- Evolução.
+
+O protagonista pode aparecer:
+
+- No menu.
+- Na introdução.
+- Em momentos narrativos.
+- Em interações.
+- Em cutscenes.
+- Em pequenas animações.
+
+Não é necessário que ele esteja visível o tempo inteiro.
+
+O uso de uma silhueta, ilustração, sprite, retrato, sequência animada ou personagem 2.5D pode ser adequado.
+
+A presença do protagonista deverá contribuir para a atmosfera.
+
+## Narrativa contínua
+
+Os casos poderão ter histórias independentes, mas pequenas conexões entre eles.
+
+O jogador poderá descobrir:
+
+- Personagens recorrentes.
+- Informações.
+- Mensagens.
+- Referências.
+- Pistas de uma história maior.
+- Mudanças no ambiente.
+- Eventos.
+
+A narrativa deverá ser opcionalmente aprofundada pela exploração.
+
+Não obrigar o jogador a ler longos diálogos para começar a jogar.
+
+---
+
+# 17. HUD E INTERFACE DURANTE O GAMEPLAY
+
+Criar uma interface própria para gameplay.
+
+A HUD deverá ser discreta, funcional e consistente com o universo.
+
+Pode incluir:
+
+- Identificação do caso.
+- Objetivo atual.
+- Acesso às ferramentas.
+- Evidências.
+- Notificações.
+- Progresso.
+- Navegação.
+- Atalhos.
+- Ajuda contextual.
+
+Não deixar a HUD ocupar espaço desnecessário.
+
+Não utilizar cartões gigantes.
+
+Não transformar a investigação em dashboard.
+
+A interface deverá priorizar o ambiente investigado e as interações.
+
+---
+
+# 18. ANIMAÇÕES E MICROINTERAÇÕES
+
+O jogo deverá possuir animações.
+
+Utilizar animações para:
+
+- Entrada de menu.
+- Seleção.
+- Transição de telas.
+- Loading.
+- Abertura de janelas.
+- Fechamento.
+- Minimização.
+- Maximização.
+- Notificações.
+- Descoberta de evidências.
+- Registro.
+- Decisão.
+- Resultado.
+- Conquistas.
+- Interações.
+- Ambiente.
+
+Criar motion design com propósito.
+
+As animações deverão ter timing, easing e ritmo.
+
+Evitar animações infantis.
+
+Evitar excesso de bounce.
+
+Evitar transições longas que interrompam o gameplay.
+
+Permitir redução de movimento nas configurações.
+
+---
+
+# 19. ÁUDIO E AMBIÊNCIA
+
+Utilizar áudio para aumentar a imersão.
+
+Possíveis sons:
+
+- Ambiente.
+- Computador.
+- Teclado.
+- Mouse.
+- Notificações.
+- Navegação.
+- Interação.
+- Descoberta.
+- Confirmação.
+- Alertas.
+- Transições.
+- Música.
+
+A música deverá possuir uma identidade apropriada.
+
+Não utilizar música genérica de suspense continuamente.
+
+Criar uma ambientação sonora sutil.
+
+Se não houver assets disponíveis, utilizar sons originais, proceduralmente gerados ou recursos locais licenciados.
+
+O áudio deve:
+
+- Ser opcional.
+- Possuir controles.
+- Não iniciar de maneira incompatível com políticas de autoplay.
+- Não ser excessivamente alto.
+- Não interromper diálogos.
+
+---
+
+# 20. CONFIGURAÇÕES
+
+Criar uma tela de opções com aparência de jogo.
+
+Implementar configurações funcionais, incluindo quando aplicável:
+
+- Volume geral.
+- Música.
+- Efeitos.
+- Mute.
+- Redução de animações.
+- Preferências visuais.
+- Tela cheia.
+- Controles.
+- Sensibilidade de interação, se houver mecânica que justifique.
+- Idioma, somente se houver suporte real.
+
+As opções devem persistir.
+
+Não apresentar configurações falsas.
+
+---
+
+# 21. COMO JOGAR
+
+Criar uma seção de tutorial integrada ao universo.
+
+Explicar de maneira visual:
+
+- Movimento entre aplicativos.
+- Navegação.
+- Inspeção.
+- Interação.
+- Evidências.
+- Ferramentas.
+- Decisões.
+- Controles de teclado.
+- Mouse.
+
+O tutorial deverá ser curto.
+
+Preferir ensinar através da própria primeira investigação, com instruções contextuais.
+
+Evitar um tutorial longo e cansativo.
+
+---
+
+# 22. CRÉDITOS
+
+Criar uma tela de créditos com identidade visual.
+
+Apresentar:
+
+- Criador.
+- Desenvolvimento.
+- Design.
+- Recursos utilizados.
+- Créditos de assets, quando necessários.
+- Agradecimentos.
+
+Não inventar colaboradores.
+
+Não inventar empresas ou créditos.
+
+Utilizar apenas informações disponíveis e créditos pertinentes.
+
+---
+
+# 23. PROGRESSÃO, SAVE E CONTINUIDADE
+
+Implementar um sistema de progressão consistente.
+
+O jogador deverá poder:
+
+- Iniciar.
+- Continuar.
+- Selecionar casos desbloqueados.
+- Consultar casos concluídos.
+- Revisitar casos.
+- Visualizar resultados.
+- Desbloquear conquistas.
+- Salvar progresso.
+
+Utilizar persistência local.
+
+Implementar um mecanismo seguro de reset.
+
+Não perder o progresso por uma atualização de página.
+
+Evitar persistência excessiva de dados irrelevantes.
+
+---
+
+# 24. DIREÇÃO TÉCNICA
+
+O projeto atual deve ser auditado antes de mudanças.
+
+Preservar o que estiver funcionando.
+
+Refatorar o que estiver dificultando a experiência.
+
+Stack preferencial:
+
+- React.
+- TypeScript.
+- Vite.
+- CSS ou CSS Modules.
+- Zustand, se apropriado.
+- LocalStorage.
+- Canvas, se houver necessidade de composição ou animação.
+- Three.js, somente se houver benefício real para 3D.
+- Bibliotecas de animação, se realmente necessárias.
+
+Não introduzir dependências sem justificativa.
+
+A arquitetura deverá permitir separar:
+
+- Menu.
+- Game shell.
+- Narrative.
+- Loading.
+- Cases.
+- Apps.
+- Browser.
+- Gameplay.
+- Evidence.
+- Tools.
+- Decisions.
+- Progress.
+- Achievements.
+- Audio.
+- Settings.
+- Persistence.
+- Assets.
+
+Evitar componentes gigantes.
+
+Evitar lógica de jogo dentro de componentes puramente visuais.
+
+---
+
+# 25. USO DA CAPACIDADE DO GOOGLE AI STUDIO
+
+Utilize as capacidades disponíveis no ambiente de desenvolvimento.
+
+Não se limite a editar arquivos de texto.
+
+Aproveite, quando disponível:
+
+- Preview.
+- Execução.
+- Análise.
+- Geração de código.
+- Geração de imagens.
+- Criação de assets.
+- Modificação de múltiplos arquivos.
+- Refatoração.
+- Debugging.
+- Testes.
+- Iteração visual.
+- Exploração de alternativas.
+
+Se for possível gerar assets visuais diretamente, faça isso.
+
+Se for possível avaliar visualmente o resultado, utilize essa capacidade.
+
+Se uma implementação estiver visualmente fraca, não considere concluída apenas porque o código compila.
+
+Se uma mecânica não estiver funcionando, corrija-a.
+
+Se a solução estiver parecendo uma aplicação web genérica, reavalie o design.
+
+---
+
+# 26. PC-FIRST
+
+O desktop é a plataforma principal.
+
+Priorizar:
+
+- 16:9.
+- 1920 × 1080.
+- 1366 × 768 como referência menor.
+- Mouse.
+- Teclado.
+- Janelas.
+- Ambientes amplos.
+- Composição.
+- Profundidade.
+- HUD.
+- Experiência de jogo.
+
+Não criar mobile-first.
+
+Não utilizar padrões de landing page.
+
+Não transformar a tela em uma coluna de cards.
+
+Não reduzir o jogo a uma aplicação responsiva.
+
+Mobile deverá ser adaptado posteriormente sem comprometer o desktop.
+
+---
+
+# 27. PERFORMANCE E COMPATIBILIDADE
+
+O jogo deverá ser compatível com navegadores modernos.
+
+Garantir:
+
+- Build otimizado.
+- Assets locais.
+- Performance adequada.
+- Animações eficientes.
+- Carregamento razoável.
+- Compatibilidade com produção.
+- Ausência de erros críticos.
+- Persistência funcional.
+- Funcionamento sem internet durante gameplay.
+- Layout desktop consistente.
+- Fallbacks para recursos visuais complexos.
+
+Não utilizar 3D ou efeitos pesados sem avaliar desempenho.
+
+---
+
+# 28. GITHUB E VERCEL
+
+O projeto deverá continuar preparado para versionamento no GitHub e hospedagem na Vercel.
+
+Garantir:
+
+- Estrutura profissional.
+- README.
+- .gitignore.
+- Dependências consistentes.
+- Build de produção.
+- Paths corretos.
+- Assets locais.
+- Compatibilidade com Vercel.
+- Nenhuma dependência de localhost.
+- Nenhum segredo exposto.
+- Nenhuma API externa obrigatória.
+
+Não criar backend.
+
+Não adicionar banco de dados.
+
+Não adicionar autenticação.
+
+Não adicionar infraestrutura desnecessária.
+
+---
+
+# 29. CRITÉRIOS PARA CONSIDERAR O OVERHAUL BEM-SUCEDIDO
+
+O overhaul só poderá ser considerado bem-sucedido se:
+
+1. O jogo deixar de parecer infantil.
+2. O jogo deixar de parecer uma aplicação ou dashboard.
+3. O menu principal parecer menu de videogame.
+4. Existirem opções funcionais.
+5. Existir seção Como Jogar.
+6. Existirem créditos.
+7. Existir uma experiência de iniciar jogo.
+8. Existir uma introdução narrativa.
+9. Existir um protagonista.
+10. Existir uma transição/loading com personalidade.
+11. A estética monocromática for respeitada.
+12. A tipografia possuir identidade.
+13. A experiência possuir ritmo.
+14. O computador simulado parecer um ambiente de jogo.
+15. O browser possuir identidade e navegação fictícia.
+16. Os aplicativos possuírem interfaces diferenciadas.
+17. Existir gameplay real.
+18. A investigação for interativa.
+19. As evidências tiverem significado.
+20. As ferramentas funcionarem.
+21. As decisões produzirem resultados.
+22. A narrativa estiver integrada.
+23. Existirem animações bem executadas.
+24. O áudio possuir controle.
+25. A experiência funcionar no desktop.
+26. O jogo não depender da internet para gameplay.
+27. O projeto estiver preparado para GitHub.
+28. O projeto estiver preparado para Vercel.
+29. O código estiver organizado.
+30. A experiência geral parecer um jogo independente original.
+
+---
+
+# 30. ORDEM DE PRIORIDADE
+
+Priorize nesta ordem:
+
+1. Identidade e direção artística.
+2. Sensação de estar jogando um videogame.
+3. Menu e experiência de entrada.
+4. Introdução e protagonista.
+5. Ambiente de computador imersivo.
+6. Gameplay.
+7. Interfaces simuladas.
+8. Casos e narrativa.
+9. Evidências e ferramentas.
+10. Animações.
+11. Áudio.
+12. Progressão.
+13. Refinamento.
+14. Performance.
+15. Compatibilidade.
+
+Não priorize quantidade de recursos em detrimento da experiência.
+
+---
+
+# 31. EXECUÇÃO
+
+Não responda somente com um plano de mudanças.
+
+Faça a auditoria e implemente diretamente o overhaul no projeto atual.
+
+Se precisar de novos assets, crie-os utilizando as capacidades disponíveis.
+
+Se precisar de uma nova estrutura, refatore.
+
+Se algum recurso não puder ser implementado, explique claramente e ofereça uma alternativa técnica.
+
+Não declare funcionalidades concluídas sem implementá-las.
+
+Não declare testes executados sem realmente executá-los.
+
+Não interrompa a implementação para pedir autorização em decisões de design comuns.
+
+Utilize autonomia criativa e técnica.
+
+---
+
+# 32. RESULTADO ESPERADO
+
+Quero abrir o Você Clicaria? e sentir que estou entrando em um videogame.
+
+Quero um menu que possua personalidade.
+
+Quero uma introdução que me apresente ao universo.
+
+Quero um personagem.
+
+Quero transições.
+
+Quero um loading que faça parte da experiência.
+
+Quero abrir um computador fictício.
+
+Quero navegar por sites que pareçam sites de verdade.
+
+Quero ler mensagens, explorar interfaces, encontrar informações e investigar.
+
+Quero animações.
+
+Quero som, quando ativado.
+
+Quero situações interessantes.
+
+Quero casos que me façam pensar.
+
+Quero uma experiência com personalidade, não uma aplicação com temática de golpes.
+
+Quero uma estética predominantemente preta, branca e cinza, sofisticada e reconhecível.
+
+Quero que a tecnologia seja utilizada para criar a experiência, e não para encher o projeto de ferramentas desnecessárias.
+
+Quero um jogo original, divertido, interativo, atmosférico, bem desenvolvido e com qualidade suficiente para ser publicado como um projeto independente.
+
+**Não faça apenas uma interface. Construa a experiência de um jogo.**
+
+Comece auditando o projeto atual. Tome as decisões criativas e técnicas necessárias. Implemente o redesign de maneira profunda, preserve funcionalidades úteis, corrija problemas e execute o jogo para validar o resultado.
+
+O objetivo é transformar Você Clicaria? em um verdadeiro jogo de investigação digital com identidade própria.

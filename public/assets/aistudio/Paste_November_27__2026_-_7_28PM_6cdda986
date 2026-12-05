@@ -1,0 +1,886 @@
+# VOCÊ CLICARIA? — PROMPT 03
+## CASE EXPANSION, INVESTIGATIVE CONTENT & NARRATIVE DESIGN
+
+You are now acting as a Senior Game Designer, Narrative Designer, Digital Investigation Specialist, Game Systems Designer, and Frontend Engineer working on **Você Clicaria?**, an immersive digital investigation game.
+
+The previous development stages have already established the game's visual identity, interface design, atmosphere, operating system, fictional applications, and core gameplay.
+
+Your task now is to expand the game's investigative content by creating new, complete, playable cases and integrating them into the existing game.
+
+This is a content expansion phase.
+
+The objective is to make the game significantly more diverse, replayable, interesting, believable, and intellectually engaging through carefully designed investigations.
+
+**Do not merely write case descriptions. Implement the actual playable cases within the existing game.**
+
+---
+
+# 1. PRIMARY OBJECTIVE
+
+Expand the game's existing case library with new, high-quality investigations.
+
+The new cases must introduce:
+
+- New situations.
+- New narratives.
+- New characters.
+- New digital contexts.
+- New types of suspicious behavior.
+- Legitimate situations.
+- Ambiguous situations.
+- Different investigative approaches.
+- Meaningful evidence.
+- Different reasoning requirements.
+- Interesting consequences.
+- Varied decision-making experiences.
+
+The player should not feel that every case is the same investigation with different names, messages, and images.
+
+Every case must have its own identity, narrative context, investigative structure, and reasoning experience.
+
+Prioritize **quality, variety, authenticity, and gameplay depth over quantity**.
+
+---
+
+# 2. INSPECT THE EXISTING PROJECT FIRST
+
+Before creating new cases, inspect the actual current implementation.
+
+Understand:
+
+- The existing case catalog.
+- The number of playable cases.
+- Existing case identifiers.
+- Case structure.
+- Case progression.
+- Case unlocking.
+- Investigation logic.
+- Evidence system.
+- Evidence states.
+- Scoring system.
+- Decision system.
+- Case reports.
+- Available applications.
+- Existing fictional websites.
+- Existing characters.
+- Existing assets.
+- Existing narrative content.
+- Existing case-related interactions.
+- The way cases are implemented and registered in the code.
+
+Inspect the previous cases carefully.
+
+Do not duplicate existing narratives, scenarios, evidence, or investigation patterns.
+
+Reuse existing systems and components whenever appropriate.
+
+The previous cases must remain fully playable and unchanged in their intended content, outcomes, and progression.
+
+---
+
+# 3. CASE EXPANSION REQUIREMENT
+
+Create **6 new complete playable cases**.
+
+The new cases must be added to the existing case library and integrated with the current progression and case-selection systems.
+
+Do not replace existing cases.
+
+Do not delete existing cases.
+
+Do not rewrite existing cases as a substitute for adding new content.
+
+Do not create six superficial case cards that lead to incomplete or nonfunctional experiences.
+
+Each new case must be playable from its introduction through its investigation, decision, outcome, and final report.
+
+The new cases should substantially expand the variety of experiences available in the game.
+
+---
+
+# 4. CASE VARIETY — IMPORTANT
+
+The six new cases must cover different types of digital situations.
+
+Do not make all six cases phishing scams.
+
+Do not make all six cases revolve around suspicious messages.
+
+Do not make every case solvable by identifying a fake URL.
+
+Create a varied case library that includes multiple types of situations, such as:
+
+- Social engineering.
+- Impersonation.
+- Marketplace transactions.
+- Digital misinformation.
+- Suspicious requests involving money or personal information.
+- Privacy and security situations.
+- Legitimate communications that initially appear suspicious.
+- Misleading information without a financial scam.
+- Contextual manipulation.
+- Situations where the player must verify information before deciding.
+- Situations where the safest action is to wait, gather more evidence, or avoid making an unsupported conclusion.
+
+Use your creative judgment to select the strongest six cases.
+
+Ensure that each case introduces a distinct experience rather than repeating the same gameplay structure.
+
+---
+
+# 5. REQUIRED NARRATIVE VARIETY
+
+Across the six new cases, the overall library must contain the following types of situations.
+
+## A. A case involving social engineering
+
+Create an investigation in which the player must understand the behavior, context, and intentions of someone interacting with the protagonist or another character.
+
+The suspicious behavior should not necessarily be immediately obvious.
+
+The player should need to examine contextual clues, communication history, identity, inconsistencies, or the progression of the interaction.
+
+## B. A case involving a transaction or commercial interaction
+
+Create a case involving an online purchase, marketplace, service, seller, buyer, advertisement, payment request, or commercial interaction.
+
+The investigation must involve more than simply checking whether a price is too good to be true.
+
+Include contextual evidence that helps distinguish a legitimate transaction from a suspicious one.
+
+## C. A legitimate case
+
+At least one new case must involve a legitimate digital situation.
+
+The player must have a reasonable opportunity to initially suspect something but ultimately discover that the situation is legitimate, safe, or adequately verified.
+
+The investigation must reward careful reasoning rather than reflexive suspicion.
+
+## D. A misinformation or contextual manipulation case
+
+At least one case must involve misleading information, manipulated context, a rumor, misleading media, a questionable claim, or a publication that requires verification.
+
+The investigation must involve examining the origin, context, corroboration, evidence, or reliability of information.
+
+Avoid making this merely a fake-news quiz.
+
+## E. An ambiguous case
+
+At least one case must involve uncertainty.
+
+The available evidence may be incomplete, contradictory, insufficient, or inconclusive.
+
+The player must be allowed to recognize that a definitive conclusion cannot responsibly be made with the information currently available.
+
+The game should reward appropriately cautious reasoning when the evidence does not support certainty.
+
+## F. A case with a different investigative rhythm
+
+At least one case must differ significantly from the typical message-based investigation.
+
+Use the existing game environment creatively.
+
+For example, the player may need to examine multiple applications, compare information across websites, inspect files, review media, reconstruct events, or connect separate pieces of information.
+
+Do not create a new gameplay system solely for this purpose if existing systems can support it.
+
+A case may satisfy multiple categories, but the six cases must remain genuinely distinct.
+
+---
+
+# 6. CASE DESIGN QUALITY
+
+Each case must be designed as a complete investigation.
+
+A case must not consist of:
+
+- A short scenario.
+- One suspicious message.
+- One obvious clue.
+- Three arbitrary choices.
+- A generic explanation.
+
+Every case must contain a coherent investigative process.
+
+The player must understand:
+
+- What happened.
+- Why the situation matters.
+- What they are trying to determine.
+- What information is available.
+- What information is missing.
+- What actions they can take.
+- What evidence is relevant.
+- How evidence supports or contradicts hypotheses.
+- What consequences may result from their decisions.
+
+The cases must feel like real situations occurring inside the game's fictional digital world.
+
+---
+
+# 7. REQUIRED CASE STRUCTURE
+
+Use the existing implementation and adapt the following structure to its architecture.
+
+Each new case must contain:
+
+## 7.1 Case identity
+
+- Unique case ID.
+- Case title.
+- Short subtitle.
+- Case category.
+- Difficulty.
+- Estimated investigation duration.
+- Appropriate visual identity.
+- Relevant characters.
+- Relevant applications.
+- Case status and unlock integration.
+
+Titles should be memorable, natural, and appropriate for the game's atmosphere.
+
+Avoid generic titles such as "Case 4", "Cyber Scam", or "Suspicious Message".
+
+## 7.2 Case introduction
+
+Create a concise, immersive briefing.
+
+The introduction should establish:
+
+- The situation.
+- The context.
+- The player's objective.
+- The initial information.
+- Why the player is investigating.
+- What is at stake.
+
+Do not immediately reveal the answer.
+
+Avoid long exposition.
+
+The player should be motivated to investigate.
+
+## 7.3 Narrative context
+
+Create a believable situation with enough context to understand the people, events, and digital interactions involved.
+
+Characters must have natural motivations and believable communication styles.
+
+Avoid exaggerated dialogue, artificial exposition, and obvious villain behavior.
+
+Not every suspicious person must be malicious.
+
+Not every mistake must be intentional.
+
+Not every digital situation must involve criminal activity.
+
+## 7.4 Investigative environment
+
+Use the existing applications, websites, documents, messages, and tools as investigative environments.
+
+Cases may require the player to move between multiple sources of information.
+
+The investigation must be integrated with the existing fictional digital ecosystem.
+
+Avoid presenting all evidence in a single screen.
+
+## 7.5 Evidence and clues
+
+Every case must contain multiple meaningful clues.
+
+Each clue must have a purpose.
+
+Evidence must not be decorative.
+
+The player should be able to understand why each piece of evidence matters.
+
+Use different evidence types when appropriate, such as:
+
+- Messages.
+- Emails.
+- Images.
+- Screenshots.
+- Documents.
+- Websites.
+- Profiles.
+- Transaction records.
+- Dates.
+- Metadata.
+- Publications.
+- Videos.
+- Statements.
+- Contextual information.
+- Cross-platform information.
+
+Only use evidence types supported by the existing game or implement their integration using the existing architecture.
+
+Each case must contain enough meaningful evidence to support a complete investigation.
+
+Target approximately **5–8 relevant evidence items per case**, adjusting when the existing mechanics make a different quantity more appropriate.
+
+Avoid unnecessary clues that only inflate the evidence count.
+
+## 7.6 Evidence relationships
+
+Where appropriate, create relationships between clues.
+
+Examples:
+
+- A message contradicts a website.
+- A profile conflicts with a claim.
+- A date does not match the described event.
+- A document corroborates another source.
+- A transaction detail changes the interpretation of a conversation.
+- An apparently suspicious detail becomes understandable after examining additional context.
+
+The player should be able to reason about relationships between evidence.
+
+Do not make every clue independently reveal the final answer.
+
+## 7.7 Inspectable interactions
+
+Create meaningful investigative interactions using the existing systems.
+
+The player may need to:
+
+- Open a source.
+- Inspect a detail.
+- Verify information.
+- Compare information.
+- Examine a document.
+- Review a profile.
+- Analyze a message.
+- Check a publication.
+- Cross-reference evidence.
+- Discover a contradiction.
+- Establish contextual information.
+
+Actions must provide meaningful information or a useful investigative result.
+
+Do not create buttons that simply reveal arbitrary text without an investigative purpose.
+
+## 7.8 Decision phase
+
+Every case must have a meaningful final decision.
+
+Use the existing decision system.
+
+Decisions should reflect the actual investigation and its findings.
+
+Where appropriate, provide options representing different actions, such as:
+
+- Proceed.
+- Verify further.
+- Contact the source through an independently verified channel.
+- Report.
+- Block.
+- Ignore.
+- Avoid sharing information.
+- Wait for additional information.
+- Preserve evidence.
+- Make a cautious decision.
+
+Do not use the same three decision options in every case.
+
+The options must be appropriate to the specific situation.
+
+## 7.9 Outcomes and consequences
+
+Each case must have meaningful outcome variations.
+
+The game must recognize when the player:
+
+- Makes a correct decision supported by evidence.
+- Makes a correct decision without sufficient investigation.
+- Makes an incorrect decision.
+- Recognizes uncertainty.
+- Takes an unnecessarily risky action.
+- Avoids unnecessary escalation.
+- Fails to verify important information.
+
+Use the existing scoring and reporting systems.
+
+Do not invent a new scoring system for each case.
+
+Consequences must be logically consistent with the situation.
+
+## 7.10 Final report
+
+Each case must produce a meaningful final report.
+
+The report should explain:
+
+- What actually happened.
+- The correct interpretation of the situation.
+- Which evidence was important.
+- Which evidence supported the conclusion.
+- Which evidence contradicted assumptions.
+- Why the player's decision was appropriate or inappropriate.
+- What could have happened as a consequence.
+- What can be learned from the investigation.
+
+Avoid generic feedback such as "You got it right" or "Be careful next time."
+
+Feedback must be specific to the case and the player's actions.
+
+---
+
+# 8. INVESTIGATIVE DEPTH
+
+Do not turn the game into a quiz.
+
+The core experience must remain:
+
+**Observe → Investigate → Verify → Decide**
+
+The player should actively explore the digital environment.
+
+The answer should not be obvious from the case introduction.
+
+Avoid:
+
+- Obvious red flags in every message.
+- Suspicious URLs in every case.
+- Excessive spelling mistakes as the primary clue.
+- Every suspicious person behaving like a villain.
+- Every case having a predictable conclusion.
+- Repeated investigation patterns.
+- Arbitrary clues.
+- Unnecessary pop-ups that reveal answers.
+- Decisions that are disconnected from collected evidence.
+
+Encourage critical thinking, contextual analysis, verification, and responsible decision-making.
+
+---
+
+# 9. DIFFICULTY AND PROGRESSION
+
+Design a sensible progression across the new cases.
+
+Difficulty must come from the quality and complexity of the investigation, not from hiding information or making clues impossible to find.
+
+Use a progression such as:
+
+- Easier cases: more contextual guidance, fewer sources, clearer relationships.
+- Intermediate cases: multiple sources, contradictions, and contextual verification.
+- Harder cases: conflicting evidence, uncertainty, subtle manipulation, or complex reasoning.
+
+Do not make every case progressively harder in a strictly linear fashion.
+
+Vary the investigative experience.
+
+The case library should allow players to encounter different levels of complexity and different types of reasoning.
+
+Integrate new cases into the existing progression system without breaking current unlocks or saved progress.
+
+---
+
+# 10. CHARACTER AND DIALOGUE QUALITY
+
+Create believable characters.
+
+Their dialogue should reflect:
+
+- Their personality.
+- Their context.
+- Their relationship to the situation.
+- Their communication habits.
+- Their emotional state.
+- Their level of knowledge.
+
+Avoid:
+
+- Robotic dialogue.
+- Repetitive expressions.
+- Exaggerated suspicious behavior.
+- Characters explaining the entire case through one message.
+- Artificially inserted educational language.
+- Characters speaking like cybersecurity manuals.
+
+Use natural Brazilian Portuguese in the primary version.
+
+Preserve the game's localization architecture and provide English translations if the existing game supports English.
+
+---
+
+# 11. DIGITAL ENVIRONMENT INTEGRATION
+
+Integrate cases with the existing fictional ecosystem.
+
+Use existing applications and services where appropriate, including but not limited to:
+
+- ZapVer.
+- CaixaPostal.
+- ConectaBR.
+- ConsultaLocal.
+- Arquivos.
+- Bloco de Notas.
+- TelaFio.
+- Browser.
+- Existing fictional websites.
+- Existing investigation tools.
+
+Use these applications creatively.
+
+Do not force every case to use all applications.
+
+Cases should use only the digital environments that make narrative and investigative sense.
+
+Ensure information is consistent across platforms.
+
+If a character appears in multiple applications, their identity, behavior, profile, communication, and contextual information must remain consistent.
+
+If a website is referenced in a message, it must exist and contain the relevant information.
+
+If a file is referenced, it must be available within the game.
+
+If a video is referenced, it must exist in the current implementation or be properly integrated.
+
+Do not create broken links, references, missing content, or fictional information that cannot be inspected.
+
+---
+
+# 12. CASE CONCEPTS — CREATIVE DIRECTION
+
+Use the following concepts as inspiration, not rigid templates.
+
+Develop six original cases with different narratives and investigative experiences.
+
+Avoid duplicating the existing cases.
+
+### Concept A — Identity and social engineering
+
+A digital interaction gradually develops into a situation where identity, intent, trust, or contextual information must be examined.
+
+The player should investigate the interaction rather than immediately judge it.
+
+### Concept B — A commercial interaction
+
+An online purchase, service, marketplace, seller, buyer, or transaction creates a situation that requires verification.
+
+The evidence must allow the player to distinguish between legitimate and suspicious behavior.
+
+### Concept C — A legitimate situation that appears suspicious
+
+The player encounters a situation that initially raises concerns.
+
+Investigation reveals legitimate context.
+
+The case should reward verification and challenge reflexive suspicion.
+
+### Concept D — Information and context
+
+A publication, image, video, rumor, or claim spreads through a digital environment.
+
+The player must investigate origin, context, and corroboration.
+
+### Concept E — Uncertainty and insufficient evidence
+
+The player encounters a situation in which some information is concerning but insufficient to support a definitive conclusion.
+
+The investigation must recognize the value of cautious judgment.
+
+### Concept F — A multi-source investigation
+
+The player reconstructs a situation by connecting information across multiple digital environments.
+
+The investigation should require meaningful cross-referencing.
+
+These six concepts may overlap in their subject matter, but their narrative structure, investigative flow, evidence, and decisions must be distinct.
+
+Use creative freedom to produce the strongest cases possible.
+
+---
+
+# 13. CASE QUALITY REQUIREMENTS
+
+Each new case must satisfy the following standards.
+
+### Narrative
+
+- Original scenario.
+- Believable context.
+- Natural dialogue.
+- Consistent characters.
+- Appropriate pacing.
+- Meaningful stakes.
+
+### Investigation
+
+- Clear objective.
+- Multiple relevant clues.
+- Meaningful inspection.
+- Contextual reasoning.
+- Appropriate verification.
+- Logical evidence relationships.
+
+### Gameplay
+
+- Complete playable flow.
+- Functional interactions.
+- Meaningful decisions.
+- Appropriate outcomes.
+- Case-specific feedback.
+
+### Educational value
+
+- A practical lesson that emerges naturally from the investigation.
+- No forced lectures.
+- No generic cybersecurity tips disconnected from the case.
+- No assumption that every situation is malicious.
+- No reward for blindly distrusting everything.
+
+### Quality
+
+- No filler.
+- No repeated narratives.
+- No artificial difficulty.
+- No obvious answers.
+- No arbitrary evidence.
+- No incomplete cases.
+
+---
+
+# 14. IMPLEMENTATION AND ARCHITECTURE
+
+Use the existing architecture and systems.
+
+Before implementing, determine how the project currently defines, registers, renders, and evaluates cases.
+
+Implement the new cases in a manner consistent with the existing codebase.
+
+Where appropriate:
+
+- Reuse case components.
+- Reuse evidence components.
+- Reuse application interfaces.
+- Reuse decision systems.
+- Reuse report systems.
+- Reuse state management.
+- Reuse existing data structures.
+- Reuse existing visual design tokens.
+
+If the current case architecture has become difficult to maintain, make targeted improvements only when necessary to support the new content.
+
+Avoid unnecessary refactoring.
+
+Do not create six unrelated implementations with duplicated code.
+
+Maintain a clear separation between case content and shared game logic wherever the existing architecture supports it.
+
+Use typed data and validate case content if the project already has a suitable system.
+
+Do not introduce unnecessary dependencies.
+
+---
+
+# 15. FUNCTIONAL REQUIREMENTS
+
+Every new case must be properly integrated.
+
+Verify:
+
+- The case appears in the correct location.
+- The case can be opened.
+- The briefing is displayed.
+- The investigation starts correctly.
+- Relevant applications are accessible.
+- Evidence can be discovered.
+- Evidence can be inspected.
+- Evidence states update correctly.
+- Investigative actions function.
+- Decisions are available.
+- Outcomes are calculated correctly.
+- The final report is displayed.
+- Case completion is recorded.
+- Progression works.
+- Existing save data remains intact.
+- The case can be revisited if supported by the existing game.
+- The case does not interfere with other cases.
+- There are no missing assets or broken references.
+- No interaction is merely decorative or nonfunctional.
+
+Do not claim an interaction is functional unless you have verified it in the implementation.
+
+---
+
+# 16. PRESERVE THE EXISTING GAME
+
+This is an expansion, not a replacement.
+
+Preserve:
+
+- The current visual identity.
+- The current game environment.
+- Existing cases.
+- Existing case IDs.
+- Existing narrative content.
+- Existing characters.
+- Existing progression.
+- Existing evidence.
+- Existing scoring.
+- Existing achievements.
+- Existing applications.
+- Existing save data.
+- Existing settings.
+- Existing functionality.
+- The current architecture and technology stack.
+
+Do not reset player progress.
+
+Do not migrate or replace the framework.
+
+Do not rewrite existing case logic unnecessarily.
+
+Do not remove any previously implemented features.
+
+Do not change existing case solutions, evidence requirements, or outcomes.
+
+If integration requires changes to shared components, ensure that all existing cases remain compatible.
+
+---
+
+# 17. VISUAL QUALITY
+
+All six cases must inherit the visual quality of the completed Visual Overhaul and Visual QA stages.
+
+Do not create new cases that look like they were added to an older version of the game.
+
+Ensure that:
+
+- Case introductions match the current artistic direction.
+- Evidence interfaces match the current visual system.
+- Characters use the current portrait style.
+- Websites match their respective visual identities.
+- Messages and emails feel authentic.
+- Media assets are correctly integrated.
+- Decisions and reports are polished.
+- New content feels native to the game.
+
+Do not use generic cards and text as a substitute for meaningful digital environments.
+
+Use the game's existing interfaces to tell stories.
+
+---
+
+# 18. PERFORMANCE AND RELIABILITY
+
+Ensure that adding the new cases does not significantly degrade performance.
+
+Review:
+
+- Asset loading.
+- Case data loading.
+- Rendering.
+- State updates.
+- Application interactions.
+- Evidence tracking.
+- Animations.
+- Memory usage.
+
+Avoid loading unnecessary assets globally if they can be loaded when needed.
+
+Ensure new content does not create unnecessary rendering complexity.
+
+Preserve compatibility with the existing local storage and save system.
+
+---
+
+# 19. EXECUTION PROCESS
+
+Follow this workflow:
+
+### Step 1 — Inspect
+
+Analyze the current project, case catalog, mechanics, applications, and content architecture.
+
+### Step 2 — Design
+
+Develop six distinct cases with different narratives, investigative patterns, evidence relationships, and decisions.
+
+### Step 3 — Validate case designs
+
+Ensure the six cases are not repetitive and that each case has sufficient evidence and a logically supported conclusion.
+
+### Step 4 — Implement
+
+Add all six cases directly to the existing game.
+
+Implement their actual content, interactions, evidence, decision logic, outcomes, and reports.
+
+### Step 5 — Integrate
+
+Connect cases to the existing Case Hub, progression, applications, investigation systems, and reporting.
+
+### Step 6 — Test
+
+Verify the new cases and ensure existing cases remain functional.
+
+### Step 7 — Refine
+
+Correct incomplete content, inconsistencies, bugs, weak interactions, and presentation issues.
+
+Do not stop after producing the design documents.
+
+Do not ask me to manually add the cases.
+
+Do not provide only a list of ideas.
+
+**Complete the implementation directly in the project.**
+
+---
+
+# 20. FINAL QUALITY CHECKLIST
+
+Before finishing, verify:
+
+- [ ] Six new cases were created.
+- [ ] All six cases are genuinely distinct.
+- [ ] Existing cases were preserved.
+- [ ] No existing case was duplicated.
+- [ ] Every case has a complete narrative.
+- [ ] Every case has a clear objective.
+- [ ] Every case has meaningful evidence.
+- [ ] Evidence relationships are logically consistent.
+- [ ] Investigative actions work.
+- [ ] Cases use the fictional ecosystem appropriately.
+- [ ] At least one case is legitimately safe.
+- [ ] At least one case includes uncertainty or insufficient evidence.
+- [ ] At least one case investigates misinformation or contextual manipulation.
+- [ ] At least one case involves commercial or transactional context.
+- [ ] Cases do not rely exclusively on suspicious messages.
+- [ ] Decisions are case-specific.
+- [ ] Outcomes are logically supported.
+- [ ] Reports are specific to each case.
+- [ ] Characters and dialogue are believable.
+- [ ] Cases integrate with progression.
+- [ ] Cases integrate with existing save systems.
+- [ ] New interfaces follow the established visual direction.
+- [ ] No broken links or missing assets exist.
+- [ ] No new cases are incomplete or merely decorative.
+- [ ] Existing functionality remains intact.
+- [ ] The project builds successfully if build verification is available.
+
+---
+
+# 21. FINAL INSTRUCTION
+
+Begin expanding the existing case library now.
+
+Create six original, diverse, high-quality, complete, playable investigations.
+
+Do not provide another preliminary audit.
+
+Do not stop at writing case concepts.
+
+Do not simply create case cards.
+
+Implement the entire playable experience for each new case, integrating narratives, characters, evidence, interactions, investigative reasoning, decisions, outcomes, and reports into the existing game.
+
+Preserve the completed visual overhaul and all previously implemented functionality.
+
+Use creative freedom to produce cases that are surprising, believable, varied, engaging, and intellectually meaningful.
+
+The player should feel like they are investigating different real situations within a living fictional digital world, not repeatedly solving the same puzzle with different text.
+
+**Create the content. Implement the cases. Integrate them. Test them. Finish the work.**
