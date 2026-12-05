@@ -56,7 +56,7 @@ export const WORLD_SEARCH_INDEX: SimulatedSearchEntry[] = [
     title: 'Pedro Gabriel — Sobre o Criador & Apoio Independente',
     url: 'https://pedrogabriel.example',
     displayUrl: 'pedrogabriel.example',
-    snippet: 'Estudante de TI em Veridia (EETIJA), projetos em código aberto, Maratona Tech 2026 e contato oficial.',
+    snippet: 'Estudante de TI em Caicó (EETIJA), projetos em código aberto, Maratona Tech 2026 e contato oficial.',
     keywords: ['pedro gabriel', 'criador', 'desenvolvedor', 'caico', 'pix', 'github'],
   },
   {
@@ -160,12 +160,12 @@ export const WORLD_WEB_PAGES: SimulatedWebPage[] = [
     navLinks: ['Sobre', 'Formação', 'Projetos', 'Apoio'],
     heroTitle: 'Pedro Gabriel · Criador de "Você Clicaria?"',
     heroSubtitle:
-      'Estudante concluinte de Manutenção e Suporte em Informática na EETIJA (Veridia, Cascadia). Desenvolvendo ferramentas claras, acessíveis e educativas.',
+      'Estudante concluinte de Manutenção e Suporte em Informática na EETIJA (Caicó, RN). Desenvolvendo ferramentas claras, acessíveis e educativas.',
     sections: [
       {
         id: 'pg-sec-1',
         heading: 'Sobre o projeto e percurso',
-        body: 'Finalista com menção honrosa na Maratona Tech 2026 e participante de projetos de robótica educacional e cultura maker no IFRN Veridia. "Believe in yourself."',
+        body: 'Finalista com menção honrosa na Maratona Tech 2026 e participante de projetos de robótica educacional e cultura maker no IFRN Caicó. "Believe in yourself."',
       },
       {
         id: 'pg-sec-2',
@@ -174,7 +174,7 @@ export const WORLD_WEB_PAGES: SimulatedWebPage[] = [
       },
     ],
     footerLegal: {
-      companyName: 'Pedro Gabriel — Veridia, Rio Grande do Norte',
+      companyName: 'Pedro Gabriel — Caicó, Rio Grande do Norte',
       cnpj: 'contato.pedrogabriel18@gmail.com',
       address: 'github.com/pedrogabriel18-dev · @pedrogabriel_dev',
     },
@@ -294,8 +294,8 @@ Quando quiser assumir um novo chamado de verificação, abra a Central de Casos 
     preview: 'Informações sobre Pedro Gabriel, autor de Você Clicaria?.',
     content: `VOCÊ CLICARIA? — EXPANSÃO DE MUNDO VIVO
 
-Autoria e desenvolvimento: Pedro Gabriel (Veridia, Cascadia)
-Formação: Concluinte do curso técnico em Manutenção e Suporte em Informática — EETIJA, Veridia (2024–2026)
+Autoria e desenvolvimento: Pedro Gabriel (Caicó, RN)
+Formação: Concluinte do curso técnico em Manutenção e Suporte em Informática — EETIJA, Caicó (2024–2026)
 
 Para ver o perfil completo, formação, projetos no GitHub e opção de apoio voluntário via Pix offline, abra o aplicativo "Sobre o Criador" na área de trabalho ou visite https://pedrogabriel.example no navegador.`,
     linkedUrl: 'https://pedrogabriel.example',

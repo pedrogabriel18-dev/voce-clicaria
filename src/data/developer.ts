@@ -37,9 +37,9 @@ export const PIX_COPIA_E_COLA_PAYLOAD =
 export const DEVELOPER_PROFILE = {
   name: 'Pedro Gabriel',
   fullBeneficiaryName: 'Pedro Gabriel da Silva Br...',
-  location: 'Veridia, Rio Grande do Norte — Brasil',
+  location: 'Caicó, Rio Grande do Norte — Brasil',
   roleSummary:
-    'Estudante de TI brasileiro e entusiasta de programação, concluindo o curso técnico em Manutenção e Suporte em Informática na EETIJA, Veridia (2024–2026).',
+    'Estudante de TI brasileiro e entusiasta de programação, concluindo o curso técnico em Manutenção e Suporte em Informática na EETIJA, Caicó (2024–2026).',
   shortBio:
     'Desenvolvo projetos web independentes com foco em clareza, acessibilidade e aprendizado prático. Em "Você Clicaria?", busquei transformar situações reais do cotidiano digital brasileiro em um exercício investigativo envolvente e sem exageros.',
   signatureQuote: 'Believe in yourself.',
@@ -55,14 +55,14 @@ export const DEVELOPER_PROFILE = {
     {
       id: 'edu-eetija',
       title: 'Curso Técnico em Manutenção e Suporte em Informática',
-      institution: 'EETIJA — Veridia, RN',
+      institution: 'EETIJA — Caicó, RN',
       period: '2024–2026',
       status: 'Estudante concluinte',
     },
     {
       id: 'edu-robotics',
       title: 'Projeto de Extensão em Robótica Educacional',
-      institution: 'IFRN Veridia',
+      institution: 'IFRN Caicó',
       period: '2025',
       status: 'Participação',
     },
@@ -76,7 +76,7 @@ export const DEVELOPER_PROFILE = {
     {
       id: 'edu-maker',
       title: 'Introdução à Cultura Maker',
-      institution: 'IFRN Veridia',
+      institution: 'IFRN Caicó',
       period: '2023',
       status: 'Concluído',
     },
@@ -100,7 +100,7 @@ export const DEVELOPER_PROFILE = {
       id: 'repo-ecoserido',
       name: 'ecoserido',
       language: 'HTML',
-      description: 'Projeto web voltado à conscientização e temática regional do Veridia.',
+      description: 'Projeto web voltado à conscientização e temática regional do Seridó.',
       url: 'https://github.com/pedrogabriel18-dev/ecoserido',
     },
     {

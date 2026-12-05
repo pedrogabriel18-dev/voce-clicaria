@@ -584,7 +584,7 @@ export const WORLD_SEARCH_EN: SimulatedSearchEntry[] = [
     title: 'Pedro Gabriel — Creator & Indie Support',
     url: 'https://pedrogabriel.example',
     displayUrl: 'pedrogabriel.example',
-    snippet: 'IT student in Veridia (EETIJA), open-source projects, Maratona Tech 2026, and official links.',
+    snippet: 'IT student in Caicó (EETIJA), open-source projects, Maratona Tech 2026, and official links.',
     keywords: ['pedro gabriel', 'creator', 'criador', 'developer', 'caico', 'pix', 'github'],
   },
   {
@@ -688,12 +688,12 @@ export const WORLD_WEB_PAGES_EN: SimulatedWebPage[] = [
     navLinks: ['About', 'Education', 'Projects', 'Support'],
     heroTitle: 'Pedro Gabriel · Creator of "Would You Click?"',
     heroSubtitle:
-      'IT Maintenance & Support technical student at EETIJA (Veridia, RN). Building clear, accessible, educational web projects.',
+      'IT Maintenance & Support technical student at EETIJA (Caicó, RN). Building clear, accessible, educational web projects.',
     sections: [
       {
         id: 'pg-sec-1',
         heading: 'Background & recognition',
-        body: 'Honorable Mention Finalist at Maratona Tech 2026 and participant in educational robotics & maker outreach at IFRN Veridia. "Believe in yourself."',
+        body: 'Honorable Mention Finalist at Maratona Tech 2026 and participant in educational robotics & maker outreach at IFRN Caicó. "Believe in yourself."',
       },
       {
         id: 'pg-sec-2',
@@ -702,7 +702,7 @@ export const WORLD_WEB_PAGES_EN: SimulatedWebPage[] = [
       },
     ],
     footerLegal: {
-      companyName: 'Pedro Gabriel — Veridia, Rio Grande do Norte',
+      companyName: 'Pedro Gabriel — Caicó, Rio Grande do Norte',
       cnpj: 'contato.pedrogabriel18@gmail.com',
       address: 'github.com/pedrogabriel18-dev · @pedrogabriel_dev',
     },
@@ -822,8 +822,8 @@ Whenever you want to investigate a new request, open the Case Hub from the top b
     preview: 'Info on Pedro Gabriel, developer of Would You Click?.',
     content: `WOULD YOU CLICK? (VOCÊ CLICARIA?) — LIVING WORLD EDITION
 
-Author & Developer: Pedro Gabriel (Veridia, RN — Brazil)
-Education: Technical Degree in IT Maintenance & Support — EETIJA, Veridia (2024–2026)
+Author & Developer: Pedro Gabriel (Caicó, RN — Brazil)
+Education: Technical Degree in IT Maintenance & Support — EETIJA, Caicó (2024–2026)
 
 Open the "About the Creator" app on your desktop or visit https://pedrogabriel.example in NavegaBR for full bio, GitHub links, and voluntary Pix support.`,
     linkedUrl: 'https://pedrogabriel.example',
@@ -1170,9 +1170,9 @@ export function buildPersonalSocialEn(
 }
 
 export const DEVELOPER_PROFILE_EN = {
-  location: 'Veridia, Rio Grande do Norte — Brazil',
+  location: 'Caicó, Rio Grande do Norte — Brazil',
   roleSummary:
-    'Brazilian IT student and programming enthusiast graduating in IT Maintenance & Support at EETIJA, Veridia (2024–2026).',
+    'Brazilian IT student and programming enthusiast graduating in IT Maintenance & Support at EETIJA, Caicó (2024–2026).',
   shortBio:
     'I build independent web projects focused on clarity, accessibility, and practical learning. In "Would You Click?" (Você Clicaria?), my goal was turning everyday Brazilian online situations into an engaging, calm investigation experience.',
   avatarSourceNote: 'Verified public portrait from official GitHub profile (@pedrogabriel18-dev).',
@@ -1202,7 +1202,7 @@ export const DEVELOPER_PROFILE_EN = {
   projects: {
     'repo-library-hub': 'Modern, accessible web platform for library management.',
     'repo-gerador-militar': 'Interactive web app generating stylized military codenames.',
-    'repo-ecoserido': 'Web project spotlighting environmental awareness across the Veridia region.',
+    'repo-ecoserido': 'Web project spotlighting environmental awareness across the Seridó region.',
     'repo-kairon': 'Concept showcase website for a technology initiative.',
   } as Record<string, string>,
   links: {

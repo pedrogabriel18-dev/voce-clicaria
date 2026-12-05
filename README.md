@@ -1,6 +1,6 @@
 # Você Clicaria?
 
-A cinematic digital investigation game built with **React**, **TypeScript**, and **Vite**, designed for widescreen desktop environments (16:9). You assume the role of **Rafael Costa**, a digital incident analyst and technician in Santa Ifigênia (SP), operating the **Mesa Digital** (Desk OS) to investigate suspicious links, emails, billing requests, social profiles, and job postings before others fall victim—without confusing caution with paranoia.
+A cinematic digital investigation game built with **React**, **TypeScript**, and **Vite**, designed for widescreen desktop environments (16:9). You assume the role of **Rafael Costa**, a digital incident analyst and technician in Veridia (Cascadia), operating the **Mesa Digital** (Desk OS) to investigate suspicious links, emails, billing requests, social profiles, and job postings before others fall victim—without confusing caution with paranoia.
 
 ---
 

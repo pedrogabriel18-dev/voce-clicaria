@@ -86,8 +86,12 @@ describe('Pix Oficial e Perfil do Criador (Pedro Gabriel)', () => {
 
   it('preserva informações verificadas do desenvolvedor e repositórios reais', () => {
     expect(DEVELOPER_PROFILE.name).toBe('Pedro Gabriel');
+    expect(DEVELOPER_PROFILE.location).toBe('Caicó, Rio Grande do Norte — Brasil');
     expect(DEVELOPER_PROFILE.signatureQuote).toBe('Believe in yourself.');
     expect(DEVELOPER_PROFILE.avatarUrl).toBeTruthy();
+
+    const eetijaEdu = DEVELOPER_PROFILE.education.find((e) => e.id === 'edu-eetija');
+    expect(eetijaEdu?.institution).toContain('Caicó');
 
     const repoNames = DEVELOPER_PROFILE.projects.map((p) => p.name);
     expect(repoNames).toEqual([

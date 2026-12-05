@@ -1008,7 +1008,7 @@ export const UI_TRANSLATIONS: Record<GameLanguage, UIStrings> = {
       statsAchievements: 'conquistas',
       statsModeFree: 'Modo Livre Ativo',
       statsModeGuided: 'Campanha Sequencial',
-      creatorBadge: 'Criado por Pedro Gabriel · EETIJA / Veridia-RN',
+      creatorBadge: 'Criado por Pedro Gabriel · EETIJA / Caicó-RN',
       languageHint: 'Alterar idioma do jogo',
     },
     hub: {
@@ -1384,7 +1384,7 @@ export const UI_TRANSLATIONS: Record<GameLanguage, UIStrings> = {
       },
       creator: {
         headerTitle: 'Pedro Gabriel',
-        headerSubtitle: 'Desenvolvedor Independente · Veridia, RN',
+        headerSubtitle: 'Desenvolvedor Independente · Caicó, RN',
         roleLabel: 'Autor & Desenvolvedor',
         tabAbout: 'Sobre & Projetos',
         tabPix: 'Apoiar via Pix',
@@ -2027,7 +2027,7 @@ export const UI_TRANSLATIONS: Record<GameLanguage, UIStrings> = {
       statsAchievements: 'achievements',
       statsModeFree: 'Free Roam Active',
       statsModeGuided: 'Guided Campaign',
-      creatorBadge: 'Created by Pedro Gabriel · EETIJA / Veridia-RN',
+      creatorBadge: 'Created by Pedro Gabriel · EETIJA / Caicó-RN',
       languageHint: 'Switch game language',
     },
     hub: {
@@ -2403,7 +2403,7 @@ export const UI_TRANSLATIONS: Record<GameLanguage, UIStrings> = {
       },
       creator: {
         headerTitle: 'Pedro Gabriel',
-        headerSubtitle: 'Indie Developer · Veridia, RN — Brazil',
+        headerSubtitle: 'Indie Developer · Caicó, RN — Brazil',
         roleLabel: 'Creator & Developer',
         tabAbout: 'About & Projects',
         tabPix: 'Support via Pix',
