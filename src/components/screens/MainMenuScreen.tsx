@@ -1,4 +1,4 @@
-import { HelpCircle, Lock, ShieldAlert, Volume2, VolumeX } from 'lucide-react';
+import { HelpCircle, Lock, ShieldAlert, ShieldCheck, Volume2, VolumeX } from 'lucide-react';
 import { useEffect, useState } from 'react';
 import { soundEngine } from '../../audio/soundEngine';
 import { CAMPAIGN_CASES } from '../../data/cases';
@@ -487,6 +487,37 @@ export function MainMenuScreen() {
             className="hover:text-[#F2F2F0] hover:underline underline-offset-4 cursor-pointer transition-colors"
           >
             {t.menu.creatorBadge}
+          </button>
+          <span className="text-[#383D42]" aria-hidden="true">
+            ·
+          </span>
+          <button
+            type="button"
+            onClick={() => {
+              soundEngine.playClick();
+              setSettingsModalOpen(true, 'legal');
+            }}
+            className="inline-flex items-center gap-1.5 hover:text-[#F2F2F0] hover:underline underline-offset-4 cursor-pointer transition-colors"
+          >
+            <ShieldCheck className="w-3.5 h-3.5 text-[#B4B7BA]" aria-hidden="true" />
+            <span>{t.menu.legalBtn}</span>
+          </button>
+          <span className="text-[#383D42]" aria-hidden="true">
+            ·
+          </span>
+          <button
+            type="button"
+            onClick={() => {
+              soundEngine.playClick();
+              setSettingsModalOpen(true, 'legal');
+            }}
+            title={t.menu.classIndTooltip}
+            className="inline-flex items-center gap-1.5 px-1.5 py-0.5 rounded-[2px] bg-[#222529] border border-[#383D42] text-[10px] font-mono text-[#F2F2F0] hover:border-[#B4B7BA] cursor-pointer transition-colors"
+          >
+            <span className="font-bold text-[#E9EAEC]">10</span>
+            <span className="hidden lg:inline text-[#B4B7BA]">
+              {lang === 'en' ? 'Age 10 · Self-Rating' : '10 Anos · Autoatribuição'}
+            </span>
           </button>
         </div>
 

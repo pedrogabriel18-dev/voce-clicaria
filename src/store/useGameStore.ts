@@ -72,6 +72,7 @@ import type {
   IdentityCheckRecord,
   MarketplaceOrder,
   NotebookTabId,
+  SettingsTabId,
   NotificationHistoryItem,
   NotificationSettings,
   PersistedEcosystemState,
@@ -381,6 +382,7 @@ interface GameStoreState {
   activeToolTab: 'domain' | 'identity' | 'crosscheck';
   isDecisionModalOpen: boolean;
   isSettingsModalOpen: boolean;
+  settingsInitialTab?: SettingsTabId;
   isPersonalizeModalOpen: boolean;
   isPauseModalOpen: boolean;
   isProfileModalOpen: boolean;
@@ -398,7 +400,7 @@ interface GameStoreState {
   setCaseNotebookNote: (caseId: string, note: string) => void;
   markEmailHeadersViewed: (emailId: string) => void;
   setDecisionModalOpen: (open: boolean) => void;
-  setSettingsModalOpen: (open: boolean) => void;
+  setSettingsModalOpen: (open: boolean, tab?: SettingsTabId) => void;
   setPersonalizeModalOpen: (open: boolean) => void;
   setPauseModalOpen: (open: boolean) => void;
   openProfileModal: (intent?: ProfileModalIntent) => void;
@@ -891,9 +893,9 @@ export const useGameStore = create<GameStoreState>((set, get) => ({
     set({ isDecisionModalOpen: open });
   },
 
-  setSettingsModalOpen: (open) => {
+  setSettingsModalOpen: (open, tab) => {
     soundEngine.playClick();
-    set({ isSettingsModalOpen: open });
+    set({ isSettingsModalOpen: open, settingsInitialTab: tab });
   },
 
   setPersonalizeModalOpen: (open) => {

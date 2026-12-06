@@ -60,6 +60,9 @@ export interface UIStrings {
     statsModeGuided: string;
     creatorBadge: string;
     languageHint: string;
+    legalBtn: string;
+    classIndBadge: string;
+    classIndTooltip: string;
   };
   hub: {
     title: string;
@@ -179,6 +182,7 @@ export interface UIStrings {
       subtitlesAndLanguage: string;
       gameplay: string;
       controls: string;
+      legal: string;
     };
     languageSection: string;
     languageDesc: string;
@@ -249,6 +253,42 @@ export interface UIStrings {
     resetConfirmTitle: string;
     resetConfirmText: string;
     resetConfirmBtn: string;
+    legal: {
+      categoryLabel: string;
+      title: string;
+      subtitle: string;
+      classIndHeading: string;
+      classIndAge: string;
+      classIndBadgeText: string;
+      classIndDescriptors: string;
+      classIndLegalNotice: string;
+      privacyHeading: string;
+      privacySubtitle: string;
+      privacyLocalFirst: string;
+      privacyNoTelemetry: string;
+      privacyNoServer: string;
+      privacyFontsLocal: string;
+      rightsHeading: string;
+      rightsSubtitle: string;
+      rightsEraseBtn: string;
+      rightsExportBtn: string;
+      rightsImportBtn: string;
+      rightsImportSuccess: string;
+      rightsImportError: string;
+      termsHeading: string;
+      termsSubtitle: string;
+      termsFreeAccess: string;
+      termsNoLootboxes: string;
+      termsPixNotice: string;
+      disclaimerHeading: string;
+      disclaimerSubtitle: string;
+      disclaimerNotLegalAdvice: string;
+      disclaimerVeridia: string;
+      disclaimerReservedDomains: string;
+      disclaimerParody: string;
+      docsSectionTitle: string;
+      docsAvailableNote: string;
+    };
   };
   profile: {
     titleEdit: string;
@@ -1010,6 +1050,9 @@ export const UI_TRANSLATIONS: Record<GameLanguage, UIStrings> = {
       statsModeGuided: 'Campanha Sequencial',
       creatorBadge: 'Criado por Pedro Gabriel · EETIJA / Caicó-RN',
       languageHint: 'Alterar idioma do jogo',
+      legalBtn: 'Legal & Privacidade',
+      classIndBadge: '10',
+      classIndTooltip: 'Classificação Indicativa: 10 Anos (Autoatribuição Recomendada). Simulação de fraudes virtuais e angústia leve.',
     },
     hub: {
       title: 'Central de Casos',
@@ -1134,6 +1177,7 @@ export const UI_TRANSLATIONS: Record<GameLanguage, UIStrings> = {
         subtitlesAndLanguage: 'Legendas e Idioma',
         gameplay: 'Jogabilidade',
         controls: 'Controles',
+        legal: 'Legal & Privacidade',
       },
       languageSection: 'Idioma da Interface & História',
       languageDesc: 'Altera menus, casos, notícias, vídeos e ferramentas imediatamente.',
@@ -1204,6 +1248,42 @@ export const UI_TRANSLATIONS: Record<GameLanguage, UIStrings> = {
       resetConfirmTitle: 'Apagar relatórios e progresso?',
       resetConfirmText: 'Isso remove seus relatórios de casos e conquistas salvos localmente.',
       resetConfirmBtn: 'Confirmar reinício',
+      legal: {
+        categoryLabel: 'Conformidade Legal & Privacidade',
+        title: 'Transparência, Privacidade & Marco Legal',
+        subtitle: 'Conformidade com a LGPD (Lei nº 13.709/2018), Marco Civil da Internet (Lei nº 12.965/2014), Marco Legal dos Jogos (Lei nº 14.852/2024) e ClassInd (Portaria MJSP nº 502/2021).',
+        classIndHeading: 'Classificação Indicativa (Autoatribuição Recomendada)',
+        classIndAge: '10 Anos',
+        classIndBadgeText: 'NÃO RECOMENDADO PARA MENORES DE 10 ANOS',
+        classIndDescriptors: 'Atos Criminosos Virtuais (Simulação de Golpes) · Angústia Leve',
+        classIndLegalNotice: 'Autoatribuição fundamentada na Portaria MJSP nº 502/2021 e no Guia Prático de Classificação Indicativa de Jogos Eletrônicos. As simulações têm propósito puramente educativo e preventivo, sem conteúdo de violência física, sexo ou drogas.',
+        privacyHeading: 'Privacidade por Concepção (Privacy by Design - LGPD)',
+        privacySubtitle: 'Seus dados e notas nunca saem do seu próprio computador.',
+        privacyLocalFirst: 'Todo o progresso, notas de investigação, avatar personalizado e preferências ficam salvos exclusivamente no armazenamento local do seu navegador (localStorage e IndexedDB).',
+        privacyNoTelemetry: 'Não utilizamos Google Analytics, Meta Pixel, cookies rastreadores ou quaisquer ferramentas de monitoramento de comportamento.',
+        privacyNoServer: 'Não possuímos servidores remotos de banco de dados, nem coletamos e-mails, telefones, senhas ou dados civis.',
+        privacyFontsLocal: 'Todas as fontes tipográficas, ilustrações e mídias são servidas localmente pelo pacote compilado, garantindo zero vazamento involuntário de tráfego de rede para servidores externos.',
+        rightsHeading: 'Direitos do Titular & Gerenciamento de Dados (Art. 18 da LGPD)',
+        rightsSubtitle: 'Você tem controle e autonomia total para exportar ou apagar os dados salvos.',
+        rightsEraseBtn: 'Redefinir Tudo e Apagar Dados Locais',
+        rightsExportBtn: 'Exportar Save (.JSON)',
+        rightsImportBtn: 'Importar Save (.JSON)',
+        rightsImportSuccess: 'Save importado com sucesso! A sessão foi atualizada.',
+        rightsImportError: 'Erro ao importar: arquivo inválido ou formato incompatível.',
+        termsHeading: 'Termos de Uso & Marco Legal dos Jogos (Lei nº 14.852/2024)',
+        termsSubtitle: 'Simulação interativa gratuita e livre de mecânicas predatórias.',
+        termsFreeAccess: 'O jogo é 100% gratuito. Todos os 12 casos da campanha, tutoriais e ferramentas investigativas estão acessíveis sem exigência de pagamento, cadastro ou assinatura.',
+        termsNoLootboxes: 'Em estrito cumprimento à Lei nº 14.852/2024, inexistem compras dentro do aplicativo (in-app purchases), caixas de recompensa (loot boxes) ou jogos de azar.',
+        termsPixNotice: 'Apoio Voluntário via Pix: Qualquer contribuição espontânea via Pix possui natureza jurídica de doação civil de incentivo à produção independente. Não configura venda de produto ou serviço, nem concede qualquer vantagem competitiva no jogo.',
+        disclaimerHeading: 'Aviso Legal & Universo Ficcional (Leis nº 9.609/98 e 9.610/98)',
+        disclaimerSubtitle: 'Simulação artística e didática em metrópole fictícia.',
+        disclaimerNotLegalAdvice: 'As pistas e os relatórios periciais gerados no jogo são peças fictícias de gameplay investigativo. Não constituem laudo técnico oficial de perícia criminal ou parecer jurídico formal.',
+        disclaimerVeridia: 'Ambientação em Verídia (Cascádia): Todas as histórias se passam na metrópole cenográfica de Verídia. Nomes, logradouros, empresas simuladas e personagens são puramente ficcionais.',
+        disclaimerReservedDomains: 'Navegação Segura (.example): Todos os endereços de internet simulados utilizam o padrão reservado internacional .example (RFC 2606 / RFC 6761), tornando tecnicamente impossível qualquer colisão com websites reais.',
+        disclaimerParody: 'Direito de Paródia: Os aplicativos simulados (ZapVer, Telefil, Pulso, FeiraJá) são pastiches e paródias amparados pelo Art. 47 da Lei nº 9.610/1998 (Lei de Direitos Autorais). O jogo não possui qualquer vínculo com marcas comerciais do mundo real.',
+        docsSectionTitle: 'Documentação Técnica e Jurídica Oficial no Repositório',
+        docsAvailableNote: 'Documentos integrais disponíveis em /docs: Relatório de Auditoria (legal-compliance-audit.md), Política de Privacidade (privacy-policy.md), Termos de Uso (terms-of-use.md), Aviso Legal (legal-disclaimer.md), Declaração Ficcional (fictional-universe-notice.md) e Checklist (compliance-review-checklist.md).',
+      },
     },
     profile: {
       titleEdit: 'Identidade Local do Jogador',
@@ -2029,6 +2109,9 @@ export const UI_TRANSLATIONS: Record<GameLanguage, UIStrings> = {
       statsModeGuided: 'Guided Campaign',
       creatorBadge: 'Created by Pedro Gabriel · EETIJA / Caicó-RN',
       languageHint: 'Switch game language',
+      legalBtn: 'Legal & Privacy',
+      classIndBadge: '10',
+      classIndTooltip: 'Content Rating: Age 10 (Recommended Self-Rating). Simulated virtual fraud and mild tension.',
     },
     hub: {
       title: 'Case Hub',
@@ -2153,6 +2236,7 @@ export const UI_TRANSLATIONS: Record<GameLanguage, UIStrings> = {
         subtitlesAndLanguage: 'Subtitles & Language',
         gameplay: 'Gameplay',
         controls: 'Controls',
+        legal: 'Legal & Privacy',
       },
       languageSection: 'Interface & Story Language',
       languageDesc: 'Updates all menus, cases, news pages, videos, and tools immediately.',
@@ -2223,6 +2307,42 @@ export const UI_TRANSLATIONS: Record<GameLanguage, UIStrings> = {
       resetConfirmTitle: 'Delete saved reports & progress?',
       resetConfirmText: 'This clears your locally saved case verdicts and achievements.',
       resetConfirmBtn: 'Confirm reset',
+      legal: {
+        categoryLabel: 'Legal Compliance & Privacy',
+        title: 'Transparency, Privacy & Legal Framework',
+        subtitle: 'Brazilian LGPD (Law nº 13.709/2018), Marco Civil da Internet (Law nº 12.965/2014), Game Legal Framework (Law nº 14.852/2024), and ClassInd (Ordinance MJSP nº 502/2021).',
+        classIndHeading: 'Content Rating (Recommended Self-Rating)',
+        classIndAge: 'Age 10',
+        classIndBadgeText: 'NOT RECOMMENDED FOR MINORS UNDER 10 YEARS OLD',
+        classIndDescriptors: 'Simulated Cybercrimes (Virtual Scams) · Mild Tension',
+        classIndLegalNotice: 'Self-classification grounded in Ordinance MJSP nº 502/2021 and the Brazilian Ministry of Justice Practical Rating Guide. Educational scenarios designed for digital hygiene and scam awareness, free from physical violence, nudity, or drugs.',
+        privacyHeading: 'Privacy by Design (LGPD Compliance)',
+        privacySubtitle: 'Your personal data and investigation notes never leave your computer.',
+        privacyLocalFirst: 'All campaign progress, case notes, custom avatar, and display settings are stored purely in your local browser cache (localStorage and IndexedDB).',
+        privacyNoTelemetry: 'We do not run Google Analytics, Meta Pixel, tracking beacons, or behavioral profiling tools.',
+        privacyNoServer: 'We operate no remote database servers and collect no emails, phone numbers, passwords, or personal identity records.',
+        privacyFontsLocal: 'All typography, illustrations, and audio cues are bundled locally within the compiled package, guaranteeing zero unintentional telemetry leak to external CDNs.',
+        rightsHeading: 'Data Subject Rights & Portability (Art. 18 LGPD)',
+        rightsSubtitle: 'You retain full control to export or erase your stored data at any time.',
+        rightsEraseBtn: 'Reset All & Delete Local Data',
+        rightsExportBtn: 'Export Save (.JSON)',
+        rightsImportBtn: 'Import Save (.JSON)',
+        rightsImportSuccess: 'Save restored successfully! Your session has been updated.',
+        rightsImportError: 'Import failed: invalid or corrupt JSON save file.',
+        termsHeading: 'Terms of Use & Game Framework (Law nº 14.852/2024)',
+        termsSubtitle: 'Free educational interactive simulation with zero predatory mechanics.',
+        termsFreeAccess: '100% free access. All 12 campaign cases, tutorials, and forensic tools are fully playable without subscription, registration, or paywalls.',
+        termsNoLootboxes: 'In strict adherence to Law nº 14.852/2024, there are no in-app purchases, loot boxes, chance-based mechanics, or microtransactions.',
+        termsPixNotice: 'Voluntary Pix Donations: Any optional Pix contribution constitutes a non-commercial, spontaneous personal gift to encourage independent game development. It does not sell goods/services or grant in-game competitive perks.',
+        disclaimerHeading: 'Legal Disclaimer & Fictional Universe (Laws nº 9.609/98 & 9.610/98)',
+        disclaimerSubtitle: 'Artistic educational simulation set in a fictional metropolis.',
+        disclaimerNotLegalAdvice: 'In-game forensic reports, evidentiary trees, and detective tips are gameplay mechanics and do not constitute formal criminalistics expert testimony or legal consultation.',
+        disclaimerVeridia: 'Verídia (Cascádia) Setting: All narratives occur within the fictional city of Verídia. All names, businesses, agencies, and characters are works of fiction.',
+        disclaimerReservedDomains: 'Safe Reserved Domains (.example): All simulated web links use the international reserved .example TLD (RFC 2606 / RFC 6761), making redirection to live public websites technically impossible.',
+        disclaimerParody: 'Parody Fair Use: In-game simulated applications (ZapVer, Telefil, Pulso, FeiraJá) are creative pastiches protected under Brazilian Copyright Law (Art. 47, Law nº 9.610/1998). No commercial affiliation or endorsement with real corporations exists.',
+        docsSectionTitle: 'Official Technical & Compliance Documents in Repository',
+        docsAvailableNote: 'Complete legal documentation available in /docs: Compliance Audit Report (legal-compliance-audit.md), Privacy Policy (privacy-policy.md), Terms of Use (terms-of-use.md), Legal Disclaimer (legal-disclaimer.md), Fictional Notice (fictional-universe-notice.md), and Checklist (compliance-review-checklist.md).',
+      },
     },
     profile: {
       titleEdit: 'Local Player Identity',

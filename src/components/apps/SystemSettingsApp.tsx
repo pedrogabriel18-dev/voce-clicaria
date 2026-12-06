@@ -72,6 +72,7 @@ export function SystemSettingsApp() {
   const resetDesktopIconPositions = useGameStore((s) => s.resetDesktopIconPositions);
   const resetWindowLayout = useGameStore((s) => s.resetWindowLayout);
   const setPersonalizeModalOpen = useGameStore((s) => s.setPersonalizeModalOpen);
+  const setSettingsModalOpen = useGameStore((s) => s.setSettingsModalOpen);
   const openProfileModal = useGameStore((s) => s.openProfileModal);
   const openWindow = useGameStore((s) => s.openWindow);
   const setLanguage = useGameStore((s) => s.setLanguage);
@@ -798,6 +799,26 @@ export function SystemSettingsApp() {
                     : 'Anotações, avatar, papéis de parede personalizados e pareceres ficam salvos exclusivamente no armazenamento local do navegador.'}
                 </p>
               </div>
+            </div>
+
+            <div className="rounded-lg border border-[#383D42] bg-[#222529] p-4 flex flex-wrap items-center justify-between gap-3">
+              <div>
+                <p className="text-xs font-semibold text-[#F2F2F0]">
+                  {isEn ? 'Legal Compliance & Transparency' : 'Conformidade Legal & LGPD'}
+                </p>
+                <p className="text-[11px] text-[#858A90] mt-0.5">
+                  {isEn
+                    ? 'Review data rights, ClassInd rating (Age 10), and game terms.'
+                    : 'Consulte direitos do titular, classificação indicativa (10 anos) e termos.'}
+                </p>
+              </div>
+              <button
+                type="button"
+                onClick={() => setSettingsModalOpen(true, 'legal')}
+                className="px-3 py-1.5 rounded-md bg-[#292D32] hover:bg-[#383D42] border border-[#383D42] text-xs font-medium text-[#F2F2F0] cursor-pointer whitespace-nowrap"
+              >
+                {isEn ? 'Open Legal Notice' : 'Abrir Termos'}
+              </button>
             </div>
           </div>
         )}

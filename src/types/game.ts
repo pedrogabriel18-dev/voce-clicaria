@@ -1172,8 +1172,13 @@ export interface ProtagonistVideoTopic {
   likesBase: number;
   scenes: VideoScene[];
   comments: VideoComment[];
-}
-
-
+}export type SettingsTabId =
+  | 'audio'
+  | 'display'
+  | 'accessibility'
+  | 'subtitlesAndLanguage'
+  | 'gameplay'
+  | 'controls'
+  | 'legal';
 
 

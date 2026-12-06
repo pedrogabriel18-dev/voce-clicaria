@@ -1,11 +1,16 @@
 import {
   Accessibility,
+  AlertCircle,
   AudioLines,
   Bell,
   Captions,
+  CheckCircle2,
   CloudRain,
   Compass,
+  Download,
+  ExternalLink,
   Eye,
+  FileText,
   Gamepad2,
   Globe,
   Highlighter,
@@ -16,12 +21,16 @@ import {
   Music,
   Play,
   RotateCcw,
+  Scale,
+  Shield,
+  ShieldAlert,
   ShieldCheck,
   SlidersHorizontal,
   SunMedium,
   Tv,
   Type,
   Unlock,
+  Upload,
   UserCog,
   Volume2,
   VolumeX,
@@ -30,16 +39,8 @@ import {
 import { useEffect, useState } from 'react';
 import { useTranslation } from '../../i18n';
 import { useGameStore } from '../../store/useGameStore';
-import type { GameLanguage, NotificationFrequency, SubtitleSize } from '../../types/game';
+import type { GameLanguage, NotificationFrequency, SettingsTabId, SubtitleSize } from '../../types/game';
 import { PixelPortrait } from './PixelPortrait';
-
-type SettingsTabId =
-  | 'audio'
-  | 'display'
-  | 'accessibility'
-  | 'subtitlesAndLanguage'
-  | 'gameplay'
-  | 'controls';
 
 function SwitchControl({
   checked,
@@ -103,14 +104,23 @@ export function SettingsModal() {
   const resetAllProgress = useGameStore((s) => s.resetAllProgress);
   const exportSaveFile = useGameStore((s) => s.exportSaveFile);
   const importSaveFile = useGameStore((s) => s.importSaveFile);
+  const settingsInitialTab = useGameStore((s) => s.settingsInitialTab);
   const { lang, t } = useTranslation();
 
   const [activeTab, setActiveTab] = useState<SettingsTabId>('audio');
   const [confirmReset, setConfirmReset] = useState(false);
+  const [saveMessage, setSaveMessage] = useState<{ type: 'success' | 'error'; text: string } | null>(null);
+  const [activeDocPreview, setActiveDocPreview] = useState<string | null>(null);
   const [isFullscreen, setIsFullscreen] = useState<boolean>(
     typeof document !== 'undefined' ? Boolean(document.fullscreenElement) : false
   );
   const [fullscreenError, setFullscreenError] = useState(false);
+
+  useEffect(() => {
+    if (isOpen && settingsInitialTab) {
+      setActiveTab(settingsInitialTab);
+    }
+  }, [isOpen, settingsInitialTab]);
 
   useEffect(() => {
     const syncFullscreen = () => {
@@ -124,6 +134,7 @@ export function SettingsModal() {
     if (!isOpen) {
       setConfirmReset(false);
       setFullscreenError(false);
+      setSaveMessage(null);
       return;
     }
     const onKeyDown = (e: KeyboardEvent) => {
@@ -168,6 +179,7 @@ export function SettingsModal() {
     { id: 'subtitlesAndLanguage', label: t.settings.categories.subtitlesAndLanguage, icon: Captions },
     { id: 'gameplay', label: t.settings.categories.gameplay, icon: Gamepad2 },
     { id: 'controls', label: t.settings.categories.controls, icon: Keyboard },
+    { id: 'legal', label: t.settings.categories.legal, icon: ShieldCheck },
   ];
 
   const globalControls =
@@ -995,19 +1007,33 @@ export function SettingsModal() {
                 {/* Save Management / Export & Import */}
                 <div className="p-4 border border-[#383D42] bg-[#191B1E] rounded-sm flex flex-wrap items-center justify-between gap-4 mt-4">
                   <div>
-                    <p className="text-xs font-medium text-[#F2F2F0]">Gerenciamento de Salvamento</p>
-                    <p className="text-xs text-[#B4B7BA]">Exporte seu progresso para um arquivo JSON ou importe um save anterior.</p>
+                    <p className="text-xs font-medium text-[#F2F2F0]">
+                      {lang === 'en' ? 'Save Data Management' : 'Gerenciamento de Salvamento'}
+                    </p>
+                    <p className="text-xs text-[#B4B7BA]">
+                      {lang === 'en'
+                        ? 'Export your progress to a JSON backup or import a previous save.'
+                        : 'Exporte seu progresso para um arquivo JSON ou importe um save anterior.'}
+                    </p>
                   </div>
                   <div className="flex items-center gap-2">
                     <button
                       type="button"
-                      onClick={() => exportSaveFile()}
+                      onClick={() => {
+                        exportSaveFile();
+                        setSaveMessage({
+                          type: 'success',
+                          text: lang === 'en' ? 'Save exported successfully (.json)' : 'Save exportado com sucesso (.json)',
+                        });
+                      }}
                       className="inline-flex items-center gap-1.5 px-3.5 py-2 rounded-sm text-xs font-medium bg-[#222529] text-[#F2F2F0] border border-[#383D42] hover:bg-[#2A2E33] transition-colors cursor-pointer whitespace-nowrap"
                     >
-                      <span>Exportar Save</span>
+                      <Download className="w-3.5 h-3.5" aria-hidden="true" />
+                      <span>{lang === 'en' ? 'Export Save' : 'Exportar Save'}</span>
                     </button>
                     <label className="inline-flex items-center gap-1.5 px-3.5 py-2 rounded-sm text-xs font-medium bg-[#222529] text-[#F2F2F0] border border-[#383D42] hover:bg-[#2A2E33] transition-colors cursor-pointer whitespace-nowrap">
-                      <span>Importar Save</span>
+                      <Upload className="w-3.5 h-3.5" aria-hidden="true" />
+                      <span>{lang === 'en' ? 'Import Save' : 'Importar Save'}</span>
                       <input
                         type="file"
                         accept=".json"
@@ -1021,10 +1047,15 @@ export function SettingsModal() {
                             if (content) {
                               const success = importSaveFile(content);
                               if (success) {
-                                alert('Save importado com sucesso!');
-                                setOpen(false);
+                                setSaveMessage({
+                                  type: 'success',
+                                  text: t.settings.legal.rightsImportSuccess,
+                                });
                               } else {
-                                alert('Erro ao importar save: arquivo inválido ou corrompido.');
+                                setSaveMessage({
+                                  type: 'error',
+                                  text: t.settings.legal.rightsImportError,
+                                });
                               }
                             }
                           };
@@ -1034,6 +1065,32 @@ export function SettingsModal() {
                     </label>
                   </div>
                 </div>
+
+                {saveMessage && (
+                  <div
+                    className={`p-3 rounded-sm border text-xs flex items-center justify-between gap-3 ${
+                      saveMessage.type === 'success'
+                        ? 'bg-[#4FA373]/15 border-[#4FA373]/40 text-[#A6E8C0]'
+                        : 'bg-[#E05252]/15 border-[#E05252]/40 text-[#F5B5B5]'
+                    }`}
+                  >
+                    <div className="flex items-center gap-2">
+                      {saveMessage.type === 'success' ? (
+                        <CheckCircle2 className="w-4 h-4 shrink-0" aria-hidden="true" />
+                      ) : (
+                        <AlertCircle className="w-4 h-4 shrink-0" aria-hidden="true" />
+                      )}
+                      <span>{saveMessage.text}</span>
+                    </div>
+                    <button
+                      type="button"
+                      onClick={() => setSaveMessage(null)}
+                      className="text-[11px] underline cursor-pointer"
+                    >
+                      {t.common.close}
+                    </button>
+                  </div>
+                )}
               </div>
             )}
 
@@ -1066,6 +1123,340 @@ export function SettingsModal() {
                     </div>
                   </section>
                 ))}
+              </div>
+            )}
+
+            {/* 7. LEGAL & PRIVACY */}
+            {activeTab === 'legal' && (
+              <div className="space-y-6">
+                <div>
+                  <h3 className="text-base font-display font-bold text-[#F2F2F0]">
+                    {t.settings.legal.title}
+                  </h3>
+                  <p className="text-xs text-[#B4B7BA] mt-0.5">{t.settings.legal.subtitle}</p>
+                </div>
+
+                {saveMessage && (
+                  <div
+                    className={`p-3 rounded-sm border text-xs flex items-center justify-between gap-3 ${
+                      saveMessage.type === 'success'
+                        ? 'bg-[#4FA373]/15 border-[#4FA373]/40 text-[#A6E8C0]'
+                        : 'bg-[#E05252]/15 border-[#E05252]/40 text-[#F5B5B5]'
+                    }`}
+                  >
+                    <div className="flex items-center gap-2">
+                      {saveMessage.type === 'success' ? (
+                        <CheckCircle2 className="w-4 h-4 shrink-0" aria-hidden="true" />
+                      ) : (
+                        <AlertCircle className="w-4 h-4 shrink-0" aria-hidden="true" />
+                      )}
+                      <span>{saveMessage.text}</span>
+                    </div>
+                    <button
+                      type="button"
+                      onClick={() => setSaveMessage(null)}
+                      className="text-[11px] underline cursor-pointer"
+                    >
+                      {t.common.close}
+                    </button>
+                  </div>
+                )}
+
+                {/* 1. Classificação Indicativa */}
+                <div className="p-4 border border-[#383D42] bg-[#111214] rounded-sm space-y-3">
+                  <div className="flex flex-col sm:flex-row items-start sm:items-center justify-between gap-3">
+                    <div className="flex items-center gap-3">
+                      <div className="w-10 h-10 rounded-sm bg-[#222529] border border-[#E9EAEC] flex items-center justify-center shrink-0">
+                        <span className="font-display font-black text-xl text-[#F2F2F0]">10</span>
+                      </div>
+                      <div>
+                        <p className="text-sm font-semibold text-[#F2F2F0]">
+                          {t.settings.legal.classIndHeading}
+                        </p>
+                        <p className="text-xs font-mono text-[#D97B43]">
+                          {t.settings.legal.classIndBadgeText}
+                        </p>
+                      </div>
+                    </div>
+                    <span className="px-2.5 py-1 rounded-sm bg-[#222529] border border-[#383D42] text-[11px] font-mono text-[#B4B7BA]">
+                      Portaria MJSP nº 502/2021
+                    </span>
+                  </div>
+                  <div className="pt-2 border-t border-[#383D42]/60 space-y-1.5 text-xs text-[#B4B7BA]">
+                    <p className="font-semibold text-[#E9EAEC]">
+                      {t.settings.legal.classIndDescriptors}
+                    </p>
+                    <p className="leading-relaxed text-[11.5px]">
+                      {t.settings.legal.classIndLegalNotice}
+                    </p>
+                  </div>
+                </div>
+
+                {/* 2. LGPD & Privacy by Design */}
+                <div className="p-4 border border-[#383D42] bg-[#111214] rounded-sm space-y-3">
+                  <div className="flex items-center gap-2.5">
+                    <ShieldCheck className="w-4 h-4 text-[#E9EAEC]" aria-hidden="true" />
+                    <div>
+                      <h4 className="text-sm font-semibold text-[#F2F2F0]">
+                        {t.settings.legal.privacyHeading}
+                      </h4>
+                      <p className="text-xs text-[#B4B7BA]">{t.settings.legal.privacySubtitle}</p>
+                    </div>
+                  </div>
+
+                  <div className="grid grid-cols-1 sm:grid-cols-2 gap-2.5 pt-2 border-t border-[#383D42]/60 text-xs">
+                    <div className="p-3 bg-[#191B1E] border border-[#383D42]/80 rounded-sm space-y-1">
+                      <p className="font-medium text-[#F2F2F0]">
+                        {lang === 'en' ? 'Client Storage Only' : 'Armazenamento no Cliente'}
+                      </p>
+                      <p className="text-[#B4B7BA] text-[11px] leading-relaxed">
+                        {t.settings.legal.privacyLocalFirst}
+                      </p>
+                    </div>
+                    <div className="p-3 bg-[#191B1E] border border-[#383D42]/80 rounded-sm space-y-1">
+                      <p className="font-medium text-[#F2F2F0]">
+                        {lang === 'en' ? 'Zero Tracking' : 'Zero Telemetria'}
+                      </p>
+                      <p className="text-[#B4B7BA] text-[11px] leading-relaxed">
+                        {t.settings.legal.privacyNoTelemetry}
+                      </p>
+                    </div>
+                    <div className="p-3 bg-[#191B1E] border border-[#383D42]/80 rounded-sm space-y-1">
+                      <p className="font-medium text-[#F2F2F0]">
+                        {lang === 'en' ? 'No Backend Servers' : 'Ausência de Backend'}
+                      </p>
+                      <p className="text-[#B4B7BA] text-[11px] leading-relaxed">
+                        {t.settings.legal.privacyNoServer}
+                      </p>
+                    </div>
+                    <div className="p-3 bg-[#191B1E] border border-[#383D42]/80 rounded-sm space-y-1">
+                      <p className="font-medium text-[#F2F2F0]">
+                        {lang === 'en' ? '100% Bundled Assets' : 'Fontes e Mídias Locais'}
+                      </p>
+                      <p className="text-[#B4B7BA] text-[11px] leading-relaxed">
+                        {t.settings.legal.privacyFontsLocal}
+                      </p>
+                    </div>
+                  </div>
+                </div>
+
+                {/* 3. Direitos do Titular & Ações (Art. 18 LGPD) */}
+                <div className="p-4 border border-[#383D42] bg-[#111214] rounded-sm space-y-3">
+                  <div className="flex items-center gap-2.5">
+                    <Scale className="w-4 h-4 text-[#E9EAEC]" aria-hidden="true" />
+                    <div>
+                      <h4 className="text-sm font-semibold text-[#F2F2F0]">
+                        {t.settings.legal.rightsHeading}
+                      </h4>
+                      <p className="text-xs text-[#B4B7BA]">{t.settings.legal.rightsSubtitle}</p>
+                    </div>
+                  </div>
+
+                  <div className="pt-2 border-t border-[#383D42]/60 flex flex-wrap items-center justify-between gap-3">
+                    <div className="flex flex-wrap items-center gap-2">
+                      <button
+                        type="button"
+                        onClick={() => {
+                          exportSaveFile();
+                          setSaveMessage({
+                            type: 'success',
+                            text:
+                              lang === 'en'
+                                ? 'Save exported successfully as .json'
+                                : 'Save exportado com sucesso em .json',
+                          });
+                        }}
+                        className="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-sm bg-[#222529] hover:bg-[#292D32] border border-[#383D42] text-xs font-medium text-[#F2F2F0] cursor-pointer"
+                      >
+                        <Download className="w-3.5 h-3.5 text-[#E9EAEC]" aria-hidden="true" />
+                        <span>{t.settings.legal.rightsExportBtn}</span>
+                      </button>
+
+                      <label className="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-sm bg-[#222529] hover:bg-[#292D32] border border-[#383D42] text-xs font-medium text-[#F2F2F0] cursor-pointer">
+                        <Upload className="w-3.5 h-3.5 text-[#E9EAEC]" aria-hidden="true" />
+                        <span>{t.settings.legal.rightsImportBtn}</span>
+                        <input
+                          type="file"
+                          accept=".json"
+                          className="hidden"
+                          onChange={(e) => {
+                            const file = e.target.files?.[0];
+                            if (!file) return;
+                            const reader = new FileReader();
+                            reader.onload = (event) => {
+                              const content = event.target?.result as string;
+                              if (content) {
+                                const success = importSaveFile(content);
+                                if (success) {
+                                  setSaveMessage({
+                                    type: 'success',
+                                    text: t.settings.legal.rightsImportSuccess,
+                                  });
+                                } else {
+                                  setSaveMessage({
+                                    type: 'error',
+                                    text: t.settings.legal.rightsImportError,
+                                  });
+                                }
+                              }
+                            };
+                            reader.readAsText(file);
+                          }}
+                        />
+                      </label>
+                    </div>
+
+                    {!confirmReset ? (
+                      <button
+                        type="button"
+                        onClick={() => setConfirmReset(true)}
+                        className="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-sm bg-[#E05252]/15 hover:bg-[#E05252]/25 border border-[#E05252]/40 text-xs font-medium text-[#F2F2F0] cursor-pointer"
+                      >
+                        <RotateCcw className="w-3.5 h-3.5 text-[#E05252]" aria-hidden="true" />
+                        <span>{t.settings.legal.rightsEraseBtn}</span>
+                      </button>
+                    ) : (
+                      <div className="flex items-center gap-2">
+                        <button
+                          type="button"
+                          onClick={() => {
+                            resetAllProgress();
+                            setConfirmReset(false);
+                            setOpen(false);
+                          }}
+                          className="px-3 py-1.5 rounded-sm bg-[#E05252] text-[#F2F2F0] text-xs font-semibold cursor-pointer"
+                        >
+                          {t.settings.resetConfirmBtn}
+                        </button>
+                        <button
+                          type="button"
+                          onClick={() => setConfirmReset(false)}
+                          className="px-2.5 py-1.5 rounded-sm border border-[#383D42] text-xs text-[#B4B7BA] hover:text-[#F2F2F0] cursor-pointer"
+                        >
+                          {t.common.cancel}
+                        </button>
+                      </div>
+                    )}
+                  </div>
+                </div>
+
+                {/* 4. Termos de Uso & Marco Legal dos Jogos */}
+                <div className="p-4 border border-[#383D42] bg-[#111214] rounded-sm space-y-3">
+                  <div className="flex items-center gap-2.5">
+                    <FileText className="w-4 h-4 text-[#E9EAEC]" aria-hidden="true" />
+                    <div>
+                      <h4 className="text-sm font-semibold text-[#F2F2F0]">
+                        {t.settings.legal.termsHeading}
+                      </h4>
+                      <p className="text-xs text-[#B4B7BA]">{t.settings.legal.termsSubtitle}</p>
+                    </div>
+                  </div>
+                  <div className="pt-2 border-t border-[#383D42]/60 space-y-2 text-xs text-[#B4B7BA]">
+                    <p className="leading-relaxed">
+                      <span className="font-semibold text-[#F2F2F0]">
+                        {lang === 'en' ? '100% Free: ' : 'Acesso Gratuito: '}
+                      </span>
+                      {t.settings.legal.termsFreeAccess}
+                    </p>
+                    <p className="leading-relaxed">
+                      <span className="font-semibold text-[#F2F2F0]">
+                        {lang === 'en' ? 'Zero Lootboxes: ' : 'Sem Mecânicas Predatórias: '}
+                      </span>
+                      {t.settings.legal.termsNoLootboxes}
+                    </p>
+                    <p className="leading-relaxed">
+                      <span className="font-semibold text-[#F2F2F0]">
+                        {lang === 'en' ? 'Voluntary Pix: ' : 'Apoio Voluntário via Pix: '}
+                      </span>
+                      {t.settings.legal.termsPixNotice}
+                    </p>
+                  </div>
+                </div>
+
+                {/* 5. Aviso Legal & Universo Ficcional */}
+                <div className="p-4 border border-[#383D42] bg-[#111214] rounded-sm space-y-3">
+                  <div className="flex items-center gap-2.5">
+                    <Shield className="w-4 h-4 text-[#E9EAEC]" aria-hidden="true" />
+                    <div>
+                      <h4 className="text-sm font-semibold text-[#F2F2F0]">
+                        {t.settings.legal.disclaimerHeading}
+                      </h4>
+                      <p className="text-xs text-[#B4B7BA]">{t.settings.legal.disclaimerSubtitle}</p>
+                    </div>
+                  </div>
+                  <div className="pt-2 border-t border-[#383D42]/60 space-y-2 text-xs text-[#B4B7BA]">
+                    <p className="leading-relaxed">{t.settings.legal.disclaimerNotLegalAdvice}</p>
+                    <p className="leading-relaxed">{t.settings.legal.disclaimerVeridia}</p>
+                    <p className="leading-relaxed">{t.settings.legal.disclaimerReservedDomains}</p>
+                    <p className="leading-relaxed">{t.settings.legal.disclaimerParody}</p>
+                  </div>
+                </div>
+
+                {/* 6. Documentos Oficiais Arquivados */}
+                <div className="p-4 border border-[#383D42] bg-[#191B1E] rounded-sm space-y-3">
+                  <div className="flex items-center justify-between">
+                    <h4 className="text-xs font-semibold text-[#F2F2F0] uppercase tracking-wider font-mono">
+                      {t.settings.legal.docsSectionTitle}
+                    </h4>
+                    <span className="text-[11px] font-mono text-[#858A90]">/docs/*.md</span>
+                  </div>
+                  <p className="text-xs text-[#B4B7BA]">{t.settings.legal.docsAvailableNote}</p>
+
+                  <div className="grid grid-cols-1 sm:grid-cols-2 gap-2 pt-2">
+                    {[
+                      {
+                        id: 'privacy',
+                        label:
+                          lang === 'en'
+                            ? 'Privacy Policy (LGPD)'
+                            : 'Política de Privacidade (LGPD)',
+                        file: 'docs/privacy-policy.md',
+                      },
+                      {
+                        id: 'terms',
+                        label: lang === 'en' ? 'Terms of Use' : 'Termos de Uso',
+                        file: 'docs/terms-of-use.md',
+                      },
+                      {
+                        id: 'disclaimer',
+                        label: lang === 'en' ? 'Legal Disclaimer' : 'Aviso Legal e Isenção',
+                        file: 'docs/legal-disclaimer.md',
+                      },
+                      {
+                        id: 'fictional',
+                        label:
+                          lang === 'en'
+                            ? 'Fictional Notice (Verídia)'
+                            : 'Declaração Ficcional (Verídia)',
+                        file: 'docs/fictional-universe-notice.md',
+                      },
+                      {
+                        id: 'audit',
+                        label:
+                          lang === 'en'
+                            ? 'Compliance Audit'
+                            : 'Auditoria Técnica de Conformidade',
+                        file: 'docs/legal-compliance-audit.md',
+                      },
+                      {
+                        id: 'checklist',
+                        label:
+                          lang === 'en' ? 'Compliance Checklist' : 'Checklist de Conformidade',
+                        file: 'docs/compliance-review-checklist.md',
+                      },
+                    ].map((doc) => (
+                      <div
+                        key={doc.id}
+                        className="px-3 py-2 bg-[#111214] border border-[#383D42] rounded-sm flex items-center justify-between text-xs text-[#F2F2F0]"
+                      >
+                        <span className="truncate">{doc.label}</span>
+                        <span className="text-[10px] font-mono text-[#858A90] ml-2 shrink-0">
+                          {doc.file}
+                        </span>
+                      </div>
+                    ))}
+                  </div>
+                </div>
               </div>
             )}
           </div>

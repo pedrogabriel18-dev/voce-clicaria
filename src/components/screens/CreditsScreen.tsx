@@ -1,4 +1,4 @@
-import { ArrowLeft, Monitor, Play, Shield } from 'lucide-react';
+import { ArrowLeft, Monitor, Play, Shield, ShieldCheck } from 'lucide-react';
 import { soundEngine } from '../../audio/soundEngine';
 import { useTranslation } from '../../i18n';
 import { useGameStore } from '../../store/useGameStore';
@@ -9,6 +9,7 @@ import { BrandMark } from '../ui/BrandMark';
 export function CreditsScreen() {
   const setScreen = useGameStore((s) => s.setScreen);
   const replayOpening = useGameStore((s) => s.replayOpening);
+  const setSettingsModalOpen = useGameStore((s) => s.setSettingsModalOpen);
   const { lang, t } = useTranslation();
 
   return (
@@ -67,8 +68,8 @@ export function CreditsScreen() {
 
         <DeveloperProfilePanel />
 
-        <div className="bg-[#191B1E]/94 border border-[#383D42] rounded-sm grid grid-cols-1 sm:grid-cols-2 divide-y sm:divide-y-0 sm:divide-x divide-[#383D42] overflow-hidden">
-          <div className="p-5 sm:p-6 space-y-1.5">
+        <div className="bg-[#191B1E]/94 border border-[#383D42] rounded-sm grid grid-cols-1 md:grid-cols-3 divide-y md:divide-y-0 md:divide-x divide-[#383D42] overflow-hidden">
+          <div className="p-5 space-y-1.5">
             <div className="flex items-center gap-2 text-xs font-semibold text-[#F2F2F0]">
               <Monitor className="w-3.5 h-3.5 text-[#E9EAEC]" aria-hidden="true" />
               <span>{lang === 'en' ? 'Offline sandbox' : 'Ambiente offline'}</span>
@@ -80,12 +81,34 @@ export function CreditsScreen() {
             </p>
           </div>
 
-          <div className="p-5 sm:p-6 space-y-1.5">
+          <div className="p-5 space-y-1.5">
             <div className="flex items-center gap-2 text-xs font-semibold text-[#F2F2F0]">
               <Shield className="w-3.5 h-3.5 text-[#E9EAEC]" aria-hidden="true" />
               <span>{t.credits.gameNoteTitle}</span>
             </div>
             <p className="text-xs text-[#B4B7BA] leading-relaxed">{t.credits.gameNoteBody}</p>
+          </div>
+
+          <div className="p-5 space-y-2">
+            <div className="flex items-center gap-2 text-xs font-semibold text-[#F2F2F0]">
+              <ShieldCheck className="w-3.5 h-3.5 text-[#E9EAEC]" aria-hidden="true" />
+              <span>{lang === 'en' ? 'Legal & Privacy (LGPD)' : 'Legal & Privacidade (LGPD)'}</span>
+            </div>
+            <p className="text-xs text-[#B4B7BA] leading-relaxed">
+              {lang === 'en'
+                ? 'Privacy by design, zero remote telemetry, local-first storage, and Marco Legal dos Jogos compliance.'
+                : 'Privacidade por design, zero telemetria, armazenamento local e conformidade com o Marco Legal dos Jogos.'}
+            </p>
+            <button
+              type="button"
+              onClick={() => {
+                soundEngine.playClick();
+                setSettingsModalOpen(true, 'legal');
+              }}
+              className="inline-flex items-center gap-1.5 px-2.5 py-1 rounded-sm bg-[#222529] hover:bg-[#2A2E33] border border-[#383D42] text-[11px] font-medium text-[#F2F2F0] cursor-pointer transition-colors"
+            >
+              <span>{lang === 'en' ? 'View Legal Terms' : 'Ver Termos e Privacidade'}</span>
+            </button>
           </div>
         </div>
       </main>
