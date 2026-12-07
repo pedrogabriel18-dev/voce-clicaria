@@ -204,7 +204,7 @@ export function BrowserApp({ caseDef }: BrowserAppProps) {
             { label: 'Open Hardware Forum', url: 'https://forumbancada.example' },
             { label: 'Pulso', url: 'https://pulso.example' },
             { label: 'FeiraJá', url: 'https://feiraja.example' },
-            { label: 'Ateliê Veridia', url: 'https://ateliecaico.example' },
+            { label: 'Ateliê Veridia', url: 'https://veridiacrafts.example' },
             { label: 'Pedro Gabriel', url: 'https://pedrogabriel.example' },
           ]
         : [
@@ -212,7 +212,7 @@ export function BrowserApp({ caseDef }: BrowserAppProps) {
             { label: 'Fórum Hardware Livre', url: 'https://forumbancada.example' },
             { label: 'Pulso', url: 'https://pulso.example' },
             { label: 'FeiraJá', url: 'https://feiraja.example' },
-            { label: 'Ateliê Veridia', url: 'https://ateliecaico.example' },
+            { label: 'Ateliê Veridia', url: 'https://veridiacrafts.example' },
             { label: 'Pedro Gabriel', url: 'https://pedrogabriel.example' },
           ],
     [lang]

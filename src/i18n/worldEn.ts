@@ -543,7 +543,7 @@ export const WORLD_BOOKMARKS_EN: Array<{ label: string; url: string }> = [
   { label: 'FeiraJá', url: 'https://feiraja.example' },
   { label: 'Open Hardware Forum', url: 'https://forumbancada.example' },
   { label: 'Pedro Gabriel', url: 'https://pedrogabriel.example' },
-  { label: 'Ateliê Veridia', url: 'https://ateliecaico.example' },
+  { label: 'Ateliê Veridia', url: 'https://veridiacrafts.example' },
 ];
 
 export const WORLD_SEARCH_EN: SimulatedSearchEntry[] = [
@@ -590,8 +590,8 @@ export const WORLD_SEARCH_EN: SimulatedSearchEntry[] = [
   {
     id: 'ws-atelie',
     title: 'Ateliê Veridia & Handmade Stationery — Verified Shop',
-    url: 'https://ateliecaico.example',
-    displayUrl: 'ateliecaico.example',
+    url: 'https://veridiacrafts.example',
+    displayUrl: 'veridiacrafts.example',
     snippet: 'Hand-stitched notebooks, ruled pads, and honest shipping timelines.',
     keywords: ['atelie', 'stationery', 'notebooks', 'caico', 'shop', 'loja'],
   },
@@ -708,7 +708,7 @@ export const WORLD_WEB_PAGES_EN: SimulatedWebPage[] = [
     },
   },
   {
-    url: 'https://ateliecaico.example',
+    url: 'https://veridiacrafts.example',
     title: 'Ateliê Veridia & Handmade Stationery',
     siteName: 'Ateliê Veridia',
     kind: 'ecommerce',
@@ -995,8 +995,8 @@ export function buildPersonalChatsEn(playerName: string, playerHandle: string): 
           senderCharacterId: 'ch-sertao-maker',
           timestamp: 'Yesterday',
           text: 'Hello! Your kraft notebook from the weekly run shipped with tracking code AT-4410-RN. Reach out here or on FeiraJá anytime.',
-          linkText: 'ateliecaico.example',
-          linkUrl: 'https://ateliecaico.example',
+          linkText: 'veridiacrafts.example',
+          linkUrl: 'https://veridiacrafts.example',
         },
       ],
     },
